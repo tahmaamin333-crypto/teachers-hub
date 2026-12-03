@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بوابة المعلمين</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap"><div class="logo" id="siteName"></div>
+<nav><a href="#depts">الأقسام</a><a href="#library">المكتبة</a><a href="#teachers">المعلمون</a><a href="#upload">رفع ملف</a></nav></div></header>
+<div class="hero"><div class="wrap">
+<h1 id="tagline"></h1>
+<p>مناهج ومذكرات وملفات PDF مرتبة حسب القسم والصف، يرفعها المعلمون وتراجعها الإدارة.</p>
+<div class="search"><input id="q" type="search" placeholder="ابحث عن مذكرة أو معلم أو صف..."></div>
+</div></div>
+<main class="wrap">
+<section><h2>الأقسام</h2><div class="grid" id="depts"></div></section>
+<section id="library"><h2 id="libTitle"></h2><div class="list" id="res"></div></section>
+<section><h2>المعلمون</h2><div class="cards" id="teachers"></div></section>
+<section id="upload"><div class="upload"><h2>أنت معلم؟ ارفع ملفاتك</h2>
+<p>املأ النموذج، اختر القسم والصف وارفع الملف. بعد مراجعة الإدارة يظهر في المكتبة.</p>
+<a id="uploadBtn" class="btn solid" target="_blank" rel="noopener">رفع ملف عبر النموذج</a></div></section>
+</main>
+<footer>© بوابة المعلمين - مرجع تعليمي لأولياء الأمور والمعلمين والإداريين</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

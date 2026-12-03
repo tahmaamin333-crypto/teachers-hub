@@ -1,0 +1,20 @@
+{
+  "departments": [
+    {"id":"arabic","name":"اللغة العربية","icon":"📖"},
+    {"id":"math","name":"الرياضيات","icon":"➗"},
+    {"id":"science","name":"العلوم","icon":"🔬"},
+    {"id":"english","name":"اللغة الإنجليزية","icon":"🔤"},
+    {"id":"social","name":"الدراسات الاجتماعية","icon":"🌍"},
+    {"id":"religion","name":"التربية الدينية","icon":"🕌"},
+    {"id":"computer","name":"الحاسب الآلي","icon":"💻"},
+    {"id":"arts","name":"الفنون والموسيقى","icon":"🎨"},
+    {"id":"sports","name":"التربية الرياضية","icon":"⚽"},
+    {"id":"admin","name":"الإدارة وشؤون الطلاب","icon":"🏫"}
+  ],
+  "teachers": [
+    {"name":"أ. مثال معلم","department":"math","bio":"نموذج لصفحة تعريف المعلم. يتم استبدالها ببيانات المعلمين الحقيقية.","stage":"الإعدادي"}
+  ],
+  "resources": [
+    {"title":"نموذج: مذكرة مراجعة","department":"math","type":"مذكرة","grade":"الصف الأول الإعدادي","teacher":"أ. مثال معلم","date":"2026-12-03","url":"#"}
+  ]
+}
