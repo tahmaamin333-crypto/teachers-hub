@@ -1,0 +1,500 @@
+{
+ "generatedAt": "2026-12-04T22:41:26.640Z",
+ "note": "نماذج PDF جاهزة للطباعة. «رسمي» = موقع حكومي/تعليمي (gov.eg أو edu.eg)، «غير رسمي» = موقع آخر. الموقع بيفتح رابط المصدر ومش بيستضيف نسخة.",
+ "total": 41,
+ "dead": 0,
+ "cats": [
+  {
+   "id": "leave",
+   "name": "إجازات وأذونات",
+   "count": 8
+  },
+  {
+   "id": "mission",
+   "name": "مأموريات وانتقالات",
+   "count": 3
+  },
+  {
+   "id": "form170",
+   "name": "استمارات 170 والدرجات",
+   "count": 4
+  },
+  {
+   "id": "stores",
+   "name": "مخازن وعهدة ومشتريات",
+   "count": 2
+  },
+  {
+   "id": "students",
+   "name": "طلاب وقيد وتحويلات",
+   "count": 21
+  },
+  {
+   "id": "admin",
+   "name": "إدارية ومراسلات",
+   "count": 3
+  }
+ ],
+ "sources": [
+  {
+   "url": "http://giza.gov.eg/Models/Education.aspx",
+   "note": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "status": "ok",
+   "found": 21
+  },
+  {
+   "url": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx",
+   "note": "مديرية التربية والتعليم بشمال سيناء",
+   "status": "ok",
+   "found": 4
+  },
+  {
+   "url": "http://www.alexandria.gov.eg/Government/moderyat/education/DocLib/Forms/AllItems.aspx",
+   "note": "مديرية التربية والتعليم بالإسكندرية",
+   "status": "unreachable",
+   "found": 0
+  },
+  {
+   "url": "https://www.asu.edu.eg/ar/224/page/forms",
+   "note": "جامعة عين شمس - نماذج واستمارات",
+   "status": "ok",
+   "found": 11
+  },
+  {
+   "url": "https://moe.gov.eg/ar/models2025/",
+   "note": "وزارة التربية والتعليم - النماذج الرسمية",
+   "status": "unreachable",
+   "found": 0
+  },
+  {
+   "url": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm",
+   "note": "نماذج ورقية - أسيوط",
+   "status": "ok",
+   "found": 5
+  },
+  {
+   "url": "https://wiki.ma/2023/03/09/%d8%ac%d9%85%d9%8a%d8%b9-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%a7%d9%84%d8%b7%d9%84%d8%a8%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d8%b1%d8%a7%d8%b3%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1/",
+   "note": "نماذج الطلبات والمراسلات الإدارية",
+   "status": "empty",
+   "found": 0
+  },
+  {
+   "url": "https://fymedu.online/FilesAndForms.php",
+   "note": "مديرية التربية والتعليم بالفيوم - ملفات ونماذج",
+   "status": "empty",
+   "found": 0
+  }
+ ],
+ "items": [
+  {
+   "title": "خطوات فتح مدرسة.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%AE%D8%B7%D9%88%D8%A7%D8%AA%20%D9%81%D8%AA%D8%AD%20%D9%85%D8%AF%D8%B1%D8%B3%D8%A9.pdf",
+   "cat": "admin",
+   "catName": "إدارية ومراسلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب الترخيص بفتح مدرسة خاصة بمصروفات.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5%20%D8%A8%D9%81%D8%AA%D8%AD%20%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%A8%D9%85%D8%B5%D8%B1%D9%88%D9%81%D8%A7%D8%AA.pdf",
+   "cat": "admin",
+   "catName": "إدارية ومراسلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "استمارة التقدم لاختبار الالتحاق بفصول ومدرسة المتفوقين بالمرحلة الثانوية العامة عام.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85%20%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%A8%D9%81%D8%B5%D9%88%D9%84%20%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D9%81%D9%88%D9%82%D9%8A%D9%86%20%D8%A8%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9%20%D8%B9%D8%A7%D9%85.pdf",
+   "cat": "form170",
+   "catName": "استمارات 170 والدرجات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب التقدم لامتحانات المنازل.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85%20%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84.pdf",
+   "cat": "form170",
+   "catName": "استمارات 170 والدرجات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب عقد لجنة خاصة لامتحان طالب مريض.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%B9%D9%82%D8%AF%20%D9%84%D8%AC%D9%86%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D8%B1%D9%8A%D8%B6.pdf",
+   "cat": "form170",
+   "catName": "استمارات 170 والدرجات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "اجازة مرافقة الزوج",
+   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/49a5aca21393cb7a5e1e41c2c5c4fad5.pdf",
+   "cat": "leave",
+   "catName": "إجازات وأذونات",
+   "trust": "official",
+   "host": "asu.edu.eg",
+   "source": "جامعة عين شمس - نماذج واستمارات",
+   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
+  },
+  {
+   "title": "الاجازات الاعتيادية لعضو هيئة التدريس",
+   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/b047773804fa75c085e5402d26461d76.pdf",
+   "cat": "leave",
+   "catName": "إجازات وأذونات",
+   "trust": "official",
+   "host": "asu.edu.eg",
+   "source": "جامعة عين شمس - نماذج واستمارات",
+   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
+  },
+  {
+   "title": "طلب إعادة قيد طالب بالمدرسة فصل بسبب الغياب.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9%20%D9%82%D9%8A%D8%AF%20%D8%B7%D8%A7%D9%84%D8%A8%20%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D9%81%D8%B5%D9%84%20%D8%A8%D8%B3%D8%A8%D8%A8%20%D8%A7%D9%84%D8%BA%D9%8A%D8%A7%D8%A8.pdf",
+   "cat": "leave",
+   "catName": "إجازات وأذونات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب اعادة قيد طالب بالمدرسة فصل بسبب الغياب",
+   "url": "http://www.northsinai.gov.eg/moderyat/DocLib1/%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85/%D8%B7%D9%84%D8%A8%20%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9%20%D9%82%D9%8A%D8%AF%20%D8%B7%D8%A7%D9%84%D8%A8%20%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D9%81%D8%B5%D9%84%20%D8%A8%D8%B3%D8%A8%D8%A8%20%D8%A7%D9%84%D8%BA%D9%8A%D8%A7%D8%A8.pdf",
+   "cat": "leave",
+   "catName": "إجازات وأذونات",
+   "trust": "official",
+   "host": "northsinai.gov.eg",
+   "source": "مديرية التربية والتعليم بشمال سيناء",
+   "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx"
+  },
+  {
+   "title": "طلب الاعتذار عن أداء الامتحان.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%AF%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86.pdf",
+   "cat": "leave",
+   "catName": "إجازات وأذونات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب الاعتذار عن اداء الامتحانات.pdf",
+   "url": "http://www.northsinai.gov.eg/moderyat/Lists/List2/Attachments/54/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D8%AF%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA.pdf",
+   "cat": "leave",
+   "catName": "إجازات وأذونات",
+   "trust": "official",
+   "host": "northsinai.gov.eg",
+   "source": "مديرية التربية والتعليم بشمال سيناء",
+   "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx"
+  },
+  {
+   "title": "طلب الحصول على بيان قيد - غياب.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%A8%D9%8A%D8%A7%D9%86%20%D9%82%D9%8A%D8%AF%20-%20%D8%BA%D9%8A%D8%A7%D8%A8.pdf",
+   "cat": "leave",
+   "catName": "إجازات وأذونات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "النقل والندب والإعارة",
+   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/d7580b23837f5f210ae262755ef285cc.pdf",
+   "cat": "mission",
+   "catName": "مأموريات وانتقالات",
+   "trust": "official",
+   "host": "asu.edu.eg",
+   "source": "جامعة عين شمس - نماذج واستمارات",
+   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
+  },
+  {
+   "title": "قيود النقل على الكليات غير المتماثلة",
+   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/476155fa94c58a1b9c36076472579a2f.pdf",
+   "cat": "mission",
+   "catName": "مأموريات وانتقالات",
+   "trust": "official",
+   "host": "asu.edu.eg",
+   "source": "جامعة عين شمس - نماذج واستمارات",
+   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
+  },
+  {
+   "title": "نقل من مراحل أعلى من المراحل الأولى والإعدادية",
+   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/d01b57efac136bc9df4a418e4640d489.pdf",
+   "cat": "mission",
+   "catName": "مأموريات وانتقالات",
+   "trust": "official",
+   "host": "asu.edu.eg",
+   "source": "جامعة عين شمس - نماذج واستمارات",
+   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
+  },
+  {
+   "title": "طلب صرف تأمين الحوادث لطلبة وطالبات المدارس.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%B5%D8%B1%D9%81%20%D8%AA%D8%A3%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%AF%D8%AB%20%D9%84%D8%B7%D9%84%D8%A8%D8%A9%20%D9%88%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3.pdf",
+   "cat": "stores",
+   "catName": "مخازن وعهدة ومشتريات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "ارشادات فى شان الاستفادة من نظام التامين الاختيارى على الطلبة ضد الحوادث.pdf",
+   "url": "http://www.northsinai.gov.eg/moderyat/Lists/List2/Attachments/51/%D8%A7%D8%B1%D8%B4%D8%A7%D8%AF%D8%A7%D8%AA%20%D9%81%D9%89%20%D8%B4%D8%A7%D9%86%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D8%A9%20%D9%85%D9%86%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%AA%D8%A7%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%D9%89%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%D8%A9%20%D8%B6%D8%AF%20%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%AF%D8%AB.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "northsinai.gov.eg",
+   "source": "مديرية التربية والتعليم بشمال سيناء",
+   "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx"
+  },
+  {
+   "title": "الخدمات العلاجية",
+   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/4d0f73c37491e16cd31284f552663598.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "asu.edu.eg",
+   "source": "جامعة عين شمس - نماذج واستمارات",
+   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
+  },
+  {
+   "title": "تعديل ترشيح الطلاب الجدد",
+   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/3f8ee7b5fe24774e11f4eca3aa8a70d1.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "asu.edu.eg",
+   "source": "جامعة عين شمس - نماذج واستمارات",
+   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
+  },
+  {
+   "title": "دليل الطالب",
+   "url": "https://www.asu.edu.eg/pdf/Arabic_Guide_for_International_Students_2025.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "asu.edu.eg",
+   "source": "جامعة عين شمس - نماذج واستمارات",
+   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
+  },
+  {
+   "title": "طلب استخراج شهادة محو الأمية.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC%20%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D9%85%D8%AD%D9%88%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%A9.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب الالتحاق بالتعليم الثانوي العام للطلبة المرضى المقبولين بالتعليم الفني.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D9%84%D9%84%D8%B7%D9%84%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%B6%D9%89%20%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%88%D9%84%D9%8A%D9%86%20%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D9%81%D9%86%D9%8A.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب الالتحاق بمرحلة التعليم الثانوي - فني.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%A8%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%20-%20%D9%81%D9%86%D9%8A.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب التحاق بمدرسة تربية خاصة.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%A8%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب التحاق بمرحلة التعليم الثانوى العام - الفنى.pdf",
+   "url": "http://www.northsinai.gov.eg/moderyat/Lists/List2/Attachments/56/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%A8%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%89%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20-%20%D8%A7%D9%84%D9%81%D9%86%D9%89.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "northsinai.gov.eg",
+   "source": "مديرية التربية والتعليم بشمال سيناء",
+   "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx"
+  },
+  {
+   "title": "طلب التحاق بمرحلة رياض الأطفال - التعليم الأساسي.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%A8%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20-%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب التحاق طالب مصري عائد من الخارج لإحدى المدارس الرسمية.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D8%B5%D8%B1%D9%8A%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%20%D9%84%D8%A5%D8%AD%D8%AF%D9%89%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب الحصول على إعانة اجتماعية للطلبة من فائض التأمين ضد الحوادث.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%A5%D8%B9%D8%A7%D9%86%D8%A9%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9%20%D9%84%D9%84%D8%B7%D9%84%D8%A8%D8%A9%20%D9%85%D9%86%20%D9%81%D8%A7%D8%A6%D8%B6%20%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%20%D8%B6%D8%AF%20%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%AF%D8%AB.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب الحصول على بيان نجاح - رسوب.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%A8%D9%8A%D8%A7%D9%86%20%D9%86%D8%AC%D8%A7%D8%AD%20-%20%D8%B1%D8%B3%D9%88%D8%A8.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب المساهمة في نفقات العلاج وتركيب الأجهزة التعويضية.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%87%D9%85%D8%A9%20%D9%81%D9%8A%20%D9%86%D9%81%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC%20%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B9%D9%88%D9%8A%D8%B6%D9%8A%D8%A9.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب تحويل طالب بين المدارس الرسمية.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D8%B7%D8%A7%D9%84%D8%A8%20%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب تحويل طالب من التعليم الأزهري إلى التعليم العام.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب تحويل طالب من المدارس الخاصة إلى المدارس الرسمية.pdf",
+   "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "giza.gov.eg",
+   "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "قبول الطلاب المعاقين والمكفوفين",
+   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/b609bf20a2bd13347e1dca44a4742087.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "asu.edu.eg",
+   "source": "جامعة عين شمس - نماذج واستمارات",
+   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
+  },
+  {
+   "title": "قبول الطلاب المفصولين",
+   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/088201ea4a290d11476428ff9ac45c47.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "asu.edu.eg",
+   "source": "جامعة عين شمس - نماذج واستمارات",
+   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
+  },
+  {
+   "title": "قبول الطلاب المفصولين والمستقيلين من كليات الشرطة",
+   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/40d2a9a21f581e4f0ff09a591eb37ab2.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "asu.edu.eg",
+   "source": "جامعة عين شمس - نماذج واستمارات",
+   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
+  },
+  {
+   "title": "إقرار اجتماعي",
+   "url": "https://assiut4tdc.freevar.com/Paper_forms/Social_eqrar.pdf",
+   "cat": "admin",
+   "catName": "إدارية ومراسلات",
+   "trust": "unofficial",
+   "host": "assiut4tdc.freevar.com",
+   "source": "نماذج ورقية - أسيوط",
+   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
+  },
+  {
+   "title": "استمارة متابعة",
+   "url": "https://assiut4tdc.freevar.com/Paper_forms/Follw_form.pdf",
+   "cat": "form170",
+   "catName": "استمارات 170 والدرجات",
+   "trust": "unofficial",
+   "host": "assiut4tdc.freevar.com",
+   "source": "نماذج ورقية - أسيوط",
+   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
+  },
+  {
+   "title": "نموذج طلب إجازة",
+   "url": "https://assiut4tdc.freevar.com/Paper_forms/holiday1.pdf",
+   "cat": "leave",
+   "catName": "إجازات وأذونات",
+   "trust": "unofficial",
+   "host": "assiut4tdc.freevar.com",
+   "source": "نماذج ورقية - أسيوط",
+   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
+  },
+  {
+   "title": "نموذج بدل نقدي",
+   "url": "https://assiut4tdc.freevar.com/Paper_forms/Badal_naqdy.pdf",
+   "cat": "stores",
+   "catName": "مخازن وعهدة ومشتريات",
+   "trust": "unofficial",
+   "host": "assiut4tdc.freevar.com",
+   "source": "نماذج ورقية - أسيوط",
+   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
+  },
+  {
+   "title": "نموذج التحويل من الأزهر",
+   "url": "https://assiut4tdc.freevar.com/Paper_forms/azhar.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "unofficial",
+   "host": "assiut4tdc.freevar.com",
+   "source": "نماذج ورقية - أسيوط",
+   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
+  }
+ ]
+}
