@@ -34,11 +34,13 @@ async function check(url) {
     if (g) { r = g; code = g.status; }
     else if (r) { /* احتفظ بكود HEAD */ }
   }
-  // 5xx من سيرفرات الحماية (زي 522) مش دليل إن الرابط ميت، فبنسيبه ظاهر للطلاب
-  const serverError = code >= 500 && code < 600;
-  const dead = code === 0 || code === 404 || code === 410;
+  // بنخفي الرابط بس لو السيرفر قال إن الصفحة مش موجودة (404/410).
+  // أي فشل تاني (5xx أو الشبكة أو الدومين مش متاح من شبكة جيت هاب زي مواقع الوزارة)
+  // بيتسجّل كـ unreachable ويفضل ظاهر للطلاب، عشان مواقع الحكومة بتمنع شبكات مراكز البيانات.
+  const dead = code === 404 || code === 410;
   const ok = !dead;
-  return { ok, code, note: serverError ? 'server-error' : (BLOCKED_BUT_ALIVE.has(code) ? 'bot-block' : '') };
+  const note = dead ? 'not-found' : (code === 0 ? 'unreachable' : (code >= 500 ? 'server-error' : (BLOCKED_BUT_ALIVE.has(code) ? 'bot-block' : '')));
+  return { ok, code, note };
 }
 
 function loadLinks() {
