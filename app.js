@@ -593,9 +593,51 @@ async function newsPage(){
   if(bb){ if(bl.length) bb.innerHTML="ℹ️ مصادر لم نتمكن من قراءتها آليًا: "+bl.map(x=>esc(x.name)+(x.note?" ("+esc(x.note)+")":"")).join(" · ")+". الأخبار المنشورة على فيسبوك مش بتظهر هنا."; else bb.style.display="none"; }
   nwRender();
 }
-function libraryPage(){
-  const L=S.library||[];
-  pageShell("🗃️ النماذج والتعاميم","النماذج",L.length?`<div class="box">${L.map(x=>`<p><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.t)}</a></p>`).join("")}</div>`:`<div class="box"><p>مكتبة النماذج الجاهزة للطباعة (طلب إجازة، تقارير، تعاميم) ستُضاف بعد اعتماد النماذج من الإدارة.</p></div>`);
+function arNorm(s){ return String(s||"").replace(/[\u064B-\u0652\u0640]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ئ/g,"ي").replace(/ؤ/g,"و").replace(/ة/g,"ه").replace(/\s+/g," ").trim().toLowerCase(); }
+const FM={items:[],q:"",cat:"all"};
+function fmRender(){
+  const box=document.getElementById("fmlist"); if(!box) return;
+  const q=arNorm(FM.q);
+  const rows=FM.items.filter(it=>{
+    if(FM.cat!=="all" && it.cat!==FM.cat) return false;
+    if(!q) return true;
+    const t=arNorm(it.title)+" "+arNorm(it.catName)+" "+arNorm(it.source||"");
+    return t.includes(q) || arNorm(it.title).split(" ").some(w=>w.startsWith(q));
+  });
+  box.innerHTML=rows.length?rows.map(it=>`<a class="sc" href="${esc(it.url)}" target="_blank" rel="noopener"><span><b>${esc(it.title)}</b><br><small>${esc(it.catName)} · ${it.trust==="official"?`<span class="fmb ok">رسمي</span>`:`<span class="fmb">غير رسمي</span>`} · ${esc(it.host)}</small></span><span>فتح PDF ←</span></a>`).join(""):`<p class="muted">مفيش نموذج مطابق. جرّب كلمة تانية أو اختر «كل الأقسام».</p>`;
+  const m=document.getElementById("fmmeta"); if(m) m.textContent="عدد النماذج المعروضة: "+rows.length;
+}
+async function libraryPage(){
+  pageShell("🗃️ النماذج الجاهزة للطباعة","النماذج",`<div class="note">نماذج PDF جاهزة للطباعة (طلب إجازة، مأمورية، استمارات، مخازن، نماذج طلابية). كل نموذج بيفتح من مصدره الأصلي على الإنترنت، والإدارة مش بتحمّل نسخة على السيرفر. اللي مكتوب جنبه «رسمي» معناه إنه على موقع حكومي أو جامعي (gov.eg / edu.eg)، وغير كده اتظبط من موقع آخر.</div>
+  <div class="box"><b>🔎 دوّر على النموذج</b>
+   <input id="fms" class="nwsearch" placeholder="اكتب اسم النموذج: إجازة، مأمورية، 170، قيد، تحويل..." autocomplete="off">
+   <div class="bar nwchips" id="fmchips"></div>
+   <div id="fmlist"><p class="muted">جاري تحميل النماذج...</p></div>
+   <p class="muted nwmeta" id="fmmeta"></p>
+   <div class="note" id="fmblocked"></div></div>`);
+  let d=null;
+  try{ const r=await fetch("forms.json?v="+Date.now(),{cache:"no-store"}); d=await r.json(); }catch(e){ d=null; }
+  const L=(d&&d.items&&d.items.length)?d.items:null;
+  if(!L){
+    const box=document.getElementById("fmlist");
+    if(box) box.innerHTML=(S.library&&S.library.length)?S.library.map(x=>`<p><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.t)}</a></p>`).join(""):"<p class='muted'>قائمة النماذج مش متاحة دلوقتي. جرّب تحديث الصفحة بعد شوية.</p>";
+    return;
+  }
+  FM.items=L; FM.cat="all";
+  const cnt={}; L.forEach(it=>cnt[it.cat]=(cnt[it.cat]||0)+1);
+  const names={}; (d.cats||[]).forEach(c=>names[c.id]=c.name);
+  const chips=document.getElementById("fmchips");
+  if(chips){
+    chips.innerHTML=`<button class="chip on" data-cat="all">كل الأقسام (${L.length})</button>`+
+      Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]).map(k=>`<button class="chip" data-cat="${esc(k)}">${esc(names[k]||k)} (${cnt[k]})</button>`).join("");
+    chips.onclick=e=>{ const b=e.target.closest(".chip"); if(!b) return; FM.cat=b.dataset.cat;
+      Array.from(chips.querySelectorAll(".chip")).forEach(x=>x.classList.toggle("on",x===b)); fmRender(); };
+  }
+  const s=document.getElementById("fms"); if(s) s.oninput=()=>{ FM.q=s.value; fmRender(); };
+  const bl=((d.sources||[]).filter(x=>x.status==="unreachable"));
+  const bb=document.getElementById("fmblocked");
+  if(bb){ if(bl.length) bb.innerHTML="ℹ️ مصادر رسمية مش مفتوحة للقراءة الآلية دلوقتي: "+bl.map(x=>esc(x.note||x.url)).join(" · ")+". بنحاول تاني كل يوم."; else bb.style.display="none"; }
+  fmRender();
 }
 function faqPage(){
   const F=S.faq||[];
