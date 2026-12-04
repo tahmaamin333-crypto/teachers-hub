@@ -137,10 +137,16 @@ async function sendTeacherFile(schoolName){
     else { st.textContent = "⛔ تعذر الرفع (رد غير متوقع من الخادم). حاول مرة أخرى، وإن تكرر الأمر أرسل الملف واتساب على 01111201009."; }
   }catch(e){ st.textContent = "⛔ تعذر الرفع. تأكد من الاتصال بالإنترنت وحاول مرة أخرى، وإن تكرر الأمر أرسل الملف واتساب على 01111201009."; }
 }
+function wireCoordSearch(){
+  wireSchSearch("ccurq","ccurqres",(s)=>{ const e=document.getElementById("ccur"); if(e) e.value=s.name; const r=document.getElementById("ccurqres"); if(r) r.innerHTML=""; });
+  wireSchSearch("ccorq","ccorqres",(s)=>{ const e=document.getElementById("ccor"); if(e) e.value=s.name; const r=document.getElementById("ccorqres"); if(r) r.innerHTML=""; });
+}
 function coordForm(kind){
   return `<div class="box"><b>📝 تحديث بياناتك بنفسك</b>
    <p class="muted">اختر مدرستك المسجلة حاليا والمدرسة الصحيحة التي تعمل بها فعلا، ثم اضغط حفظ. يُحفظ طلبك في سجل خاص بالإدارة، ولا يُعتمد التعديل إلا بعد مراجعة مدير الإدارة.</p>
+   <input id="ccurq" type="search" placeholder="🔎 دور على مدرستك المسجلة" autocomplete="off"><div id="ccurqres" class="schres"></div>
    <select id="ccur"><option value="">مدرستك المسجلة حاليا (اتركها فارغة إن لم تكن مسجلا)</option>${schools.map(s=>`<option>${s.name}</option>`).join("")}</select>
+   <input id="ccorq" type="search" placeholder="🔎 دور على المدرسة الصحيحة" autocomplete="off"><div id="ccorqres" class="schres"></div>
    <select id="ccor"><option value="">المدرسة الصحيحة التي تعمل بها *</option>${schools.map(s=>`<option>${s.name}</option>`).join("")}</select>
    <input id="cnote" placeholder="ملاحظات (اختياري)" maxlength="500">
    <button class="btn" type="button" id="bsave">حفظ</button><div id="cstat" class="muted"></div></div>
@@ -213,6 +219,31 @@ const SERVICES = [
 const tile = s=>`<a class="tile" href="${s.h}"><div class="ic">${s.ic}</div><b>${s.n}</b><small>${s.d}</small></a>`;
 function nrm(s){ return String(s||"").replace(/[\u064B-\u0652\u0640]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ئ/g,"ي").replace(/ؤ/g,"و").replace(/ة/g,"ه").replace(/\s+/g," ").trim(); }
 const sq = s => nrm(s).replace(/\s+/g,"");
+const SCH_MAX = 12;
+function schHits(q, stage){
+  const nq = nrm(q), qq = sq(q);
+  if(!nq) return [];
+  return schools.filter(s => (!stage || s.stage===stage) && (nrm(s.name+" "+s.village).includes(nq) || sq(s.name+" "+s.village).includes(qq)))
+    .sort((a,b)=> ((nrm(a.name).startsWith(nq)?0:1)-(nrm(b.name).startsWith(nq)?0:1)) || (a.name.length-b.name.length));
+}
+function schRowsHtml(hits, more){
+  return hits.map(s=>`<button type="button" class="schrow" data-sid="${s.id}"><span><b>${esc(s.name)}</b> <span class="tag">${esc(s.stage)}</span> <small>${esc(s.village)}</small></span><span class="schgo">اختيار ←</span></button>`).join("")
+    + (more?`<div class="muted schmore">فيه نتائج أكتر — كمّل حروف من اسم المدرسة.</div>`:"");
+}
+function wireSchSearch(inputId, resId, onPick){
+  const i=document.getElementById(inputId), r=document.getElementById(resId);
+  if(!i||!r) return null;
+  const draw=()=>{
+    const q=i.value.trim();
+    if(!q){ r.innerHTML=""; return; }
+    const hits=schHits(q);
+    r.innerHTML = hits.length ? schRowsHtml(hits.slice(0,SCH_MAX), hits.length>SCH_MAX) : `<div class="muted schmore">مفيش مدرسة بالاسم ده. جرّب أول حروف تانية.</div>`;
+    r.querySelectorAll(".schrow").forEach(b=>b.onclick=()=>{ const s=schools.find(x=>x.id==b.getAttribute("data-sid")); if(s) onPick(s, b); });
+  };
+  i.oninput=draw;
+  i.onkeydown=e=>{ if(e.key==="Enter"){ e.preventDefault(); const f=r.querySelector(".schrow"); if(f) f.click(); } };
+  return draw;
+}
 function gate(){
   app.innerHTML = `<div class="hero"><div class="wrap"><h1>${S.name}</h1><p>اختر الخدمة اللي محتاجها</p>
   <input id="gs" class="gsearch" type="search" placeholder="🔎 ابحث عن مدرسة أو خدمة (مثال: شكوى، نقل، اسم مدرسة)"></div></div>
@@ -283,13 +314,13 @@ async function admins(){
   <div class="box"><b>قائمة المدارس</b><p class="muted">${rows.map(r=>esc(r.school)).join(" · ")}</p></div>`
   :`<div class="box"><b>البيانات</b><p class="muted">ستُعرض هنا أعداد الفصول والعجز والزيادة لكل مدرسة فور اعتماد البيانات من برنامج تنسيق الإداريين.</p></div>`}
   </div>`;
-  wireCoord("إداري");
+  wireCoord("إداري"); wireCoordSearch();
 }
 function teachers(){
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / تنسيق المعلمين</p><h2>👨‍🏫 تنسيق المعلمين</h2>
   <div class="note">هنا تطلب تصحيح مدرستك المسجلة. كل طلب يُحفظ ويراجعه مدير الإدارة قبل اعتماده. الجداول العامة للمعلمين تُنشر بعد اعتماد البيانات.</div>
   ${coordForm("معلم")}</div>`;
-  wireCoord("معلم");
+  wireCoord("معلم"); wireCoordSearch();
 }
 function schoolInfo(s){
   const rows=[["العنوان",s.address],["مدير المدرسة",s.principal],["هاتف المدرسة",s.phone],["القرية / المنطقة",s.village],["المرحلة",s.stage]];
@@ -391,7 +422,8 @@ function linksPage(sid){
   <div class="note">قنوات يوتيوب وصفحات ومنصات تعليمية <b>مجانية</b> لكل صف ومادة. اختار مدرستك وصفك والفصل، وهتلاقي موادك بكل روابطها.</div>
   <div class="box lkbox">
     <label>1) مدرستك <span class="muted">(اختياري، بيحدد المرحلة لوحده)</span></label>
-    <input id="lkQ" type="search" placeholder="🔎 اكتب اسم مدرستك بسرعة" autocomplete="off">
+    <input id="lkQ" type="search" placeholder="🔎 اكتب أول حروف من اسم مدرستك" autocomplete="off">
+    <div id="lkQres" class="schres"></div>
     <select id="lkSch"><option value="">-- اختر المدرسة --</option>${schools.map(x=>`<option value="${x.id}"${s&&s.id==x.id?" selected":""}>${esc(x.name)} - ${esc(x.stage)}</option>`).join("")}</select>
     <label>2) المرحلة</label>
     <select id="lkStg"><option value="">-- اختر المرحلة --</option>${STAGES.map(x=>`<option${st0===x?" selected":""}>${x}</option>`).join("")}</select>
@@ -405,15 +437,7 @@ function linksPage(sid){
   const $=id=>document.getElementById(id);
   const sch=$("lkSch"), stg=$("lkStg"), gr=$("lkGr"), tr=$("lkTr"), sub=$("lkSub"), out=$("lkOut");
   const schBase = sch.innerHTML;
-  const lkQ = $("lkQ");
-  if(lkQ) lkQ.oninput = ()=>{
-    const q = lkQ.value.trim();
-    if(!q){ sch.innerHTML = schBase; return; }
-    const nq = nrm(q), sqq = sq(q);
-    const hits = schools.filter(x=>{ const h = nrm(x.name+" "+x.village); return h.includes(nq) || sq(h).includes(sqq); });
-    sch.innerHTML = `<option value="">-- اختر المدرسة --</option>` + hits.slice(0,50).map(x=>`<option value="${x.id}">${esc(x.name)} - ${esc(x.stage)}</option>`).join("");
-    if(hits.length===1){ sch.value = hits[0].id; sch.onchange(); }
-  };
+  wireSchSearch("lkQ","lkQres",(s)=>{ sch.value = s.id; sch.onchange(); const r=$("lkQres"); if(r) r.innerHTML=""; });
   const fillGrades = ()=>{
     const list = GRADES[stg.value]||[];
     gr.innerHTML = `<option value="">-- اختر الصف --</option>`+list.map(x=>`<option>${x}</option>`).join("");
@@ -476,6 +500,7 @@ function complaintPage(sid){
   const sel = schools.find(x=>x.id==sid);
   pageShell("✉️ رسالة أو شكوى","شكوى",`<div class="note">⚠️ لا تكتب رقمك القومي ولا بيانات حساسة في النص. ستحصل على رقم متابعة تعرف به حالة الشكوى.</div>
   <div class="box step" id="s1"><b>الخطوة 1 من 3: المدرسة والقسم</b>
+   <input id="csq" type="search" placeholder="🔎 اكتب أول حروف من اسم مدرستك" autocomplete="off"><div id="csqres" class="schres"></div>
    <select id="cs"><option value="">-- اختر المدرسة --</option>${schools.map(s=>`<option value="${esc(s.name)}"${sel&&sel.id==s.id?" selected":""}>${esc(s.name)}</option>`).join("")}</select>
    <select id="cd">${depts.map(d=>`<option>${d}</option>`).join("")}</select>
    <button class="btn" type="button" id="n1">التالي</button></div>
@@ -484,6 +509,7 @@ function complaintPage(sid){
    <button class="btn" type="button" id="n2">التالي</button></div>
   <div class="box step" id="s3" style="display:none"><b>الخطوة 3 من 3: إرسال</b><p id="cs3"></p>
    <button class="btn" type="button" id="cgo">إرسال</button><div id="cst" class="muted"></div></div>`);
+  wireSchSearch("csq","csqres",(s)=>{ const cs=document.getElementById("cs"); if(cs) cs.value = s.name; const r=document.getElementById("csqres"); if(r) r.innerHTML=""; });
   const sh=n=>["s1","s2","s3"].forEach((x,i)=>document.getElementById(x).style.display=(i+1===n?"":"none"));
   document.getElementById("n1").onclick=()=>{ if(!document.getElementById("cs").value){document.getElementById("cs").focus();return;} sh(2); };
   document.getElementById("n2").onclick=()=>{ const t=document.getElementById("ct").value.trim(); if(t.length<5){document.getElementById("ct").focus();return;} document.getElementById("cs3").textContent="المدرسة: "+document.getElementById("cs").value+" · القسم: "+document.getElementById("cd").value; sh(3); };
