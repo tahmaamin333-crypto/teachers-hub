@@ -34,8 +34,11 @@ async function check(url) {
     if (g) { r = g; code = g.status; }
     else if (r) { /* احتفظ بكود HEAD */ }
   }
-  const alive = (code >= 200 && code < 400) || BLOCKED_BUT_ALIVE.has(code);
-  return { ok: alive, code };
+  // 5xx من سيرفرات الحماية (زي 522) مش دليل إن الرابط ميت، فبنسيبه ظاهر للطلاب
+  const serverError = code >= 500 && code < 600;
+  const dead = code === 0 || code === 404 || code === 410;
+  const ok = !dead;
+  return { ok, code, note: serverError ? 'server-error' : (BLOCKED_BUT_ALIVE.has(code) ? 'bot-block' : '') };
 }
 
 function loadLinks() {
@@ -57,7 +60,7 @@ for (let i = 0; i < urls.length; i += 6) {
   const res = await Promise.all(batch.map(async u => {
     const c = await check(u);
     console.log((c.ok ? 'OK  ' : 'BAD ') + c.code + ' ' + u);
-    return { url: u, ok: c.ok, code: c.code, checked: new Date().toISOString() };
+    return { url: u, ok: c.ok, code: c.code, note: c.note || '', checked: new Date().toISOString() };
   }));
   links.push(...res);
 }
