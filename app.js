@@ -547,8 +547,10 @@ function nwDate(d){ if(!d) return ""; const t=new Date(d); if(isNaN(t)) return S
   const that=new Date(t.getFullYear(),t.getMonth(),t.getDate()), diff=Math.round((today-that)/day);
   if(diff===0) return "اليوم"; if(diff===1) return "أمس"; if(diff>1&&diff<8) return "قبل "+diff+" أيام";
   return String(t.getDate()).padStart(2,"0")+"/"+String(t.getMonth()+1).padStart(2,"0")+"/"+t.getFullYear(); }
+let NWREPEAT={};
 function nwCard(it){
-  const img=it.image?`<img class="nwimg" src="${esc(it.image)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`:`<span class="nwimg nwph">📰</span>`;
+  const useImg=it.image&&!NWREPEAT[it.image];
+  const img=useImg?`<img class="nwimg" src="${esc(it.image)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`:`<span class="nwimg nwph">📰</span>`;
   return `<a class="nwcard" href="${esc(it.url)}" target="_blank" rel="noopener">${img}<span class="nwtxt"><b>${esc(it.title)}</b><small>${esc(it.excerpt||"")}</small><span class="nwrow"><span class="tag">${esc(it.source||"")}</span><span class="nwdate">${esc(nwDate(it.date))}</span></span></span></a>`;
 }
 function nwRender(){
@@ -572,6 +574,8 @@ async function newsPage(){
   try{ const r=await fetch("news.json?v="+Date.now(),{cache:"no-store"}); d=await r.json(); }catch(e){ d=null; }
   if(!d||!d.items||!d.items.length){ const l=document.getElementById("nwlist"); if(l) l.innerHTML="<p class='muted'>الأخبار مش متاحة دلوقتي. جرّب تحديث الصفحة بعد شوية.</p>"; return; }
   NW.items=d.items;
+  const ic={}; NW.items.forEach(it=>{ if(it.image) ic[it.image]=(ic[it.image]||0)+1; });
+  NWREPEAT={}; Object.keys(ic).forEach(k=>{ if(ic[k]>2) NWREPEAT[k]=1; });
   const names={}; (d.sources||[]).forEach(s=>names[s.id]=s.name);
   const cnt={}; NW.items.forEach(it=>cnt[it.sourceId]=(cnt[it.sourceId]||0)+1);
   const chips=document.getElementById("nwchips");
