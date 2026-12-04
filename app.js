@@ -211,7 +211,8 @@ const SERVICES = [
   {n:"لوحة مدير الإدارة",d:"أرقام إجمالية والطلبات المتأخرة (للمدير فقط)",h:"#/director",ic:"📊",kw:"مدير لوحة احصائيات"}
 ];
 const tile = s=>`<a class="tile" href="${s.h}"><div class="ic">${s.ic}</div><b>${s.n}</b><small>${s.d}</small></a>`;
-function nrm(s){ return String(s||"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه"); }
+function nrm(s){ return String(s||"").replace(/[\u064B-\u0652\u0640]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ئ/g,"ي").replace(/ؤ/g,"و").replace(/ة/g,"ه").replace(/\s+/g," ").trim(); }
+const sq = s => nrm(s).replace(/\s+/g,"");
 function gate(){
   app.innerHTML = `<div class="hero"><div class="wrap"><h1>${S.name}</h1><p>اختر الخدمة اللي محتاجها</p>
   <input id="gs" class="gsearch" type="search" placeholder="🔎 ابحث عن مدرسة أو خدمة (مثال: شكوى، نقل، اسم مدرسة)"></div></div>
@@ -226,7 +227,8 @@ function gate(){
     if(!q){ r.innerHTML=""; h.style.display=""; return; }
     h.style.display="none";
     const sv=SERVICES.filter(s=>nrm(s.n+" "+s.d+" "+s.kw).includes(q));
-    const sc=schools.filter(s=>nrm(s.name+" "+s.village).includes(q)).slice(0,25);
+    const qq=sq(gs.value);
+    const sc=schools.filter(s=>{const h=nrm(s.name+" "+s.village);return h.includes(q)||sq(h).includes(qq);}).slice(0,30);
     r.innerHTML=(sv.length?`<h2>خدمات</h2><div class="grid">${sv.map(tile).join("")}</div>`:"")+
       (sc.length?`<h2>مدارس</h2>${sc.map(s=>`<a class="sc" href="#/school/${s.id}/info"><span><b>${esc(s.name)}</b> <span class="tag">${esc(s.stage)}</span> <small>${esc(s.village)}</small></span><span>صفحة المدرسة ←</span></a>`).join("")}`:"")+
       ((sv.length||sc.length)?"":"<p>لا توجد نتائج. جرب كلمة أخرى.</p>");
@@ -241,9 +243,10 @@ function picker(role){
   let showAll=false;
   const draw = ()=>{
     const q=document.getElementById("q").value.trim(), st=document.getElementById("st").value;
-    const l=schools.filter(s=>(!st||s.stage===st)&&(!q||(s.name+s.village).includes(q)));
+    const nq=nrm(q), sqq=sq(q);
+    const l=schools.filter(s=>(!st||s.stage===st)&&(!q||nrm(s.name+" "+s.village).includes(nq)||sq(s.name+" "+s.village).includes(sqq)));
     const lim = showAll?l.length:15;
-    document.getElementById("list").innerHTML = (l.length?l.slice(0,lim).map(s=>`<a class="sc" href="#/school/${s.id}/${role}"><span><b>${s.name}</b> <span class="tag">${s.stage}</span> <small>${s.village}</small></span><span>دخول ←</span></a>`).join("")+(l.length>lim?`<button class="btn" type="button" id="more">عرض كل النتائج (${l.length})</button>`:""):"<p>لا توجد نتائج</p>");
+    document.getElementById("list").innerHTML = (l.length?l.slice(0,lim).map(s=>`<a class="sc" href="#/school/${s.id}/${role}"><span><b>${s.name}</b> <span class="tag">${s.stage}</span> <small>${s.village}</small></span><span>دخول ←</span></a>`).join("")+(l.length>lim?`<button class="btn" type="button" id="more">عرض كل النتائج (${l.length})</button>`:""):"<p>لا توجد نتائج. جرّب جزء من اسم المدرسة أو القرية.</p>");
     const mb=document.getElementById("more"); if(mb) mb.onclick=()=>{showAll=true;draw();};
   };
   document.getElementById("q").oninput=draw; document.getElementById("st").onchange=draw; draw();
@@ -388,6 +391,7 @@ function linksPage(sid){
   <div class="note">قنوات يوتيوب وصفحات ومنصات تعليمية <b>مجانية</b> لكل صف ومادة. اختار مدرستك وصفك والفصل، وهتلاقي موادك بكل روابطها.</div>
   <div class="box lkbox">
     <label>1) مدرستك <span class="muted">(اختياري، بيحدد المرحلة لوحده)</span></label>
+    <input id="lkQ" type="search" placeholder="🔎 اكتب اسم مدرستك بسرعة" autocomplete="off">
     <select id="lkSch"><option value="">-- اختر المدرسة --</option>${schools.map(x=>`<option value="${x.id}"${s&&s.id==x.id?" selected":""}>${esc(x.name)} - ${esc(x.stage)}</option>`).join("")}</select>
     <label>2) المرحلة</label>
     <select id="lkStg"><option value="">-- اختر المرحلة --</option>${STAGES.map(x=>`<option${st0===x?" selected":""}>${x}</option>`).join("")}</select>
@@ -400,6 +404,16 @@ function linksPage(sid){
   <div id="lkOut"><p class="muted">جاري تحميل قائمة الروابط...</p></div>`);
   const $=id=>document.getElementById(id);
   const sch=$("lkSch"), stg=$("lkStg"), gr=$("lkGr"), tr=$("lkTr"), sub=$("lkSub"), out=$("lkOut");
+  const schBase = sch.innerHTML;
+  const lkQ = $("lkQ");
+  if(lkQ) lkQ.oninput = ()=>{
+    const q = lkQ.value.trim();
+    if(!q){ sch.innerHTML = schBase; return; }
+    const nq = nrm(q), sqq = sq(q);
+    const hits = schools.filter(x=>{ const h = nrm(x.name+" "+x.village); return h.includes(nq) || sq(h).includes(sqq); });
+    sch.innerHTML = `<option value="">-- اختر المدرسة --</option>` + hits.slice(0,50).map(x=>`<option value="${x.id}">${esc(x.name)} - ${esc(x.stage)}</option>`).join("");
+    if(hits.length===1){ sch.value = hits[0].id; sch.onchange(); }
+  };
   const fillGrades = ()=>{
     const list = GRADES[stg.value]||[];
     gr.innerHTML = `<option value="">-- اختر الصف --</option>`+list.map(x=>`<option>${x}</option>`).join("");
