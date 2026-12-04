@@ -372,8 +372,12 @@ function vcard(r, st){
     return `<a class="lkcard" href="${esc(r.url)}" target="_blank" rel="noopener nofollow"><span class="lkic">🔗</span><span class="lkbody"><b>${esc(title)}</b>${note?`<small>${esc(note)}</small>`:""}</span><span class="lkgo">افتح ←</span></a>`;
   }
   const embed = info.embed || ((st&&st.kind==="playlist") ? "https://www.youtube-nocookie.com/embed/videoseries?list="+((r.url.match(/[?&]list=([\w-]+)/)||[])[1]||"")+"&rel=0" : "");
+  const ic = thumb ? `<img src="${esc(thumb)}" alt="" loading="lazy"><span class="vplay">▶</span>`
+    : (kind==="playlist"
+      ? `<span class="vico"><svg viewBox="0 0 24 24" width="34" height="34" fill="#fff" aria-hidden="true"><path d="M3 6h11v2H3zm0 5h11v2H3zm0 5h7v2H3z"/><path d="M16 8.5l6 3.75-6 3.75z"/></svg></span>`
+      : `<span class="vplay">▶</span>`);
   return `<div class="vcard" data-embed="${esc(embed)}">
-    <button class="vthumb" type="button" aria-label="تشغيل الفيديو">${thumb?`<img src="${esc(thumb)}" alt="" loading="lazy">`:""}<span class="vplay">▶</span></button>
+    <button class="vthumb${thumb?"":" noimg"}" type="button" aria-label="${kind==="playlist"?"تشغيل قائمة التشغيل":"تشغيل الفيديو"}">${ic}</button>
     <div class="vmeta"><b>${esc(title)}</b>${note?`<small>${esc(note)}</small>`:""}<a class="vlink" href="${esc(r.url)}" target="_blank" rel="noopener nofollow">فتح على يوتيوب ←</a></div>
   </div>`;
 }
