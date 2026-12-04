@@ -1,0 +1,31 @@
+name: المذكرات والملخصات
+on:
+  schedule:
+    # 12:00 UTC = 2:00 مساءً بتوقيت القاهرة في الشتاء (في الصيف 3:00 بسبب التوقيت الصيفي)
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  notes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: جمع المذكرات
+        run: node tools/notes.mjs
+        env:
+          NOTES_SYNC_URL: ${{ secrets.NOTES_SYNC_URL }}
+      - name: حفظ المذكرات
+        run: |
+          git config user.name "notes-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add notes.json
+          if git diff --staged --quiet; then
+            echo "مفيش مذكرات جديدة"
+          else
+            git commit -m "تحديث المذكرات والملخصات"
+            git push
+          fi
