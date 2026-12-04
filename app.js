@@ -421,7 +421,7 @@ function linksPage(sid){
     $("lkSubWrap").style.display="none";
   };
   fillGrades();
-  sch.onchange = ()=>{ const x=schools.find(y=>y.id==sch.value); if(x&&stageOf(x.stage)){ stg.value=stageOf(x.stage); fillGrades(); out.innerHTML=""; } };
+  sch.onchange = ()=>{ const x=schools.find(y=>y.id==sch.value); if(!x) return; if(stageOf(x.stage)){ stg.value=stageOf(x.stage); fillGrades(); out.innerHTML=""; } else { out.innerHTML = `<p class="muted">مدرسة ${esc(x.stage)}: اختار المرحلة والصف اللي بتدرس فيهم من القوائم.</p>`; } };
   stg.onchange = ()=>{ fillGrades(); out.innerHTML=`<p class="muted">اختار الصف.</p>`; };
   gr.onchange = ()=>loadSubjects();
   tr.onchange = ()=>loadSubjects();
