@@ -346,6 +346,37 @@ const GRADES = {
 const stageOf = st => st==="ثانوي فني" ? "ثانوي" : (GRADES[st] ? st : "");
 const TYPE_IC = {"يوتيوب":"▶️","فيسبوك":"📘","منصة":"🌐","أخرى":"🔗"};
 let LKMETA = null, LKREQ = 0;
+
+function ytInfo(url){
+  const u = String(url||"");
+  let m = u.match(/(?:youtube\.com\/watch\?(?:[^#]*&)?v=|youtu\.be\/|youtube\.com\/shorts\/|youtube\.com\/embed\/|youtube\.com\/live\/)([\w-]{11})/);
+  if(m) return {kind:"video", id:m[1], embed:"https://www.youtube-nocookie.com/embed/"+m[1]+"?rel=0&modestbranding=1"};
+  m = u.match(/[?&]list=([\w-]+)/);
+  if(m && /youtube\.com/.test(u)) return {kind:"playlist", id:m[1], embed:"https://www.youtube-nocookie.com/embed/videoseries?list="+m[1]+"&rel=0&modestbranding=1"};
+  return {kind:"other", id:null, embed:null};
+}
+let LKST = null;
+async function loadStatus(){
+  if(LKST) return LKST;
+  try{ const r = await fetch("links-status.json?t="+Math.floor(Date.now()/300000)); const d = await r.json(); LKST = {}; (d.links||[]).forEach(x=>{ LKST[x.url]=x; }); }
+  catch(e){ LKST = {}; }
+  return LKST;
+}
+function vcard(r, st){
+  const info = ytInfo(r.url);
+  const kind = (st && st.kind) || info.kind;
+  const title = (st && st.title) || r.name || "فيديو";
+  const thumb = (st && st.thumb) || (info.kind==="video" ? "https://i.ytimg.com/vi/"+info.id+"/hqdefault.jpg" : "");
+  const note = r.note || "";
+  if(kind === "other"){
+    return `<a class="lkcard" href="${esc(r.url)}" target="_blank" rel="noopener nofollow"><span class="lkic">🔗</span><span class="lkbody"><b>${esc(title)}</b>${note?`<small>${esc(note)}</small>`:""}</span><span class="lkgo">افتح ←</span></a>`;
+  }
+  const embed = info.embed || ((st&&st.kind==="playlist") ? "https://www.youtube-nocookie.com/embed/videoseries?list="+((r.url.match(/[?&]list=([\w-]+)/)||[])[1]||"")+"&rel=0" : "");
+  return `<div class="vcard" data-embed="${esc(embed)}">
+    <button class="vthumb" type="button" aria-label="تشغيل الفيديو">${thumb?`<img src="${esc(thumb)}" alt="" loading="lazy">`:""}<span class="vplay">▶</span></button>
+    <div class="vmeta"><b>${esc(title)}</b>${note?`<small>${esc(note)}</small>`:""}<a class="vlink" href="${esc(r.url)}" target="_blank" rel="noopener nofollow">فتح على يوتيوب ←</a></div>
+  </div>`;
+}
 function linksPage(sid){
   const s = sid ? schools.find(x=>x.id==sid) : null;
   const st0 = s ? stageOf(s.stage) : "";
@@ -392,21 +423,33 @@ function linksPage(sid){
     const req = ++LKREQ;
     out.innerHTML = `<p class="muted">جاري تحميل الروابط...</p>`;
     const q = S.visitorsEndpoint+"?action=links&stage="+encodeURIComponent(stg.value)+"&grade="+encodeURIComponent(gr.value)+"&term="+encodeURIComponent(tr.value)+(sub.value?"&subject="+encodeURIComponent(sub.value):"");
-    const rows = await jsonp(q,"l");
+    const rows0 = await jsonp(q,"l");
     if(req!==LKREQ) return;
-    if(!rows){ out.innerHTML = `<p class="muted">مش قادر أحمّل الروابط دلوقتي. جرّب تاني بعد شوية.</p>`; return; }
-    const good = rows.filter(r=>r.status!=="مكسور");
-    const bad = rows.length-good.length;
-    if(!good.length){ out.innerHTML = `<div class="box"><b>لسه مفيش روابط للصف ده</b><p class="muted">إحنا بنجمع الروابط صف صف ومادة مادة وبتتضاف أول بأول. جرّب تاني بعد يومين، ولو عندك قناة أو صفحة بتفيدك ابعتلنا على واتساب ${esc(S.phone)}.</p></div>`; return; }
+    if(!rows0){ out.innerHTML = `<p class="muted">مش قادر أحمّل الروابط دلوقتي. جرّب تاني بعد شوية.</p>`; return; }
+    const ST = await loadStatus();
+    if(req!==LKREQ) return;
+    const alive = rows0.filter(r=>{ const st=ST[r.url]; return !(st && st.ok===false); });
+    const bad = rows0.length - alive.length;
+    const vids = alive.filter(r=>{ const st=ST[r.url]; const k=(st&&st.kind)||ytInfo(r.url).kind; return k!=="other"; });
+    const others = alive.filter(r=>{ const st=ST[r.url]; const k=(st&&st.kind)||ytInfo(r.url).kind; return k==="other"; });
+    if(!alive.length){ out.innerHTML = `<div class="box"><b>لسه مفيش فيديوهات للجزء ده</b><p class="muted">إحنا بنجمع فيديوهات لكل مادة وصف وفصل، وبتتضاف أول بأول. جرّب تاني بعد يومين، ولو عندك قناة بتفيدك ابعتلنا على واتساب ${esc(S.phone)}.</p></div>`; return; }
     const bySub = {};
-    good.forEach(r=>{ const k=r.subject||"مواد عامة"; (bySub[k]=bySub[k]||[]).push(r); });
+    const list = vids.length ? vids : others;
+    list.forEach(r=>{ const k=r.subject||"مواد عامة"; (bySub[k]=bySub[k]||[]).push(r); });
     out.innerHTML = Object.keys(bySub).map(sname=>`
       <div class="box lksec"><h3>${esc(sname)}</h3>
-      ${bySub[sname].map(r=>`<a class="lkcard" href="${esc(r.url)}" target="_blank" rel="noopener nofollow">
-        <span class="lkic">${TYPE_IC[r.type]||"🔗"}</span>
-        <span class="lkbody"><b>${esc(r.name||r.type)}</b>${r.note?`<small>${esc(r.note)}</small>`:""}</span>
-        <span class="lkgo">افتح ←</span></a>`).join("")}
-      </div>`).join("") + (bad?`<p class="muted"><small>اتشال ${bad} رابط لأنهم مش شغالين دلوقتي، وبنفحصهم كل يوم.</small></p>`:"") + `<div class="note">الروابط لمواقع خارجية مجانية وبتتفتح في تاب جديد. لو رابط مش شغال قوللنا على واتساب ${esc(S.phone)}.</div>`;
+      ${bySub[sname].map(r=>vcard(r, ST[r.url])).join("")}
+      </div>`).join("")
+      + (vids.length?"":`<div class="note">الروابط المتاحة دلوقتي لسه صفحات مصادر مش فيديوهات مباشرة، وبنستبدلها بفيديوهات لكل درس.</div>`)
+      + (bad?`<p class="muted"><small>اتشال ${bad} رابط لأنهم مش شغالين دلوقتي، وبنفحصهم كل يوم.</small></p>`:"")
+      + `<div class="note">كل رابط بيفتح فيديو أو قائمة تشغيل للدرس نفسه. لو فيديو مش شغال قوللنا على واتساب ${esc(S.phone)}.</div>`;
+    out.querySelectorAll(".vcard").forEach(c=>{
+      const b=c.querySelector(".vthumb");
+      if(!b) return;
+      b.onclick=()=>{ const e=c.getAttribute("data-embed"); if(!e) return;
+        const f=document.createElement("iframe"); f.src=e+"&autoplay=1"; f.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"; f.allowFullscreen=true; f.loading="lazy";
+        c.innerHTML=""; c.appendChild(f); };
+    });
   }
 }
 function pageShell(title, crumb, body){ app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / ${crumb}</p><h2>${title}</h2>${body}</div>`; }
