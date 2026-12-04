@@ -381,7 +381,8 @@ function linksPage(sid){
     if(!gr.value){ out.innerHTML = `<p class="muted">اختار الصف الأول.</p>`; return; }
     if(!tr.value){ out.innerHTML = `<p class="muted">اختار الفصل الدراسي.</p>`; return; }
     if(!LKMETA){ out.innerHTML = `<p class="muted">جاري التحميل...</p>`; LKMETA = (await jsonp(S.visitorsEndpoint+"?action=linkmeta","m")) || []; }
-    const subs = [...new Set(LKMETA.filter(m=>m.grade===gr.value && (m.term===tr.value||m.term==="العام")).map(m=>m.subject))].filter(x=>x && x!=="كل المواد");
+    const stgv = stg.value;
+    const subs = [...new Set(LKMETA.filter(m=>(m.grade===gr.value || (m.grade==="كل الصفوف" && (!stgv || !m.stage || m.stage===stgv))) && (m.term===tr.value||m.term==="العام")).map(m=>m.subject))].filter(x=>x && x!=="كل المواد");
     sub.innerHTML = `<option value="">كل المواد (${subs.length})</option>`+subs.map(x=>`<option>${esc(x)}</option>`).join("");
     $("lkSubWrap").style.display = subs.length? "block":"none";
     drawLinks();
@@ -390,7 +391,7 @@ function linksPage(sid){
     if(!gr.value||!tr.value) return;
     const req = ++LKREQ;
     out.innerHTML = `<p class="muted">جاري تحميل الروابط...</p>`;
-    const q = S.visitorsEndpoint+"?action=links&grade="+encodeURIComponent(gr.value)+"&term="+encodeURIComponent(tr.value)+(sub.value?"&subject="+encodeURIComponent(sub.value):"");
+    const q = S.visitorsEndpoint+"?action=links&stage="+encodeURIComponent(stg.value)+"&grade="+encodeURIComponent(gr.value)+"&term="+encodeURIComponent(tr.value)+(sub.value?"&subject="+encodeURIComponent(sub.value):"");
     const rows = await jsonp(q,"l");
     if(req!==LKREQ) return;
     if(!rows){ out.innerHTML = `<p class="muted">مش قادر أحمّل الروابط دلوقتي. جرّب تاني بعد شوية.</p>`; return; }
