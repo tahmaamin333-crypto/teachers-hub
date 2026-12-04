@@ -1,7 +1,435 @@
 {
- "generatedAt": null,
- "total": 0,
- "okCount": 0,
- "brokenCount": 0,
- "links": []
+ "generatedAt": "2026-12-04T16:10:52.127Z",
+ "total": 61,
+ "okCount": 58,
+ "brokenCount": 3,
+ "links": [
+  {
+   "url": "https://www.youtube.com/channel/UCnxju7_Ug6VbC6en6tBL6Aw",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:09:50.751Z"
+  },
+  {
+   "url": "https://study.moe.gov.eg/",
+   "ok": false,
+   "code": 0,
+   "note": "",
+   "checked": "2026-12-04T16:09:50.518Z"
+  },
+  {
+   "url": "https://www.nafham.com/egypt",
+   "ok": true,
+   "code": 522,
+   "note": "server-error",
+   "checked": "2026-12-04T16:10:25.215Z"
+  },
+  {
+   "url": "https://darslab.com/eg/ar/eg1/",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:09:50.742Z"
+  },
+  {
+   "url": "https://darslab.com/eg/ar/eg2/",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:09:50.701Z"
+  },
+  {
+   "url": "https://darslab.com/eg/ar/eg3/",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:09:50.701Z"
+  },
+  {
+   "url": "https://darslab.com/eg/ar/eg4/",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:25.482Z"
+  },
+  {
+   "url": "https://darslab.com/eg/ar/eg5/",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:25.477Z"
+  },
+  {
+   "url": "https://darslab.com/eg/ar/eg6/",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:25.540Z"
+  },
+  {
+   "url": "https://darslab.com/eg/ar/eg9/",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:25.481Z"
+  },
+  {
+   "url": "https://darslab.com/eg/ar/eg12/",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:25.476Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL72rCS-zMk3o9ovTdZygIe_2PBf7waUby",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.020Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLGBBG9cwxqg0LZ4-lgJR08n-jv7MAfHXA",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.189Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL0H_5tDD3kQigqVSSN1R8JMsDAt3HiHEB",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.376Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLxa41Uq7UK-Mn7_1BmrvFaHkNctbSO30_",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.210Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL1_y1lQKjrk7cU6G04eoon7cxG4NIkngG",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.364Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLpybSqhnKfzaxYbGC-NGMKYTiE9YkA8Cq",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.213Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL3DPpwERai4AxjABBb9Z_HzsKhOfybB5b",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.214Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLdNdsGStBEyBAuj2EDV7tt-TxaqgNUgQG",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.801Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLZ0WeJtdk7XweKPbvtWTQQrooV82mvaw8",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.637Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLGNhs_JXgFhnYoSIQ8SFrg3chsTcNpteS",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.606Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLojbeUEBKTNi8ixf6_VKlsKA80-25S00w",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.577Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLSceolq2C1zN-xnfg7SxnrSTf07-w5uPU",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.645Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLh4AHUFUSQWAHHjq1UPnxVcW4d2UkjAeL",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.733Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLNZylwdJLcQnODfeRVGbZCGqbQSI40hBC",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:27.082Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL9h91PvHimQ6xw7vLoMd0-fbeoNPP2Itw",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:27.000Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL_vPr4avLGUD0baB1V3ELijZ2k-jr3rAV",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:26.971Z"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCSpe0_RHDp4ISjPU_7T6QMw",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:27.271Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLUVSIQCx0lZ5wddc8Y_lLv-5gd0Tn9fCr",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:27.131Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLWi7wbSiA7q-_HyQIvWRcOBIPmCdG0VUO",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:27.164Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL91okR2XeNjU7x_Tq5Q1OR0QWcNmevQmN",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:27.689Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLNZylwdJLcQnQC3KoCko75ATPRuUR2o-f",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:27.440Z"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCTLGSi_pWyjN4BVtkQb31ow",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:30.204Z"
+  },
+  {
+   "url": "https://www.youtube.com/@elkheta-senior3",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:27.721Z"
+  },
+  {
+   "url": "https://www.youtube.com/@RedaElFaroukOfficial",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:27.575Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLp22-4PivYmJxp3KmAFNyt2pkrU_5Apln",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:27.510Z"
+  },
+  {
+   "url": "https://www.youtube.com/@PhysicsMahmoudMagdy",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:30.671Z"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UC-UFRG_myS21r_l3WjMkSOw",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:30.505Z"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCYefsYxZqaiQMFpw1PCvVVQ",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:30.575Z"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCk3u9fkpnoRGXC7M7ltuoOw",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:30.407Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLHbkh6Reg8jzxzI81fkNXFisGVvCJnaPH",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:30.362Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL4YHkaY0mu9Cp3ItTuntDNZkfY1y3NiYc",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:30.569Z"
+  },
+  {
+   "url": "https://moe.gov.eg/ar/elearningenterypage/",
+   "ok": true,
+   "code": 403,
+   "note": "bot-block",
+   "checked": "2026-12-04T16:10:31.310Z"
+  },
+  {
+   "url": "https://moe.gov.eg/ar/educationalplatform/",
+   "ok": true,
+   "code": 403,
+   "note": "bot-block",
+   "checked": "2026-12-04T16:10:31.342Z"
+  },
+  {
+   "url": "https://studentbooks.moe.gov.eg/books/",
+   "ok": true,
+   "code": 403,
+   "note": "bot-block",
+   "checked": "2026-12-04T16:10:31.509Z"
+  },
+  {
+   "url": "https://lessons.moe.gov.eg/grade/level-1/",
+   "ok": false,
+   "code": 0,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.192Z"
+  },
+  {
+   "url": "https://lessons.moe.gov.eg/grade/level-2/",
+   "ok": false,
+   "code": 0,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.192Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLJy8v08JVVhxfrSNe04xOz8-sU2UKx0nY",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:31.117Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLJeNhwSOfEV71HXxHwvl7bXv1tEGunHKv",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.367Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL5oLG_oU5VxHXmzu9VJLpY9_jkHgucPCW",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.395Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLhoruaNx_Moif_Mx2kIFwcE7ZpDWy2faa",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.350Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLj_3jLT8h7AZaXg66XXjgPssTVMDqAE5f",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.445Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLUO3tLb1ganeZyRlgwpZyVEMr_tGN_F3H",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.489Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLp14ekVfgMspRFKpLqsQ2UqJ5dEZyZEMJ",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.387Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLchtCcAAGA9Byku-xURt8TxREtkIqCzXi",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.745Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL5oLG_oU5VxEG6KKqTycc5rTmfCwaLc4b",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.669Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLehmJ9p3RS65pRD3Uex_64B7i684z-fLC",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.761Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLhoruaNx_MoicQERYhTt7Lr8Eyf9gL1wI",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.856Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL1FPVISya9TLibkjdC7htkBJdIecWRd1Y",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.810Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PLJwyTXdjPfG3dz8k-aov61Pqbei3yTUcT",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:51.873Z"
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL5oLG_oU5VxEkfqAXA5fhUkbRD9EDuTf3",
+   "ok": true,
+   "code": 200,
+   "note": "",
+   "checked": "2026-12-04T16:10:52.127Z"
+  }
+ ]
 }
