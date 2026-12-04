@@ -203,6 +203,7 @@ const SERVICES = [
   {n:"التقويم",d:"امتحانات وإجازات وتقديم رياض الأطفال",h:"#/calendar",ic:"📅",pub:1,kw:"تقويم امتحانات اجازات رياض اطفال تقديم مواعيد"},
   {n:"الأخبار",d:"أخبار وفعاليات الإدارة بالصور",h:"#/news",ic:"📰",pub:1,kw:"اخبار فعاليات صور"},
   {n:"النماذج والتعاميم",d:"نماذج جاهزة للطباعة",h:"#/library",ic:"🗃️",pub:1,kw:"نماذج تعاميم طباعة اجازة"},
+  {n:"المذكرات والملخصات",d:"مذكرات ومراجعات لكل صف وترم",h:"#/notes",ic:"📚",pub:1,kw:"مذكرات ملخصات مراجعات كتب pdf وورد صف ترم ابتدائي اعدادي ثانوي"},
   {n:"دليل الإجراءات والأسئلة الشائعة",d:"الأوراق المطلوبة والخطوات",h:"#/faq",ic:"❓",pub:1,kw:"اسئلة شائعة اوراق مطلوبة نقل اجراءات دليل"},
   {n:"روابط خدمات الوزارة",d:"روابط رسمية لخدمات الوزارة",h:"#/gov",ic:"🔗",pub:1,kw:"وزارة نتيجة خدمات روابط رسمية"},
   {n:"روابط تعلم مجانية",d:"يوتيوب ومنصات لكل صف ومادة",h:"#/links",ic:"🎬",pub:1,kw:"روابط تعلم يوتيوب فيسبوك منصات مجانية شرح مذكرات مراجعة صف مادة دروس"},
@@ -639,6 +640,49 @@ async function libraryPage(){
   if(bb){ if(bl.length) bb.innerHTML="ℹ️ مصادر رسمية مش مفتوحة للقراءة الآلية دلوقتي: "+bl.map(x=>esc(x.note||x.url)).join(" · ")+". بنحاول تاني كل يوم."; else bb.style.display="none"; }
   fmRender();
 }
+const NT={items:[],q:"",stage:"",grade:0,term:0};
+function ntRender(){
+  const box=document.getElementById("ntlist"); if(!box) return;
+  const q=arNorm(NT.q);
+  const rows=NT.items.filter(it=>{
+    if(NT.stage && it.stage!==NT.stage) return false;
+    if(NT.grade && Number(it.grade)!==NT.grade) return false;
+    if(NT.term && Number(it.term)!==NT.term) return false;
+    if(!q) return true;
+    const t=arNorm(it.title)+" "+arNorm(it.host||"");
+    return t.includes(q) || arNorm(it.title).split(" ").some(w=>w.startsWith(q));
+  });
+  box.innerHTML=rows.length?rows.map(it=>`<a class="sc" href="${esc(it.url)}" target="_blank" rel="noopener"><span><b>${esc(it.title)}</b><br><small>${esc(it.stage||"")}${it.grade?" · الصف "+it.grade:""}${it.term?" · الترم "+(it.term===2?"الثاني":"الأول"):""} · ${esc(it.host||"")}${it.trust==="verified"?" · <span class=\"fmb ok\">مراجعة</span>":""}</small></span><span>فتح ←</span></a>`).join(""):`<p class="muted">مفيش مذكرة مطابقة للاختيار ده. جرّب مرحلة أو صف تاني.</p>`;
+  const m=document.getElementById("ntmeta"); if(m) m.textContent="عدد المذكرات المعروضة: "+rows.length;
+}
+async function notesPage(){
+  pageShell("📚 المذكرات والملخصات","المذكرات",`<div class="note">مذكرات وملخصات ومراجعات للطلبة، مقسّمة بالمرحلة والصف والترم. كل مذكرة بتفتح على صفحتها عند صاحبها الأصلي (الموقع مش بيستضيف نسخة)، والملفات بتطلع PDF أو Word زي ما المصدر نشرها.</div>
+  <div class="box lkbox">
+    <label>المرحلة</label>
+    <select id="ntStg"><option value="">كل المراحل</option><option>ابتدائي</option><option>إعدادي</option><option>ثانوي</option></select>
+    <label>الصف</label>
+    <select id="ntGr"><option value="">كل الصفوف</option>${[1,2,3,4,5,6].map(g=>`<option value="${g}">الصف ${g}</option>`).join("")}</select>
+    <label>الترم</label>
+    <select id="ntTr"><option value="">كل الترمين</option><option value="1">الترم الأول</option><option value="2">الترم الثاني</option></select>
+    <input id="nts" class="nwsearch" placeholder="ابحث: رياضيات، لغة عربية، علوم..." autocomplete="off">
+    <div id="ntlist"><p class="muted">جاري تحميل المذكرات...</p></div>
+    <p class="muted nwmeta" id="ntmeta"></p>
+    <div class="note" id="ntblocked"></div></div>`);
+  let d=null;
+  try{ const r=await fetch("notes.json?v="+Date.now(),{cache:"no-store"}); d=await r.json(); }catch(e){ d=null; }
+  if(!d||!d.items||!d.items.length){ const l=document.getElementById("ntlist"); if(l) l.innerHTML="<p class='muted'>قائمة المذكرات مش متاحة دلوقتي. جرّب تحديث الصفحة بعد شوية.</p>"; return; }
+  NT.items=d.items; NT.stage=""; NT.grade=0; NT.term=0; NT.q="";
+  const st=document.getElementById("ntStg"), gr=document.getElementById("ntGr"), tr=document.getElementById("ntTr"), se=document.getElementById("nts");
+  if(st) st.onchange=()=>{ NT.stage=st.value; ntRender(); };
+  if(gr) gr.onchange=()=>{ NT.grade=Number(gr.value)||0; ntRender(); };
+  if(tr) tr.onchange=()=>{ NT.term=Number(tr.value)||0; ntRender(); };
+  if(se) se.oninput=()=>{ NT.q=se.value; ntRender(); };
+  const bl=((d.sources||[]).filter(x=>x.status==="unreachable"));
+  const bb=document.getElementById("ntblocked");
+  if(bb){ if(bl.length) bb.innerHTML="ℹ️ مصادر مش مفتوحة للقراءة الآلية دلوقتي: "+bl.map(x=>esc(x.note||x.url)).join(" · ")+". بنحاول تاني كل يوم.";
+    else bb.style.display="none"; }
+  ntRender();
+}
 function faqPage(){
   const F=S.faq||[];
   pageShell("❓ دليل الإجراءات والأسئلة الشائعة","الأسئلة الشائعة",F.map(x=>`<details class="box"><summary><b>${esc(x.q)}</b></summary><p>${esc(x.a)}</p></details>`).join("")+`<div class="note">الأوراق المطلوبة لكل إجراء (نقل، قيد، غيره) ستُضاف هنا بعد اعتمادها من الإدارة. لا نكتب شروطا غير مؤكدة.</div>`);
@@ -708,6 +752,7 @@ function route(){
   if(h[0]==="calendar") return calendarPage();
   if(h[0]==="news") return newsPage();
   if(h[0]==="library") return libraryPage();
+  if(h[0]==="notes") return notesPage();
   if(h[0]==="faq") return faqPage();
   if(h[0]==="gov") return govPage();
   if(h[0]==="links") return linksPage(h[1]);
