@@ -1,0 +1,404 @@
+{
+ "generatedAt": "2026-12-04T16:14:13.926Z",
+ "sources": [
+  {
+   "id": "masrawy",
+   "name": "مصراوي - التعليم",
+   "url": "https://www.masrawy.com/news/education",
+   "status": "ok",
+   "count": 12
+  },
+  {
+   "id": "edu-news",
+   "name": "أخبار التعليم",
+   "url": "https://edu-news.org/",
+   "status": "ok",
+   "count": 25
+  },
+  {
+   "id": "taleem-alyoum",
+   "name": "التعليم اليوم",
+   "url": "https://taleemalyoum.com/",
+   "status": "ok",
+   "count": 25
+  },
+  {
+   "id": "eltalim",
+   "name": "بوابة التعليم",
+   "url": "https://www.eltalim.com/",
+   "status": "empty",
+   "count": 0
+  },
+  {
+   "id": "moe",
+   "name": "وزارة التربية والتعليم",
+   "type": "blocked",
+   "url": "https://moe.gov.eg/ar/",
+   "note": "الموقع بيرفض القراءة الآلية (403)",
+   "status": "blocked",
+   "count": 0
+  },
+  {
+   "id": "gizaedu",
+   "name": "مديرية التربية والتعليم بالجيزة",
+   "type": "blocked",
+   "url": "https://www.gizaedu.net/",
+   "note": "الموقع مفيهوش أخبار، الأخبار على فيسبوك",
+   "status": "blocked",
+   "count": 0
+  },
+  {
+   "id": "facebook",
+   "name": "صفحات فيسبوك (المديرية والإدارات)",
+   "type": "blocked",
+   "url": "https://www.facebook.com/",
+   "note": "فيسبوك بيرفض القراءة الآلية",
+   "status": "blocked",
+   "count": 0
+  }
+ ],
+ "items": [
+  {
+   "title": "طالبة بجامعة العاصمة تحصد المركز الأول في بطولة الجمهورية للتايكوندو",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/4/3088862/%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%81%D9%8A-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D8%A7%D9%8A%D9%83%D9%88%D9%86%D8%AF%D9%88#education-latestNews",
+   "date": "2026-12-04T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/4/2026_12_4_11_27_16_445.webp",
+   "excerpt": "الطالبة ضحى مبارك بالفرقة الثالثة بكلية الطب بجامعة العاصمة تفوز بالمركز الأول في بطولة الجمهورية للتايكوندو | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "وزير التعليم العالي يكرم هنا جودة بعد تتويجها ببطولة العالم لتنس الطاولة",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/4/3088844/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%8A%D9%83%D8%B1%D9%85-%D9%87%D9%86%D8%A7-%D8%AC%D9%88%D8%AF%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%AA%D9%88%D9%8A%D8%AC%D9%87%D8%A7-%D8%A8%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D8%AA%D9%86%D8%B3-%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9#education-latestNews",
+   "date": "2026-12-04T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/4/2026_12_4_10_54_28_678.webp",
+   "excerpt": "كرم وزير التعليم العالي البطلة هنا جودة بعد فوزها بذهبية بطولة العالم للناشئات تحت 19 عام ا لتصبح أول مصرية وإفريقية تحقق اللقب في تاريخ البطولة | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "كيف انتهت خدمة جهاد مكين بجامعة عين شمس؟.. المادة 117 تحسم ضوابط الانقطاع",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/4/3088810/%D9%83%D9%8A%D9%81-%D8%A7%D9%86%D8%AA%D9%87%D8%AA-%D8%AE%D8%AF%D9%85%D8%A9-%D8%AC%D9%87%D8%A7%D8%AF-%D9%85%D9%83%D9%8A%D9%86-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-117-%D8%AA%D8%AD%D8%B3%D9%85-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%A7%D9%84%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9#education-latestNews",
+   "date": "2026-12-04T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/2/2026_12_2_20_31_40_819.webp",
+   "excerpt": "توضح المادة 117 من قانون تنظيم الجامعات حالات الاستقالة الحكمية عند انقطاع عضو هيئة التدريس عن العمل وشروط العودة خلال 6 أشهر وقبول العذر القهري للتفاصيل | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "تمويل كامل للدراسة بأمريكا.. رابط وشروط التقديم ببرنامج Global UGRAD",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/4/3088802/%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%83%D8%A7%D9%85%D9%84-%D9%84%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A8%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%B1%D8%A7%D8%A8%D8%B7-%D9%88%D8%B4%D8%B1%D9%88%D8%B7-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A8%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-global-ugrad-#education-latestNews",
+   "date": "2026-12-04T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/9/27/2026_9_27_0_18_6_608.webp",
+   "excerpt": "تتيح جامعة عين شمس لطلاب البكالوريوس التقديم لبرنامج global ugrad للدراسة فصل ا دراسي ا بأمريكا بتمويل كامل قبل الموعد النهائي في يناير 2027 للتفاصيل | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "35 منحة دراسية| شروط ومواعيد التدريب الصيفي بجامعة هومبولت بألمانيا",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/4/3088798/35-%D9%85%D9%86%D8%AD%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D8%B4%D8%B1%D9%88%D8%B7-%D9%88%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%B5%D9%8A%D9%81%D9%8A-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%87%D9%88%D9%85%D8%A8%D9%88%D9%84%D8%AA-%D8%A8%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7#education-latestNews",
+   "date": "2026-12-04T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/9/27/2026_9_27_0_18_6_608.webp",
+   "excerpt": "تتيح تجارة عين شمس لطلابها فرص التدريب الصيفي بجامعة هومبولت في ألمانيا 2027 عبر 35 منحة بقيمة 2250 يورو وفق شروط ومواعيد محددة للتقديم للتفاصيل | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "جامعة القاهرة تحتفل بتخريج دفعات جديدة من طلاب كلية الصيدلة",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/3/3088774/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%AA%D8%AE%D8%B1%D9%8A%D8%AC-%D8%AF%D9%81%D8%B9%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D9%86-%D8%B7%D9%84%D8%A7%D8%A8-%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A9#education-latestNews",
+   "date": "2026-12-03T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/3/2026_12_3_23_31_47_648.webp",
+   "excerpt": "جامعة القاهرة تحتفل بتخريج الدفعة 197 بكالوريوس صيدلة والدفعة 15 للصيدلة الإكلينيكية وطلاب الدراسات العليا وبرنامج الفصلين الدراسيين دفعة 2025 للتفاصيل | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "جامعة عين شمس تكشف الحالة الصحية والوضع الوظيفي للدكتور جهاد مكين",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/3/3088709/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%88%D8%B6%D8%B9-%D8%A7%D9%84%D9%88%D8%B8%D9%8A%D9%81%D9%8A-%D9%84%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D8%AC%D9%87%D8%A7%D8%AF-%D9%85%D9%83%D9%8A%D9%86#education-latestNews",
+   "date": "2026-12-03T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/3/2026_12_3_21_22_39_816.webp",
+   "excerpt": "كشفت جامعة عين شمس تفاصيل نقل الدكتور جهاد مكين إلى مستشفياتها لتلقي الرعاية الطبية موضحة ملابسات بعثته العلمية والإجراءات المتعلقة بملفه الوظيفي للتفاصيل | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "رئيس جامعة عين شمس يوجه المستشار القانوني بإعداد ملف عن حالة الدكتور جهاد",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/3/3088572/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D9%8A%D9%88%D8%AC%D9%87-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A-%D8%A8%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D9%85%D9%84%D9%81-%D8%B9%D9%86-%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D8%AC%D9%87%D8%A7%D8%AF#education-latestNews",
+   "date": "2026-12-03T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/1/2026_12_1_16_16_18_297.webp",
+   "excerpt": "إعادة دراسة الملف الوظيفي للدكتور جهاد مكين عضو هيئة التدريس السابق بكلية العلوم دراسة تفصيلية وشاملة في ضوء ملابسات الحالة وظروفها الإنسانية | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "رئيس جامعة عين شمس لـ\"مصراوي\": جهاد مكين تلقى 3 إنذارات قبل فصله إداريًا",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/3/3088571/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D9%84%D9%80-%D9%85%D8%B5%D8%B1%D8%A7%D9%88%D9%8A-%D8%AC%D9%87%D8%A7%D8%AF-%D9%85%D9%83%D9%8A%D9%86-%D8%AA%D9%84%D9%82%D9%89-3-%D8%A5%D9%86%D8%B0%D8%A7%D8%B1%D8%A7%D8%AA-%D9%82%D8%A8%D9%84-%D9%81%D8%B5%D9%84%D9%87-%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A-%D8%A7#education-latestNews",
+   "date": "2026-12-03T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2024/2/28/2024_2_28_0_1_22_805.webp",
+   "excerpt": "كشف الدكتور محمد ضياء زين العابدين رئيس جامعة عين شمس أن الدكتور جهاد مكين مدرس الجيولوجيا السابق بكلية العلوم تم إنذاره 3 مرات قبل اتخاذ قرار فصله إداري ا مؤكد ا أن الجامعة اتبعت | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "إتاحة دورات تدريبية لتعليم لغة الإشارة بمركز خدمات ذوي الإعاقة بجامعة القاهرة",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/3/3088565/%D8%A5%D8%AA%D8%A7%D8%AD%D8%A9-%D8%AF%D9%88%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D8%B4%D8%A7%D8%B1%D8%A9-%D8%A8%D9%85%D8%B1%D9%83%D8%B2-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9#education-latestNews",
+   "date": "2026-12-03T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/8/15/2026_8_15_13_0_19_741.webp",
+   "excerpt": "نظ مت جامعة القاهرة الأهلية بالتعاون مع مركز خدمات ودعم ذوي الإعاقة بجامعة القاهرة دورات تدريبية لتعليم لغة الإشارة للطلاب دون الإعاقة بهدف إكسابهم مهارات التواصل مع الأشخاص الصم و | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "بالتعاون مع صندوق مكافحة الإدمان.. طلاب حقوق عين شمس يحاكون محاكمة جنائية",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/3/3088560/-%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%85%D8%B9-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%A5%D8%AF%D9%85%D8%A7%D9%86-%D8%B7%D9%84%D8%A7%D8%A8-%D8%AD%D9%82%D9%88%D9%82-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D9%8A%D8%AD%D8%A7%D9%83%D9%88%D9%86-%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9-%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9#education-latestNews",
+   "date": "2026-12-03T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/3/2026_12_3_16_1_13_699.webp",
+   "excerpt": "نظم صندوق مكافحة وعلاج الإدمان ووزارة العدل ورشة تدريبية لطلاب حقوق عين شمس استعداد ا لتنفيذ نموذج محاكاة لمحاكمة جنائية في قضايا المخدرات بمشاركة الطلاب | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "دورة بقصر العيني تستعرض أحد آليات رسم المخ عند الأطفال",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/3/3088553/%D8%AF%D9%88%D8%B1%D8%A9-%D8%A8%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%8A-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%A3%D8%AD%D8%AF-%D8%A2%D9%84%D9%8A%D8%A7%D8%AA-%D8%B1%D8%B3%D9%85-%D8%A7%D9%84%D9%85%D8%AE-%D8%B9%D9%86%D8%AF-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84#education-latestNews",
+   "date": "2026-12-03T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/3/2026_12_3_15_50_45_765.webp",
+   "excerpt": "نظمت وحدة الفسيولوجيا الإكلينيكية للجهاز العصبي بكلية طب قصر العيني دورة تدريبية علمية دولية بعنوان أهمية رسم المخ في الفئة العمرية للأطفال the importance of eeg in pediatric age g | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "مدارس أخبار التعليم قبل الجامعي والامتحانات",
+   "url": "https://edu-news.org/ar/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "تغطية شاملة لأخبار المدارس الحكومية والخاصة والدولية والتقويم الدراسي.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "جامعات التعليم العالي والبحث العلمي",
+   "url": "https://edu-news.org/ar/%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "أحدث قرارات الجامعات، التنسيق، ومستجدات البحث العلمي والتعليم العالي.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "التعليم الفني والتكنولوجي المهارات ومسارات التدريب",
+   "url": "https://edu-news.org/ar/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D9%81%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "مستجدات مدارس التكنولوجيا التطبيقية والجامعات التكنولوجية وسوق العمل.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "السياسات والقرارات قرارات الوزارة والقوانين",
+   "url": "https://edu-news.org/ar/%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "قرارات وزارة التربية والتعليم، وزارة التعليم العالي، واللوائح المنظمة.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "مقالات وتقارير تحليل ورأي",
+   "url": "https://edu-news.org/ar/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "تحليلات عميقة وآراء خبراء حول استراتيجيات التعليم ومستقبله.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "اقتصاد واستثمار التعليم التمويل والتقنية والصفقات",
+   "url": "https://edu-news.org/ar/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%88%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "أخبار الاستثمار التعليمي، الشراكات الدولية، والمشروعات الجديدة.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "دليل المدارس والجامعات ابحث عن مدرسة أو جامعة",
+   "url": "https://edu-news.org/ar/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "دليل موثوق وشامل للمؤسسات التعليمية والبرامج الأكاديمية والاعتمادات.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث وزارة التعليم تعلن ضوابط امتحانات الشهادة الإعدادية للفصل الدراسي الأول 2027",
+   "url": "https://edu-news.org/ar/news/2026-12-04/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D8%B9%D9%84%D9%86-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "حددت وزارة التربية والتعليم موعد انطلاق امتحانات الشهادة الإعدادية في 16 يناير 2027، مع اعتماد نظام طباعة الأسئلة مركزياً لضمان السرية.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث إرشادات هامة للطلاب المقبولين بكلية الشرطة لعام 2027 قبل بدء الدراسة",
+   "url": "https://edu-news.org/ar/news/2026-12-03/%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D8%A7%D8%AA-%D9%87%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%88%D9%84%D9%8A%D9%86-%D8%A8%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D9%84%D8%B9%D8%A7%D9%85-2027-%D9%82%D8%A8%D9%84-%D8%A8%D8%AF%D8%A1/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "وجهت أكاديمية الشرطة مجموعة من التعليمات للطلاب الجدد المقبولين بالدفعة الجديدة، لضمان استكمال إجراءات الالتحاق بانتظام والاستعداد للحياة العسكرية.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث تنفيذ أكثر من ألفي لقاء دعوي بالمدارس لتعزيز الوعي بمكانة المرأة",
+   "url": "https://edu-news.org/ar/news/2026-12-03/%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%A3%D9%84%D9%81%D9%8A-%D9%84%D9%82%D8%A7%D8%A1-%D8%AF%D8%B9%D9%88%D9%8A-%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D9%88%D8%B9%D9%8A-%D8%A8%D9%85%D9%83%D8%A7%D9%86%D8%A9-%D8%A7%D9%84/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "نظمت وزارة الأوقاف آلاف اللقاءات التوعوية في المدارس ضمن مبادرة صحح مفاهيمك لتسليط الضوء على حقوق المرأة ودورها المجتمعي.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث وزير التعليم يوجه بوضع مدرسة ران القاهرة الدولية تحت الإشراف المالي",
+   "url": "https://edu-news.org/ar/news/2026-12-03/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%8A%D9%88%D8%AC%D9%87-%D8%A8%D9%88%D8%B6%D8%B9-%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D8%A5%D8%B4%D8%B1%D8%A7%D9%81/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "قررت وزارة التربية والتعليم وضع مدرسة ران القاهرة الدولية تحت الإشراف المالي والإداري على خلفية واقعة تعدي مدرس على أطفال.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث جامعة أسيوط تحتفل باليوم العالمي للغة العربية بمركز النيل",
+   "url": "https://edu-news.org/ar/news/2026-12-03/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A3%D8%B3%D9%8A%D9%88%D8%B7-%D8%AA%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D9%86%D9%8A%D9%84/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "في 3 ديسمبر، أقيمت احتفالية يوم اللغة العربية في جامعة أسيوط، برعاية مركز النيل للتنوير، وشهدت حضوراً واسعاً للقيادات الأكاديمية والطلاب.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث جامعة وادي النيل تنظم ملتقى «الإعاقة طاقة» لتكريم أبطال مصر والعالم",
+   "url": "https://edu-news.org/ar/news/2026-12-03/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%86%D9%8A%D9%84-%D8%AA%D9%86%D8%B8%D9%85-%D9%85%D9%84%D8%AA%D9%82%D9%89-%C2%AB%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%B7%D8%A7%D9%82%D8%A9%C2%BB-%D9%84%D8%AA%D9%83%D8%B1%D9%8A%D9%85-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D9%85%D8%B5%D8%B1/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "نظمت كلية العلاج الطبيعي بجامعة وادي النيل ملتقى «الإعاقة طاقة.. نحو مجتمع بلا حواجز» تزامناً مع اليوم العالمي للأشخاص ذوي الإعاقة.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث تعديل جداول امتحانات نوفمبر بالمنوفية إثر قرار تأجيلها بسبب الطقس",
+   "url": "https://edu-news.org/ar/news/2026-12-03/%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%AC%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D8%A8%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9-%D8%A5%D8%AB%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AA%D8%A3%D8%AC%D9%8A%D9%84%D9%87%D8%A7-%D8%A8%D8%B3%D8%A8%D8%A8/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "أعلنت مديرية التربية والتعليم بالمنوفية تعديل جداول اختبارات نوفمبر لجميع المراحل، عقب تأجيل امتحان الخميس بسبب سوء الأحوال الجوية.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث المديريات التعليمية تحدد ضوابط صارمة لحماية الطلاب من مخاطر سقوط الأمطار",
+   "url": "https://edu-news.org/ar/news/2026-12-03/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AF%D8%AF-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%B5%D8%A7%D8%B1%D9%85%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D9%85%D9%86-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث قطاع المعاهد الأزهرية يحدد ضوابط لجان الطلاب المرضى وامتحانات المكفوفين",
+   "url": "https://edu-news.org/ar/news/2026-12-03/%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D9%8A%D8%AD%D8%AF%D8%AF-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D9%84%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%B6%D9%89-%D9%88%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث أكاديمية الشرطة تعلن اليوم نتيجة قبول دفعة جديدة من الطلاب",
+   "url": "https://edu-news.org/ar/news/2026-12-03/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%82%D8%A8%D9%88%D9%84-%D8%AF%D9%81%D8%B9%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث تعطيل الدراسة وتأجيل امتحانات نوفمبر في 6 محافظات بسبب سوء الطقس",
+   "url": "https://edu-news.org/ar/news/2026-12-03/%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%88%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D9%81%D9%8A-6-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B3%D9%88%D8%A1-%D8%A7/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث خطوات تفعيل البريد الإلكتروني الموحد لطلاب الثانوية العامة 2027",
+   "url": "https://edu-news.org/ar/news/2026-12-03/%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%AA%D9%81%D8%B9%D9%8A%D9%84-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-2/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث استئناف الدراسة بمدارس مطروح غداً وترحيل امتحانات شهر نوفمبر للأحد والاثنين",
+   "url": "https://edu-news.org/ar/news/2026-12-02/%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A8%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%85%D8%B7%D8%B1%D9%88%D8%AD-%D8%BA%D8%AF%D8%A7-%D9%88%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%B4%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث الأزهر يتيح 50 نموذجاً استرشادياً لامتحانات القرآن الكريم لجميع المراحل الدراسية",
+   "url": "https://edu-news.org/ar/news/2026-12-02/%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D9%8A%D8%AA%D9%8A%D8%AD-50-%D9%86%D9%85%D9%88%D8%B0%D8%AC%D8%A7-%D8%A7%D8%B3%D8%AA%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%D8%A7-%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D9%84%D8%AC%D9%85%D9%8A/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث محافظة القاهرة: انتظام الدراسة غدًا بجميع المدارس ونفي شائعات تعطيلها",
+   "url": "https://edu-news.org/ar/news/2026-12-02/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%BA%D8%AF%D8%A7-%D8%A8%D8%AC%D9%85%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D9%86%D9%81%D9%8A-%D8%B4%D8%A7%D8%A6%D8%B9%D8%A7%D8%AA/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث الجيزة تؤكد استمرار الدراسة غدًا رغم تقلبات الطقس",
+   "url": "https://edu-news.org/ar/news/2026-12-02/%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-%D8%AA%D8%A4%D9%83%D8%AF-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%BA%D8%AF%D8%A7-%D8%B1%D8%BA%D9%85-%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D9%82%D8%B3/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث محافظة أسوان تعلن المسار المؤسسي للترشح والمشاركة في منتدى طلاب أسوان",
+   "url": "https://edu-news.org/ar/news/2026-12-02/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A3%D8%B3%D9%88%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D9%8A-%D9%84%D9%84%D8%AA%D8%B1%D8%B4%D8%AD-%D9%88%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%B7/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث تعطيل الدراسة بالإسكندرية غداً الخميس وتأجيل الامتحانات بسبب سوء الأحوال الجوية",
+   "url": "https://edu-news.org/ar/news/2026-12-02/%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A8%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%BA%D8%AF%D8%A7-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D9%88%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D8%B3%D8%A8%D8%A8/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "«الإعاقة طاقة».. جامعة وادي النيل تحتفي بأبطال مصر والعالم وتكرم نماذج الإرادة والإنجاز بحضور رئيسي مجلس أمناء جامعتي وادي النيل وسفنكس",
+   "url": "https://taleemalyoum.com/?p=60110",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
+  }
+ ]
+}
