@@ -199,6 +199,7 @@ const SERVICES = [
   {n:"النماذج والتعاميم",d:"نماذج جاهزة للطباعة",h:"#/library",ic:"🗃️",pub:1,kw:"نماذج تعاميم طباعة اجازة"},
   {n:"دليل الإجراءات والأسئلة الشائعة",d:"الأوراق المطلوبة والخطوات",h:"#/faq",ic:"❓",pub:1,kw:"اسئلة شائعة اوراق مطلوبة نقل اجراءات دليل"},
   {n:"روابط خدمات الوزارة",d:"روابط رسمية لخدمات الوزارة",h:"#/gov",ic:"🔗",pub:1,kw:"وزارة نتيجة خدمات روابط رسمية"},
+  {n:"روابط تعلم مجانية",d:"يوتيوب ومنصات لكل صف ومادة",h:"#/links",ic:"🎬",pub:1,kw:"روابط تعلم يوتيوب فيسبوك منصات مجانية شرح مذكرات مراجعة صف مادة دروس"},
   {n:"التوجيه المالي",d:"زيارات التوجيه المالي والحسابات",h:"#/role/finance",ic:"💼",kw:"توجيه مالي"},
   {n:"المتابعة",d:"تسجيل زيارات المتابعة للمدارس",h:"#/role/follow",ic:"📋",kw:"متابعة زيارات"},
   {n:"التخطيط",d:"أنشطة وأسئلة قسم التخطيط",h:"#/role/plan",ic:"🗂️",kw:"تخطيط"},
@@ -299,6 +300,7 @@ function publicSchool(s, role){
    <a class="tile" href="#/track"><div class="ic">🔎</div><b>متابعة شكوى</b><small>برقم المتابعة</small></a>
    <a class="tile" href="#/calendar"><div class="ic">📅</div><b>التقويم</b><small>امتحانات وإجازات</small></a>
    <a class="tile" href="#/faq"><div class="ic">❓</div><b>أسئلة شائعة</b><small>الأوراق والإجراءات</small></a>
+   <a class="tile" href="#/links/${s.id}"><div class="ic">🎬</div><b>روابط تعلم مجانية</b><small>لكل صف ومادة</small></a>
    <a class="tile" href="#/gov"><div class="ic">🔗</div><b>خدمات الوزارة</b><small>روابط رسمية</small></a>
   </div><div class="note">نتائج الطلاب وغيابهم تُعرض فقط في مواقع الوزارة الرسمية، ولا يعرضها هذا الموقع.</div></div>`;
 }
@@ -332,6 +334,79 @@ function school(id, role){
   document.getElementById("tfile").onchange = e=>tfPick(e.target.files[0]);
   document.getElementById("tfile2").onchange = e=>tfPick(e.target.files[0]);
   document.getElementById("bup").onclick = ()=>sendTeacherFile(s.name);
+}
+
+const STAGES = ["رياض أطفال","ابتدائي","إعدادي","ثانوي"];
+const GRADES = {
+  "رياض أطفال":["KG1","KG2"],
+  "ابتدائي":["الأول الابتدائي","الثاني الابتدائي","الثالث الابتدائي","الرابع الابتدائي","الخامس الابتدائي","السادس الابتدائي"],
+  "إعدادي":["الأول الإعدادي","الثاني الإعدادي","الثالث الإعدادي"],
+  "ثانوي":["الأول الثانوي","الثاني الثانوي","الثالث الثانوي"]
+};
+const stageOf = st => st==="ثانوي فني" ? "ثانوي" : (GRADES[st] ? st : "");
+const TYPE_IC = {"يوتيوب":"▶️","فيسبوك":"📘","منصة":"🌐","أخرى":"🔗"};
+let LKMETA = null, LKREQ = 0;
+function linksPage(sid){
+  const s = sid ? schools.find(x=>x.id==sid) : null;
+  const st0 = s ? stageOf(s.stage) : "";
+  pageShell("🎬 روابط تعلم مجانية","روابط الطلاب",`
+  <div class="note">قنوات يوتيوب وصفحات ومنصات تعليمية <b>مجانية</b> لكل صف ومادة. اختار مدرستك وصفك والفصل، وهتلاقي موادك بكل روابطها.</div>
+  <div class="box lkbox">
+    <label>1) مدرستك <span class="muted">(اختياري، بيحدد المرحلة لوحده)</span></label>
+    <select id="lkSch"><option value="">-- اختر المدرسة --</option>${schools.map(x=>`<option value="${x.id}"${s&&s.id==x.id?" selected":""}>${esc(x.name)} - ${esc(x.stage)}</option>`).join("")}</select>
+    <label>2) المرحلة</label>
+    <select id="lkStg"><option value="">-- اختر المرحلة --</option>${STAGES.map(x=>`<option${st0===x?" selected":""}>${x}</option>`).join("")}</select>
+    <label>3) الصف الدراسي</label>
+    <select id="lkGr"><option value="">-- اختر الصف --</option></select>
+    <label>4) الفصل الدراسي</label>
+    <select id="lkTr"><option value="">-- اختر الفصل --</option><option>الأول</option><option>الثاني</option></select>
+    <div id="lkSubWrap" style="display:none"><label>5) المادة</label><select id="lkSub"><option value="">كل المواد</option></select></div>
+  </div>
+  <div id="lkOut"><p class="muted">جاري تحميل قائمة الروابط...</p></div>`);
+  const $=id=>document.getElementById(id);
+  const sch=$("lkSch"), stg=$("lkStg"), gr=$("lkGr"), tr=$("lkTr"), sub=$("lkSub"), out=$("lkOut");
+  const fillGrades = ()=>{
+    const list = GRADES[stg.value]||[];
+    gr.innerHTML = `<option value="">-- اختر الصف --</option>`+list.map(x=>`<option>${x}</option>`).join("");
+    sub.innerHTML = `<option value="">كل المواد</option>`;
+    $("lkSubWrap").style.display="none";
+  };
+  fillGrades();
+  sch.onchange = ()=>{ const x=schools.find(y=>y.id==sch.value); if(x&&stageOf(x.stage)){ stg.value=stageOf(x.stage); fillGrades(); out.innerHTML=""; } };
+  stg.onchange = ()=>{ fillGrades(); out.innerHTML=`<p class="muted">اختار الصف.</p>`; };
+  gr.onchange = ()=>loadSubjects();
+  tr.onchange = ()=>loadSubjects();
+  sub.onchange = ()=>drawLinks();
+  async function loadSubjects(){
+    if(!gr.value){ out.innerHTML = `<p class="muted">اختار الصف الأول.</p>`; return; }
+    if(!tr.value){ out.innerHTML = `<p class="muted">اختار الفصل الدراسي.</p>`; return; }
+    if(!LKMETA){ out.innerHTML = `<p class="muted">جاري التحميل...</p>`; LKMETA = (await jsonp(S.visitorsEndpoint+"?action=linkmeta","m")) || []; }
+    const subs = [...new Set(LKMETA.filter(m=>m.grade===gr.value && (m.term===tr.value||m.term==="العام")).map(m=>m.subject))].filter(x=>x && x!=="كل المواد");
+    sub.innerHTML = `<option value="">كل المواد (${subs.length})</option>`+subs.map(x=>`<option>${esc(x)}</option>`).join("");
+    $("lkSubWrap").style.display = subs.length? "block":"none";
+    drawLinks();
+  }
+  async function drawLinks(){
+    if(!gr.value||!tr.value) return;
+    const req = ++LKREQ;
+    out.innerHTML = `<p class="muted">جاري تحميل الروابط...</p>`;
+    const q = S.visitorsEndpoint+"?action=links&grade="+encodeURIComponent(gr.value)+"&term="+encodeURIComponent(tr.value)+(sub.value?"&subject="+encodeURIComponent(sub.value):"");
+    const rows = await jsonp(q,"l");
+    if(req!==LKREQ) return;
+    if(!rows){ out.innerHTML = `<p class="muted">مش قادر أحمّل الروابط دلوقتي. جرّب تاني بعد شوية.</p>`; return; }
+    const good = rows.filter(r=>r.status!=="مكسور");
+    const bad = rows.length-good.length;
+    if(!good.length){ out.innerHTML = `<div class="box"><b>لسه مفيش روابط للصف ده</b><p class="muted">إحنا بنجمع الروابط صف صف ومادة مادة وبتتضاف أول بأول. جرّب تاني بعد يومين، ولو عندك قناة أو صفحة بتفيدك ابعتلنا على واتساب ${esc(S.phone)}.</p></div>`; return; }
+    const bySub = {};
+    good.forEach(r=>{ const k=r.subject||"مواد عامة"; (bySub[k]=bySub[k]||[]).push(r); });
+    out.innerHTML = Object.keys(bySub).map(sname=>`
+      <div class="box lksec"><h3>${esc(sname)}</h3>
+      ${bySub[sname].map(r=>`<a class="lkcard" href="${esc(r.url)}" target="_blank" rel="noopener nofollow">
+        <span class="lkic">${TYPE_IC[r.type]||"🔗"}</span>
+        <span class="lkbody"><b>${esc(r.name||r.type)}</b>${r.note?`<small>${esc(r.note)}</small>`:""}</span>
+        <span class="lkgo">افتح ←</span></a>`).join("")}
+      </div>`).join("") + (bad?`<p class="muted"><small>اتشال ${bad} رابط لأنهم مش شغالين دلوقتي، وبنفحصهم كل يوم.</small></p>`:"") + `<div class="note">الروابط لمواقع خارجية مجانية وبتتفتح في تاب جديد. لو رابط مش شغال قوللنا على واتساب ${esc(S.phone)}.</div>`;
+  }
 }
 function pageShell(title, crumb, body){ app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / ${crumb}</p><h2>${title}</h2>${body}</div>`; }
 function complaintPage(sid){
@@ -457,6 +532,7 @@ function route(){
   if(h[0]==="library") return libraryPage();
   if(h[0]==="faq") return faqPage();
   if(h[0]==="gov") return govPage();
+  if(h[0]==="links") return linksPage(h[1]);
   if(h[0]==="director") return directorPage();
   gate();
 }
