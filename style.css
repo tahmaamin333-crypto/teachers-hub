@@ -114,7 +114,7 @@ body{font-size:18px;line-height:1.9}
 .tk-track span{padding:0 36px;font-size:18px}
 .tk-track span b{color:#ffc561;margin-inline-end:8px}
 .tk-track span:after{content:"◆";color:#f08a24;margin-inline-start:36px}
-@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes tk{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media(max-width:600px){.tk-label{padding:6px 8px;font-size:14px}.tk-track span{font-size:16px;padding:0 20px}}
 /* أعمدة العلم على الحواف كاملة الطول في الشاشات الكبيرة */
 @media(min-width:1500px){
@@ -131,3 +131,16 @@ textarea{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius
 .step select,.step textarea,.box input{margin:6px 0}
 details.box summary{cursor:pointer}
 @media(max-width:600px){.btn{padding:14px 18px;font-size:17px}.tile{min-height:120px}}
+
+/* روابط تعلم مجانية */
+.lkbox label{display:block;margin-top:12px;font-weight:600}
+.lkbox select{width:100%;margin-top:4px}
+.lksec h3{margin:0 0 8px;color:var(--brand)}
+.lkcard{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;margin-top:10px;background:#fff;color:var(--ink);text-decoration:none;transition:.15s}
+.lkcard:hover{border-color:var(--brand);box-shadow:0 6px 16px rgba(91,42,158,.16)}
+.lkic{font-size:24px;line-height:1}
+.lkbody{flex:1;min-width:0}
+.lkbody b{display:block;font-size:16px}
+.lkbody small{color:var(--muted);display:block;line-height:1.4;font-size:14px}
+.lkgo{color:var(--brand);font-weight:700;white-space:nowrap;font-size:15px}
+@media(max-width:600px){.lkcard{padding:12px}.lkgo{font-size:14px}}
