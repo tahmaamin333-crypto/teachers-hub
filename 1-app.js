@@ -1,0 +1,587 @@
+(async function(){
+const S = window.SITE, app = document.getElementById("app");
+const schools = await (await fetch("schools.json?v=1")).json();
+const F = k => S.forms[k];
+const btn = (k, label, cls="") => F(k)
+  ? `<a class="btn ${cls}" href="${F(k)}" target="_blank" rel="noopener">${label}</a>`
+  : `<span class="btn off">${label} (قيد الإعداد)</span>`;
+const DEPTS = {finance:"التوجيه المالي", follow:"المتابعة", plan:"التخطيط", hr:"شؤون العاملين", pr:"العلاقات العامة", pay:"الحسابات والصرف"};
+const ROLE_OPTS = ["موظف بالإدارة","معلم","مرشد مالي","مشرف متابعة","موظف تخطيط","موظف شؤون عاملين","مسؤول علاقات عامة","مدير مدرسة","ولي أمر","طالب","أخرى"];
+const roles = {
+  student:{ic:"🎓",n:"طالب",d:"ملفات ومذكرات مدرستك",school:true},
+  parent:{ic:"👪",n:"ولي أمر",d:"مدرسة ابنك + إرسال رسالة أو شكوى",school:true},
+  school:{ic:"🏫",n:"مدرسة / معلم",d:"أدوات المعلم والمدرسة ورفع الملفات",school:true},
+  finance:{ic:"💼",n:"التوجيه المالي",d:"زيارات التوجيه المالي والحسابات",dept:true},
+  follow:{ic:"📋",n:"المتابعة",d:"تسجيل زيارات المتابعة للمدارس",dept:true},
+  plan:{ic:"🗂️",n:"التخطيط",d:"أنشطة وأسئلة قسم التخطيط",dept:true},
+  hr:{ic:"🧾",n:"شؤون العاملين",d:"طلبات بيانات من المدارس",dept:true}
+};
+const depts = ["مدير الإدارة","التوجيه المالي","المتابعة","التخطيط","الحسابات والمدفوعات","أخرى"];
+let cbn = 0;
+function jsonp(url, tag){
+  return new Promise(res=>{
+    const cb = "jcb"+tag+(++cbn);
+    window[cb] = d=>{ res(d); try{delete window[cb];}catch(e){window[cb]=undefined;} };
+    const s = document.createElement("script");
+    s.src = url + (url.includes("?")?"&":"?") + "callback=" + cb;
+    s.onerror = ()=>res(null);
+    document.body.appendChild(s);
+    setTimeout(()=>{ if(window[cb]){ window[cb](null); } }, 15000);
+  });
+}
+function esc(s){ return String(s||"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+async function loadFeed(dept){
+  const el = document.getElementById("feed"); if(!el) return;
+  el.innerHTML = "<p class='muted'>جاري تحميل الإعلانات...</p>";
+  const d = await jsonp(S.visitorsEndpoint+"?dept="+encodeURIComponent(dept), "f");
+  if(!d || !d.length){ el.innerHTML = "<p class='muted'>لا توجد إعلانات بعد.</p>"; return; }
+  el.innerHTML = d.map(p=>`<div class="post">
+    ${p.img?`<img class="pimg" src="${esc(p.img)}" alt="" loading="lazy">`:""}
+    <div class="phead"><b>${esc(p.name)}</b><small>${new Date(p.time).toLocaleString("ar-EG")}</small></div>
+    <p>${esc(p.text)}</p>
+    ${p.link?`<a href="${esc(p.link)}" target="_blank" rel="noopener">فتح الرابط ←</a>`:""}
+  </div>`).join("");
+}
+async function sendPost(dept){
+  const v = JSON.parse(localStorage.getItem("visitor")||"{}");
+  const t = document.getElementById("ptext").value.trim();
+  const link = document.getElementById("plink").value.trim();
+  const st = document.getElementById("pstat");
+  if(!t){ st.textContent = "اكتب نص الإعلان أولا."; return; }
+  st.textContent = "جاري النشر...";
+  const q = new URLSearchParams({action:"post", name:v.name||"", phone:v.phone||"", email:v.email||"", dept:dept, text:t.slice(0,700), link:link});
+  const r = await jsonp(S.visitorsEndpoint+"?"+q.toString(), "p");
+  if(r==="ok"){ st.textContent = "✅ تم النشر"; document.getElementById("ptext").value=""; document.getElementById("plink").value=""; loadFeed(dept); }
+  else if(r==="denied"){ st.textContent = "⛔ غير مصرح لك بالنشر في هذا القسم. اطلب الصلاحية من الإدارة (تُمنح من مدير الإدارة فقط)."; }
+  else st.textContent = "تعذر النشر الآن. حاول بعد قليل.";
+}
+async function sendPhoto(){
+  const v = JSON.parse(localStorage.getItem("visitor")||"{}");
+  const inp = document.getElementById("pimg"), st = document.getElementById("phstat");
+  const f = inp.files && inp.files[0];
+  if(!f){ st.textContent = "اختر صورة أولا."; return; }
+  st.textContent = "جاري تجهيز الصورة...";
+  const b64 = await new Promise((res,rej)=>{
+    const img = new Image();
+    img.onload = ()=>{
+      const m = Math.min(1, 1200/Math.max(img.width, img.height));
+      const c = document.createElement("canvas");
+      c.width = Math.round(img.width*m); c.height = Math.round(img.height*m);
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      res(c.toDataURL("image/jpeg", .8).split(",")[1]);
+    };
+    img.onerror = rej;
+    img.src = URL.createObjectURL(f);
+  });
+  st.textContent = "جاري الرفع...";
+  try{
+    await fetch(S.visitorsEndpoint, {method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain"},
+      body: JSON.stringify({action:"photo", name:v.name||"", phone:v.phone||"", email:v.email||"", caption:document.getElementById("pcap").value.trim(), image:b64, mime:"image/jpeg"})});
+    st.textContent = "تم الإرسال. ستظهر الصورة هنا خلال دقيقة إذا كنت مصرحا لك بالنشر.";
+    inp.value=""; document.getElementById("pcap").value="";
+    setTimeout(()=>loadFeed("العلاقات العامة"), 9000);
+  }catch(e){ st.textContent = "تعذر الرفع. حاول بعد قليل."; }
+}
+let tfSel = null;
+function tfPick(f){
+  tfSel = f || null;
+  document.getElementById("tfname").textContent = f ? ("الملف المختار: " + f.name + " (" + Math.ceil(f.size/1024) + " كيلوبايت)") : "";
+}
+async function sendTeacherFile(schoolName){
+  const v = JSON.parse(localStorage.getItem("visitor")||"{}");
+  const st = document.getElementById("ustat");
+  const f = tfSel;
+  if(!f){ st.textContent = "اختر صورة أو ملفا أولا بأحد الزرين بالأعلى."; return; }
+  if(f.size > 15*1024*1024){ st.textContent = "⛔ الملف أكبر من 15 ميجا. صغّر الملف وحاول مرة أخرى."; return; }
+  let b64, mime = (f.type||"").toLowerCase();
+  const em = f.name.match(/\.([A-Za-z0-9]{1,5})$/);
+  const ext = em ? em[1].toLowerCase() : "";
+  const isImg = mime.startsWith("image/") || ["jpg","jpeg","png","webp"].includes(ext);
+  try{
+    if(isImg){
+      mime = "image/jpeg";
+      st.textContent = "جاري ضغط الصورة...";
+      b64 = await new Promise((res,rej)=>{
+        const img = new Image();
+        img.onload = ()=>{
+          const m = Math.min(1, 1600/Math.max(img.width, img.height));
+          const c = document.createElement("canvas");
+          c.width = Math.round(img.width*m); c.height = Math.round(img.height*m);
+          c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+          res(c.toDataURL("image/jpeg", .8).split(",")[1]);
+        };
+        img.onerror = rej;
+        img.src = URL.createObjectURL(f);
+      });
+    } else {
+      if(f.size > 7*1024*1024){ st.textContent = "⛔ الملف أكبر من 7 ميجا. قلل حجمه وحاول مرة أخرى."; return; }
+      if(!mime || mime==="application/octet-stream"){
+        mime = ({pdf:"application/pdf", doc:"application/msword", docx:"application/vnd.openxmlformats-officedocument.wordprocessingml.document"})[ext] || "";
+      }
+      if(["application/pdf","application/msword","application/vnd.openxmlformats-officedocument.wordprocessingml.document"].indexOf(mime) < 0){
+        st.textContent = "⛔ النوع غير مسموح. المسموح: صور أو PDF أو Word فقط."; return;
+      }
+      st.textContent = "جاري تجهيز الملف...";
+      b64 = await new Promise((res,rej)=>{ const r=new FileReader(); r.onload=()=>res(String(r.result).split(",")[1]); r.onerror=rej; r.readAsDataURL(f); });
+    }
+  }catch(e){ st.textContent = "⛔ تعذر تجهيز الملف. حاول بملف آخر."; return; }
+  st.textContent = "جاري الرفع... انتظر قليلا.";
+  try{
+    const resp = await fetch(S.visitorsEndpoint, {method:"POST", headers:{"Content-Type":"text/plain"},
+      body: JSON.stringify({action:"teacherfile", name:v.name||"", phone:v.phone||"", email:v.email||"", school:schoolName||"", desc:document.getElementById("tfdesc").value.trim(), filename:f.name, mime:mime, file:b64})});
+    const t = (await resp.text()).trim();
+    if(t==="ok"){ st.textContent = "✅ تم رفع الملف بنجاح وحُفظ في ملفات الإدارة الخاصة."; tfSel=null; document.getElementById("tfile").value=""; document.getElementById("tfile2").value=""; document.getElementById("tfname").textContent=""; document.getElementById("tfdesc").value=""; }
+    else if(t==="denied"){ st.textContent = "⛔ غير مسموح: سجل خروجك ثم سجل دخولك من جديد وحاول مرة أخرى."; }
+    else if(t==="too-big"){ st.textContent = "⛔ الملف كبير. صغّر حجمه وحاول مرة أخرى."; }
+    else if(t==="bad-type"){ st.textContent = "⛔ النوع غير مسموح. المسموح: صور أو PDF أو Word فقط."; }
+    else { st.textContent = "⛔ تعذر الرفع (رد غير متوقع من الخادم). حاول مرة أخرى، وإن تكرر الأمر أرسل الملف واتساب على 01111201009."; }
+  }catch(e){ st.textContent = "⛔ تعذر الرفع. تأكد من الاتصال بالإنترنت وحاول مرة أخرى، وإن تكرر الأمر أرسل الملف واتساب على 01111201009."; }
+}
+function coordForm(kind){
+  return `<div class="box"><b>📝 تحديث بياناتك بنفسك</b>
+   <p class="muted">اختر مدرستك المسجلة حاليا والمدرسة الصحيحة التي تعمل بها فعلا، ثم اضغط حفظ. يُحفظ طلبك في سجل خاص بالإدارة، ولا يُعتمد التعديل إلا بعد مراجعة مدير الإدارة.</p>
+   <select id="ccur"><option value="">مدرستك المسجلة حاليا (اتركها فارغة إن لم تكن مسجلا)</option>${schools.map(s=>`<option>${s.name}</option>`).join("")}</select>
+   <select id="ccor"><option value="">المدرسة الصحيحة التي تعمل بها *</option>${schools.map(s=>`<option>${s.name}</option>`).join("")}</select>
+   <input id="cnote" placeholder="ملاحظات (اختياري)" maxlength="500">
+   <button class="btn" type="button" id="bsave">حفظ</button><div id="cstat" class="muted"></div></div>
+  <div class="box"><b>🗂️ سجلّي أنا فقط</b><p class="muted">تظهر هنا طلباتك أنت فقط، مرتبطة برقم هاتفك أو بريدك المسجل به، ولا يمكن لأحد غيرك رؤيتها (للسرية).</p><button class="btn" type="button" id="bmine">عرض سجلي</button><div id="mine"></div></div>`;
+}
+async function sendCoord(kind){
+  const v = JSON.parse(localStorage.getItem("visitor")||"{}");
+  const cur = document.getElementById("ccur").value, cor = document.getElementById("ccor").value;
+  const note = document.getElementById("cnote").value.trim(), st = document.getElementById("cstat");
+  if(!cor){ st.textContent = "اختر المدرسة الصحيحة أولا."; return; }
+  st.textContent = "جاري الحفظ...";
+  try{
+    await fetch(S.visitorsEndpoint, {method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain"},
+      body: JSON.stringify({action:"coord", kind:kind, name:v.name||"", phone:v.phone||"", email:v.email||"", current:cur, correct:cor, notes:note})});
+    st.textContent = "✅ تم إرسال طلبك وهو الآن بانتظار مراجعة مدير الإدارة.";
+    setTimeout(loadMine, 3500);
+  }catch(e){ st.textContent = "تعذر الحفظ. حاول بعد قليل."; }
+}
+async function loadMine(){
+  const v = JSON.parse(localStorage.getItem("visitor")||"{}");
+  const el = document.getElementById("mine"); if(!el) return;
+  el.innerHTML = "<p class='muted'>جاري التحميل...</p>";
+  const q = new URLSearchParams({action:"mycoord", phone:v.phone||"", email:v.email||""});
+  const d = await jsonp(S.visitorsEndpoint+"?"+q.toString(), "m");
+  if(!d || !d.length){ el.innerHTML = "<p class='muted'>لا توجد طلبات مسجلة ببياناتك بعد.</p>"; return; }
+  el.innerHTML = d.map(r=>`<div class="post"><div class="phead"><b>${esc(r.kind||"تحديث")}</b><small>${new Date(r.time).toLocaleString("ar-EG")}</small></div>
+   <p>${r.current?"من: "+esc(r.current)+" → ":""}${esc(r.correct||"")}${r.notes?"<br><small>"+esc(r.notes)+"</small>":""}<br><small>الحالة: <b>${esc(r.status||"بانتظار مراجعة المدير")}</b></small></p></div>`).join("");
+}
+function wireCoord(kind){
+  document.getElementById("bsave").onclick = ()=>sendCoord(kind);
+  document.getElementById("bmine").onclick = loadMine;
+}
+function announceBox(dept, photo){
+  return `<div class="box ann"><b>📣 إعلانات وتعليمات القسم</b>
+   <div id="feed"><p class="muted">جاري تحميل الإعلانات...</p></div>
+   <details class="pform"><summary>✍️ نشر إعلان (للمصرح لهم من القسم فقط)</summary>
+     <textarea id="ptext" rows="3" maxlength="700" placeholder="نص الإعلان أو التعليمات"></textarea>
+     <input id="plink" type="url" placeholder="رابط مرفق (اختياري)">
+     ${photo?`<label class="muted">صورة (للمسؤول المصرح له): <input id="pimg" type="file" accept="image/*"></label><input id="pcap" placeholder="تعليق على الصورة (اختياري)"><button class="btn" type="button" onclick="return false" id="bphoto">رفع الصورة</button><div id="phstat" class="muted"></div>`:""}
+     <button class="btn" type="button" id="bpost">نشر</button><div id="pstat" class="muted"></div>
+   </details></div>`;
+}
+function wireAnnounce(dept, photo){
+  loadFeed(dept);
+  const b = document.getElementById("bpost"); if(b) b.onclick = ()=>sendPost(dept);
+  if(photo){ const bp = document.getElementById("bphoto"); if(bp) bp.onclick = sendPhoto; }
+}
+const SERVICES = [
+  {n:"طالب",d:"مدرستك وبيانات التواصل",h:"#/role/student",ic:"🎓",pub:1,kw:"طالب طلاب مدرسة"},
+  {n:"ولي أمر",d:"مدرسة ابنك + شكوى أو رسالة",h:"#/role/parent",ic:"👪",pub:1,kw:"ولي امر اولياء شكوى رسالة"},
+  {n:"مدرسة / معلم",d:"أدوات المعلم والمدرسة ورفع الملفات",h:"#/role/school",ic:"🏫",pub:1,kw:"معلم مدرسة رفع ملفات مذكرة"},
+  {n:"تقديم شكوى",d:"شكوى برقم متابعة",h:"#/complaint",ic:"✉️",pub:1,kw:"شكوى شكاوى رسالة"},
+  {n:"متابعة شكوى",d:"اعرف حالة شكواك برقمها",h:"#/track",ic:"🔎",pub:1,kw:"متابعة حالة شكوى رقم"},
+  {n:"التقويم",d:"امتحانات وإجازات وتقديم رياض الأطفال",h:"#/calendar",ic:"📅",pub:1,kw:"تقويم امتحانات اجازات رياض اطفال تقديم مواعيد"},
+  {n:"الأخبار",d:"أخبار وفعاليات الإدارة بالصور",h:"#/news",ic:"📰",pub:1,kw:"اخبار فعاليات صور"},
+  {n:"النماذج والتعاميم",d:"نماذج جاهزة للطباعة",h:"#/library",ic:"🗃️",pub:1,kw:"نماذج تعاميم طباعة اجازة"},
+  {n:"دليل الإجراءات والأسئلة الشائعة",d:"الأوراق المطلوبة والخطوات",h:"#/faq",ic:"❓",pub:1,kw:"اسئلة شائعة اوراق مطلوبة نقل اجراءات دليل"},
+  {n:"روابط خدمات الوزارة",d:"روابط رسمية لخدمات الوزارة",h:"#/gov",ic:"🔗",pub:1,kw:"وزارة نتيجة خدمات روابط رسمية"},
+  {n:"روابط تعلم مجانية",d:"يوتيوب ومنصات لكل صف ومادة",h:"#/links",ic:"🎬",pub:1,kw:"روابط تعلم يوتيوب فيسبوك منصات مجانية شرح مذكرات مراجعة صف مادة دروس"},
+  {n:"التوجيه المالي",d:"زيارات التوجيه المالي والحسابات",h:"#/role/finance",ic:"💼",kw:"توجيه مالي"},
+  {n:"المتابعة",d:"تسجيل زيارات المتابعة للمدارس",h:"#/role/follow",ic:"📋",kw:"متابعة زيارات"},
+  {n:"التخطيط",d:"أنشطة وأسئلة قسم التخطيط",h:"#/role/plan",ic:"🗂️",kw:"تخطيط"},
+  {n:"شؤون العاملين",d:"طلبات بيانات من المدارس",h:"#/role/hr",ic:"🧾",kw:"شؤون عاملين بيانات"},
+  {n:"العلاقات العامة",d:"نشر الأخبار والصور (للمصرح لهم)",h:"#/pr",ic:"📢",kw:"علاقات عامة اعلانات"},
+  {n:"الصرف والحوافز",d:"مواعيد الصرف وأسئلة العاملين",h:"#/pay",ic:"💳",kw:"صرف حوافز مرتبات"},
+  {n:"تنسيق الإداريين",d:"أعداد الفصول والعجز والزيادة بالمدارس",h:"#/admins",ic:"🏗️",kw:"تنسيق اداريين فصول عجز زيادة"},
+  {n:"تنسيق المعلمين",d:"تحديث بياناتك بمراجعة المدير",h:"#/teachers",ic:"👨‍🏫",kw:"تنسيق معلمين نقل"},
+  {n:"لوحة مدير الإدارة",d:"أرقام إجمالية والطلبات المتأخرة (للمدير فقط)",h:"#/director",ic:"📊",kw:"مدير لوحة احصائيات"}
+];
+const tile = s=>`<a class="tile" href="${s.h}"><div class="ic">${s.ic}</div><b>${s.n}</b><small>${s.d}</small></a>`;
+function nrm(s){ return String(s||"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه"); }
+function gate(){
+  app.innerHTML = `<div class="hero"><div class="wrap"><h1>${S.name}</h1><p>اختر الخدمة اللي محتاجها</p>
+  <input id="gs" class="gsearch" type="search" placeholder="🔎 ابحث عن مدرسة أو خدمة (مثال: شكوى، نقل، اسم مدرسة)"></div></div>
+  <div class="wrap"><div id="gres"></div><div id="ghome">
+  <h2>الخدمات العامة</h2><div class="grid">${SERVICES.filter(s=>s.pub).map(tile).join("")}</div>
+  <h2>أقسام الإدارة والعاملين</h2><p class="muted">للعاملين بالإدارة والمدارس فقط. بعض الأقسام تطلب صلاحية من مدير الإدارة.</p>
+  <div class="grid">${SERVICES.filter(s=>!s.pub).map(tile).join("")}</div></div>
+  <div class="note">الموقع العام يعرض معلومات غير حساسة فقط. لا تُرسل صور بطاقات الرقم القومي أو بيانات طلاب عبر الموقع. <a href="privacy.html">سياسة الخصوصية</a></div></div>`;
+  const gs=document.getElementById("gs");
+  gs.oninput=()=>{
+    const q=nrm(gs.value.trim()), r=document.getElementById("gres"), h=document.getElementById("ghome");
+    if(!q){ r.innerHTML=""; h.style.display=""; return; }
+    h.style.display="none";
+    const sv=SERVICES.filter(s=>nrm(s.n+" "+s.d+" "+s.kw).includes(q));
+    const sc=schools.filter(s=>nrm(s.name+" "+s.village).includes(q)).slice(0,25);
+    r.innerHTML=(sv.length?`<h2>خدمات</h2><div class="grid">${sv.map(tile).join("")}</div>`:"")+
+      (sc.length?`<h2>مدارس</h2>${sc.map(s=>`<a class="sc" href="#/school/${s.id}/info"><span><b>${esc(s.name)}</b> <span class="tag">${esc(s.stage)}</span> <small>${esc(s.village)}</small></span><span>صفحة المدرسة ←</span></a>`).join("")}`:"")+
+      ((sv.length||sc.length)?"":"<p>لا توجد نتائج. جرب كلمة أخرى.</p>");
+  };
+}
+function picker(role){
+  const r = roles[role];
+  app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / ${r.n}</p><h2>اختر مدرستك</h2>
+  <div class="bar"><input id="q" placeholder="ابحث باسم المدرسة أو القرية"><select id="st"><option value="">كل المراحل</option>${[...new Set(schools.map(s=>s.stage))].map(x=>`<option>${x}</option>`).join("")}</select></div>
+  <div class="box"><b>أو اختر من القائمة:</b> <select id="dd"><option value="">-- اختر المدرسة --</option>${schools.map(s=>`<option value="${s.id}">${s.name}</option>`).join("")}</select></div><div id="list"></div></div>`;
+  document.getElementById("dd").onchange=e=>{if(e.target.value)location.hash="#/school/"+e.target.value+"/"+role};
+  let showAll=false;
+  const draw = ()=>{
+    const q=document.getElementById("q").value.trim(), st=document.getElementById("st").value;
+    const l=schools.filter(s=>(!st||s.stage===st)&&(!q||(s.name+s.village).includes(q)));
+    const lim = showAll?l.length:15;
+    document.getElementById("list").innerHTML = (l.length?l.slice(0,lim).map(s=>`<a class="sc" href="#/school/${s.id}/${role}"><span><b>${s.name}</b> <span class="tag">${s.stage}</span> <small>${s.village}</small></span><span>دخول ←</span></a>`).join("")+(l.length>lim?`<button class="btn" type="button" id="more">عرض كل النتائج (${l.length})</button>`:""):"<p>لا توجد نتائج</p>");
+    const mb=document.getElementById("more"); if(mb) mb.onclick=()=>{showAll=true;draw();};
+  };
+  document.getElementById("q").oninput=draw; document.getElementById("st").onchange=draw; draw();
+}
+function staff(role){
+  const r = roles[role], dept = DEPTS[role];
+  const items = {
+    follow:[["visit_log","تسجيل زيارة متابعة لمدرسة"],["activity","كتابة نشاط للمتابعة"],["question","سؤال لقسم المتابعة"]],
+    finance:[["finance_visit","تسجيل زيارة توجيه مالي"],["activity","كتابة نشاط للتوجيه المالي"],["question","سؤال للتوجيه المالي"]],
+    plan:[["activity","كتابة نشاط للتخطيط"],["question","سؤال لقسم التخطيط"]],
+    hr:[["data_request","إرسال طلب بيانات لمدارس (اختيار المدارس من قائمة)"],["question","سؤال لشؤون العاملين"],["activity","كتابة نشاط لشؤون العاملين"]]
+  }[role];
+  app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / ${r.n}</p><h2>قسم ${r.n}</h2>
+  ${dept?announceBox(dept,false):""}
+  <div class="box"><b>نماذج القسم</b>${items.map(i=>`<p>${btn(i[0],i[1])}</p>`).join("")}</div>
+  <div class="note">النماذج هنا مخصصة للعاملين المصرح لهم، والإجابات تُحفظ في جدول خاص بالقسم.</div></div>`;
+  if(dept) wireAnnounce(dept,false);
+}
+function pr(){
+  const fb = (S.facebook||[]).filter(x=>x.url);
+  app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / العلاقات العامة</p><h2>📢 قسم العلاقات العامة</h2>
+  <p class="muted">أخبار وفعاليات إدارة العياط التعليمية. تُنشر الصور والأخبار بعد اعتماد مسؤول العلاقات العامة.</p>
+  ${announceBox(DEPTS.pr, true)}
+  <div class="box"><b>🔗 تابعونا على فيسبوك</b>${fb.length?fb.map(x=>`<p><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.n||x.url)}</a></p>`).join(""):"<p class='muted'>روابط صفحات الإدارة على فيسبوك تُضاف قريبا.</p>"}</div></div>`;
+  wireAnnounce(DEPTS.pr, true);
+}
+async function admins(){
+  let rows = [];
+  try{ rows = await (await fetch("coordination.json?v="+Date.now())).json(); }catch(e){}
+  app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / تنسيق الإداريين</p><h2>🏗️ تنسيق الإداريين</h2>
+  <div class="note">بيانات مجمعة لكل مدرسة من برنامج تنسيق الإداريين. البيانات الشخصية والتفاصيل لا تُنشر هنا وتبقى في ملفات الإدارة الخاصة.</div>
+  ${coordForm("إداري")}
+  ${rows.length?`<div class="box"><table class="tbl"><thead><tr><th>المدرسة</th><th>عدد الفصول</th><th>العجز</th><th>الزيادة</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r.school)}</td><td>${r.classes??""}</td><td>${r.shortage??""}</td><td>${r.surplus??""}</td></tr>`).join("")}</tbody></table></div>
+  <div class="box"><b>قائمة المدارس</b><p class="muted">${rows.map(r=>esc(r.school)).join(" · ")}</p></div>`
+  :`<div class="box"><b>البيانات</b><p class="muted">ستُعرض هنا أعداد الفصول والعجز والزيادة لكل مدرسة فور اعتماد البيانات من برنامج تنسيق الإداريين.</p></div>`}
+  </div>`;
+  wireCoord("إداري");
+}
+function teachers(){
+  app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / تنسيق المعلمين</p><h2>👨‍🏫 تنسيق المعلمين</h2>
+  <div class="note">هنا تطلب تصحيح مدرستك المسجلة. كل طلب يُحفظ ويراجعه مدير الإدارة قبل اعتماده. الجداول العامة للمعلمين تُنشر بعد اعتماد البيانات.</div>
+  ${coordForm("معلم")}</div>`;
+  wireCoord("معلم");
+}
+function schoolInfo(s){
+  const rows=[["العنوان",s.address],["مدير المدرسة",s.principal],["هاتف المدرسة",s.phone],["القرية / المنطقة",s.village],["المرحلة",s.stage]];
+  return `<div class="box"><b>🏫 بيانات المدرسة</b><table class="tbl"><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]?esc(r[1]):"<span class='muted'>تُضاف قريبا</span>"}</td></tr>`).join("")}</tbody></table></div>`;
+}
+function publicSchool(s, role){
+  app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / <a href="#/role/${role==="student"?"student":"parent"}">اختيار المدرسة</a> / ${esc(s.name)}</p>
+  <h2>${esc(s.name)}</h2>${schoolInfo(s)}
+  <div class="grid">
+   ${role==="parent"?`<a class="tile" href="#/complaint/${s.id}"><div class="ic">✉️</div><b>رسالة أو شكوى</b><small>تحصل على رقم متابعة</small></a>`:""}
+   <a class="tile" href="#/track"><div class="ic">🔎</div><b>متابعة شكوى</b><small>برقم المتابعة</small></a>
+   <a class="tile" href="#/calendar"><div class="ic">📅</div><b>التقويم</b><small>امتحانات وإجازات</small></a>
+   <a class="tile" href="#/faq"><div class="ic">❓</div><b>أسئلة شائعة</b><small>الأوراق والإجراءات</small></a>
+   <a class="tile" href="#/links/${s.id}"><div class="ic">🎬</div><b>روابط تعلم مجانية</b><small>لكل صف ومادة</small></a>
+   <a class="tile" href="#/gov"><div class="ic">🔗</div><b>خدمات الوزارة</b><small>روابط رسمية</small></a>
+  </div><div class="note">نتائج الطلاب وغيابهم تُعرض فقط في مواقع الوزارة الرسمية، ولا يعرضها هذا الموقع.</div></div>`;
+}
+function school(id, role){
+  const s = schools.find(x=>x.id==id); if(!s) return gate();
+  if(role!=="school"){
+    if(role==="info"||role==="student"||role==="parent") return publicSchool(s, role==="info"?"student":role);
+    return publicSchool(s,"student");
+  }
+  app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / <a href="#/role/${role}">اختيار المدرسة</a> / ${s.name}</p>
+  <h2>${s.name}</h2><span class="tag">أدوات المدرسة والمعلمين</span> ${schoolInfo(s)}
+  <div class="grid" style="margin-top:16px">
+   <div class="box"><b>📋 زيارات المتابعة</b><p>سجل زيارات المتابعة لهذه المدرسة.</p>${btn("visit_log","تسجيل زيارة")}</div>
+   <div class="box"><b>💼 التوجيه المالي</b><p>زيارات وملاحظات التوجيه المالي.</p>${btn("finance_visit","تسجيل زيارة")}</div>
+   <div class="box"><b>🎓 متابعة الطلاب</b><p>متابعة طلاب المدرسة.</p>${btn("student_follow","فتح النموذج")}</div>
+   <div class="box"><b>📚 رفع ملفات للطلاب</b><p>للمعلمين: ارفع مذكرة أو ملف تعليمي لطلابك من هنا مباشرة. يُحفظ في ملفات الإدارة الخاصة ولا يظهر على الموقع.</p>
+   <input id="tfdesc" placeholder="وصف الملف (المادة / الصف) - اختياري" maxlength="200">
+   <input id="tfile" type="file" accept="image/*" style="display:none">
+   <input id="tfile2" type="file" accept="application/pdf,.pdf,.doc,.docx,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" style="display:none">
+   <p><button class="btn" type="button" id="bcam">📷 صورة من الكاميرا أو المعرض</button></p>
+   <p><button class="btn" type="button" id="bfiles">📄 اختيار من الملفات (PDF أو Word)</button></p>
+   <div id="tfname" class="muted"></div>
+   <button class="btn" type="button" id="bup">رفع الملف</button><div id="ustat" class="muted"></div>
+   <div class="note">⚠️ لا ترفع صور بطاقات الرقم القومي أو أي بيانات شخصية لطلاب. المسموح: صور المذكرات وملفات PDF وWord فقط.</div><p class="muted"><small>صورة مذكرة (تُضغط تلقائيا لتصغير الحجم) أو ملف PDF / Word حتى 7 ميجا. يُسجل الرفع باسمك ورقم هاتفك المسجل.</small></p></div>
+   <div class="box"><b>🧾 ردّ على طلب بيانات</b><p>للمدرسة: الرد على طلب شؤون العاملين.</p>${btn("school_reply","إرسال البيانات")}</div>
+  </div>
+  <div class="note">يُحفظ الملف باسم مدرستك تلقائيا: <b>${s.name}</b></div></div>`;
+  tfSel = null;
+  document.getElementById("bcam").onclick = ()=>document.getElementById("tfile").click();
+  document.getElementById("bfiles").onclick = ()=>document.getElementById("tfile2").click();
+  document.getElementById("tfile").onchange = e=>tfPick(e.target.files[0]);
+  document.getElementById("tfile2").onchange = e=>tfPick(e.target.files[0]);
+  document.getElementById("bup").onclick = ()=>sendTeacherFile(s.name);
+}
+
+const STAGES = ["رياض أطفال","ابتدائي","إعدادي","ثانوي"];
+const GRADES = {
+  "رياض أطفال":["KG1","KG2"],
+  "ابتدائي":["الأول الابتدائي","الثاني الابتدائي","الثالث الابتدائي","الرابع الابتدائي","الخامس الابتدائي","السادس الابتدائي"],
+  "إعدادي":["الأول الإعدادي","الثاني الإعدادي","الثالث الإعدادي"],
+  "ثانوي":["الأول الثانوي","الثاني الثانوي","الثالث الثانوي"]
+};
+const stageOf = st => st==="ثانوي فني" ? "ثانوي" : (GRADES[st] ? st : "");
+const TYPE_IC = {"يوتيوب":"▶️","فيسبوك":"📘","منصة":"🌐","أخرى":"🔗"};
+let LKMETA = null, LKREQ = 0;
+
+function ytInfo(url){
+  const u = String(url||"");
+  let m = u.match(/(?:youtube\.com\/watch\?(?:[^#]*&)?v=|youtu\.be\/|youtube\.com\/shorts\/|youtube\.com\/embed\/|youtube\.com\/live\/)([\w-]{11})/);
+  if(m) return {kind:"video", id:m[1], embed:"https://www.youtube-nocookie.com/embed/"+m[1]+"?rel=0&modestbranding=1"};
+  m = u.match(/[?&]list=([\w-]+)/);
+  if(m && /youtube\.com/.test(u)) return {kind:"playlist", id:m[1], embed:"https://www.youtube-nocookie.com/embed/videoseries?list="+m[1]+"&rel=0&modestbranding=1"};
+  return {kind:"other", id:null, embed:null};
+}
+let LKST = null;
+async function loadStatus(){
+  if(LKST) return LKST;
+  try{ const r = await fetch("links-status.json?t="+Math.floor(Date.now()/300000)); const d = await r.json(); LKST = {}; (d.links||[]).forEach(x=>{ LKST[x.url]=x; }); }
+  catch(e){ LKST = {}; }
+  return LKST;
+}
+function vcard(r, st){
+  const info = ytInfo(r.url);
+  const kind = (st && st.kind) || info.kind;
+  const title = (st && st.title) || r.name || "فيديو";
+  const thumb = (st && st.thumb) || (info.kind==="video" ? "https://i.ytimg.com/vi/"+info.id+"/hqdefault.jpg" : "");
+  const note = r.note || "";
+  if(kind === "other"){
+    return `<a class="lkcard" href="${esc(r.url)}" target="_blank" rel="noopener nofollow"><span class="lkic">🔗</span><span class="lkbody"><b>${esc(title)}</b>${note?`<small>${esc(note)}</small>`:""}</span><span class="lkgo">افتح ←</span></a>`;
+  }
+  const embed = info.embed || ((st&&st.kind==="playlist") ? "https://www.youtube-nocookie.com/embed/videoseries?list="+((r.url.match(/[?&]list=([\w-]+)/)||[])[1]||"")+"&rel=0" : "");
+  return `<div class="vcard" data-embed="${esc(embed)}">
+    <button class="vthumb" type="button" aria-label="تشغيل الفيديو">${thumb?`<img src="${esc(thumb)}" alt="" loading="lazy">`:""}<span class="vplay">▶</span></button>
+    <div class="vmeta"><b>${esc(title)}</b>${note?`<small>${esc(note)}</small>`:""}<a class="vlink" href="${esc(r.url)}" target="_blank" rel="noopener nofollow">فتح على يوتيوب ←</a></div>
+  </div>`;
+}
+function linksPage(sid){
+  const s = sid ? schools.find(x=>x.id==sid) : null;
+  const st0 = s ? stageOf(s.stage) : "";
+  pageShell("🎬 روابط تعلم مجانية","روابط الطلاب",`
+  <div class="note">قنوات يوتيوب وصفحات ومنصات تعليمية <b>مجانية</b> لكل صف ومادة. اختار مدرستك وصفك والفصل، وهتلاقي موادك بكل روابطها.</div>
+  <div class="box lkbox">
+    <label>1) مدرستك <span class="muted">(اختياري، بيحدد المرحلة لوحده)</span></label>
+    <select id="lkSch"><option value="">-- اختر المدرسة --</option>${schools.map(x=>`<option value="${x.id}"${s&&s.id==x.id?" selected":""}>${esc(x.name)} - ${esc(x.stage)}</option>`).join("")}</select>
+    <label>2) المرحلة</label>
+    <select id="lkStg"><option value="">-- اختر المرحلة --</option>${STAGES.map(x=>`<option${st0===x?" selected":""}>${x}</option>`).join("")}</select>
+    <label>3) الصف الدراسي</label>
+    <select id="lkGr"><option value="">-- اختر الصف --</option></select>
+    <label>4) الفصل الدراسي</label>
+    <select id="lkTr"><option value="">-- اختر الفصل --</option><option>الأول</option><option>الثاني</option></select>
+    <div id="lkSubWrap" style="display:none"><label>5) المادة</label><select id="lkSub"><option value="">كل المواد</option></select></div>
+  </div>
+  <div id="lkOut"><p class="muted">جاري تحميل قائمة الروابط...</p></div>`);
+  const $=id=>document.getElementById(id);
+  const sch=$("lkSch"), stg=$("lkStg"), gr=$("lkGr"), tr=$("lkTr"), sub=$("lkSub"), out=$("lkOut");
+  const fillGrades = ()=>{
+    const list = GRADES[stg.value]||[];
+    gr.innerHTML = `<option value="">-- اختر الصف --</option>`+list.map(x=>`<option>${x}</option>`).join("");
+    sub.innerHTML = `<option value="">كل المواد</option>`;
+    $("lkSubWrap").style.display="none";
+  };
+  fillGrades();
+  sch.onchange = ()=>{ const x=schools.find(y=>y.id==sch.value); if(x&&stageOf(x.stage)){ stg.value=stageOf(x.stage); fillGrades(); out.innerHTML=""; } };
+  stg.onchange = ()=>{ fillGrades(); out.innerHTML=`<p class="muted">اختار الصف.</p>`; };
+  gr.onchange = ()=>loadSubjects();
+  tr.onchange = ()=>loadSubjects();
+  sub.onchange = ()=>drawLinks();
+  async function loadSubjects(){
+    if(!gr.value){ out.innerHTML = `<p class="muted">اختار الصف الأول.</p>`; return; }
+    if(!tr.value){ out.innerHTML = `<p class="muted">اختار الفصل الدراسي.</p>`; return; }
+    if(!LKMETA){ out.innerHTML = `<p class="muted">جاري التحميل...</p>`; LKMETA = (await jsonp(S.visitorsEndpoint+"?action=linkmeta&_="+Date.now(),"m")) || []; }
+    const stgv = stg.value;
+    const subs = [...new Set(LKMETA.filter(m=>(m.grade===gr.value || (m.grade==="كل الصفوف" && (!stgv || !m.stage || m.stage===stgv))) && (m.term===tr.value||m.term==="العام")).map(m=>m.subject))].filter(x=>x && x!=="كل المواد");
+    sub.innerHTML = `<option value="">كل المواد (${subs.length})</option>`+subs.map(x=>`<option>${esc(x)}</option>`).join("");
+    $("lkSubWrap").style.display = subs.length? "block":"none";
+    drawLinks();
+  }
+  async function drawLinks(){
+    if(!gr.value||!tr.value) return;
+    const req = ++LKREQ;
+    out.innerHTML = `<p class="muted">جاري تحميل الروابط...</p>`;
+    const q = S.visitorsEndpoint+"?action=links&stage="+encodeURIComponent(stg.value)+"&grade="+encodeURIComponent(gr.value)+"&term="+encodeURIComponent(tr.value)+(sub.value?"&subject="+encodeURIComponent(sub.value):"")+"&_="+Date.now();
+    const rows0 = await jsonp(q,"l");
+    if(req!==LKREQ) return;
+    if(!rows0){ out.innerHTML = `<p class="muted">مش قادر أحمّل الروابط دلوقتي. جرّب تاني بعد شوية.</p>`; return; }
+    const ST = await loadStatus();
+    if(req!==LKREQ) return;
+    const alive = rows0.filter(r=>{ const st=ST[r.url]; return !(st && st.ok===false); });
+    const bad = rows0.length - alive.length;
+    const vids = alive.filter(r=>{ const st=ST[r.url]; const k=(st&&st.kind)||ytInfo(r.url).kind; return k!=="other"; });
+    const others = alive.filter(r=>{ const st=ST[r.url]; const k=(st&&st.kind)||ytInfo(r.url).kind; return k==="other"; });
+    if(!alive.length){ out.innerHTML = `<div class="box"><b>لسه مفيش فيديوهات للجزء ده</b><p class="muted">إحنا بنجمع فيديوهات لكل مادة وصف وفصل، وبتتضاف أول بأول. جرّب تاني بعد يومين، ولو عندك قناة بتفيدك ابعتلنا على واتساب ${esc(S.phone)}.</p></div>`; return; }
+    const bySub = {};
+    const list = vids.length ? vids : others;
+    list.forEach(r=>{ const k=r.subject||"مواد عامة"; (bySub[k]=bySub[k]||[]).push(r); });
+    out.innerHTML = Object.keys(bySub).map(sname=>`
+      <div class="box lksec"><h3>${esc(sname)}</h3>
+      ${bySub[sname].map(r=>vcard(r, ST[r.url])).join("")}
+      </div>`).join("")
+      + (vids.length?"":`<div class="note">الروابط المتاحة دلوقتي لسه صفحات مصادر مش فيديوهات مباشرة، وبنستبدلها بفيديوهات لكل درس.</div>`)
+      + (bad?`<p class="muted"><small>اتشال ${bad} رابط لأنهم مش شغالين دلوقتي، وبنفحصهم كل يوم.</small></p>`:"")
+      + `<div class="note">كل رابط بيفتح فيديو أو قائمة تشغيل للدرس نفسه. لو فيديو مش شغال قوللنا على واتساب ${esc(S.phone)}.</div>`;
+    out.querySelectorAll(".vcard").forEach(c=>{
+      const b=c.querySelector(".vthumb");
+      if(!b) return;
+      b.onclick=()=>{ const e=c.getAttribute("data-embed"); if(!e) return;
+        const f=document.createElement("iframe"); f.src=e+"&autoplay=1"; f.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"; f.allowFullscreen=true; f.loading="lazy";
+        c.innerHTML=""; c.appendChild(f); };
+    });
+  }
+}
+function pageShell(title, crumb, body){ app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / ${crumb}</p><h2>${title}</h2>${body}</div>`; }
+function complaintPage(sid){
+  const v = JSON.parse(localStorage.getItem("visitor")||"{}");
+  const sel = schools.find(x=>x.id==sid);
+  pageShell("✉️ رسالة أو شكوى","شكوى",`<div class="note">⚠️ لا تكتب رقمك القومي ولا بيانات حساسة في النص. ستحصل على رقم متابعة تعرف به حالة الشكوى.</div>
+  <div class="box step" id="s1"><b>الخطوة 1 من 3: المدرسة والقسم</b>
+   <select id="cs"><option value="">-- اختر المدرسة --</option>${schools.map(s=>`<option value="${esc(s.name)}"${sel&&sel.id==s.id?" selected":""}>${esc(s.name)}</option>`).join("")}</select>
+   <select id="cd">${depts.map(d=>`<option>${d}</option>`).join("")}</select>
+   <button class="btn" type="button" id="n1">التالي</button></div>
+  <div class="box step" id="s2" style="display:none"><b>الخطوة 2 من 3: نص الشكوى</b>
+   <textarea id="ct" rows="5" maxlength="1000" placeholder="اكتب رسالتك أو شكواك باختصار"></textarea>
+   <button class="btn" type="button" id="n2">التالي</button></div>
+  <div class="box step" id="s3" style="display:none"><b>الخطوة 3 من 3: إرسال</b><p id="cs3"></p>
+   <button class="btn" type="button" id="cgo">إرسال</button><div id="cst" class="muted"></div></div>`);
+  const sh=n=>["s1","s2","s3"].forEach((x,i)=>document.getElementById(x).style.display=(i+1===n?"":"none"));
+  document.getElementById("n1").onclick=()=>{ if(!document.getElementById("cs").value){document.getElementById("cs").focus();return;} sh(2); };
+  document.getElementById("n2").onclick=()=>{ const t=document.getElementById("ct").value.trim(); if(t.length<5){document.getElementById("ct").focus();return;} document.getElementById("cs3").textContent="المدرسة: "+document.getElementById("cs").value+" · القسم: "+document.getElementById("cd").value; sh(3); };
+  document.getElementById("cgo").onclick=async()=>{
+    const st=document.getElementById("cst"), b=document.getElementById("cgo"); b.disabled=true; st.textContent="جاري الإرسال...";
+    try{
+      const resp=await fetch(S.visitorsEndpoint,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action:"complaint",name:v.name||"",phone:v.phone||"",email:v.email||"",school:document.getElementById("cs").value,dept:document.getElementById("cd").value,text:document.getElementById("ct").value})});
+      const t=(await resp.text()).trim();
+      if(t.startsWith("ok:")){ const ref=t.slice(3); document.getElementById("s3").innerHTML=`<b>✅ تم استلام شكواك</b><p>رقم المتابعة: <span class="ref">${esc(ref)}</span></p><p class="muted">احتفظ بالرقم. ادخل صفحة «متابعة شكوى» لمعرفة حالتها. لا تظهر بياناتك الشخصية هناك.</p><a class="btn" href="#/track">متابعة الشكوى</a>`; }
+      else if(t==="denied"){ st.textContent="⛔ سجل خروجك ثم سجل دخولك من جديد وحاول مرة أخرى."; b.disabled=false; }
+      else { st.textContent="⛔ تعذر الإرسال. حاول مرة أخرى، أو راسلنا على واتساب 01111201009."; b.disabled=false; }
+    }catch(e){ st.textContent="⛔ تعذر الإرسال. تأكد من الاتصال وحاول مرة أخرى."; b.disabled=false; }
+  };
+}
+function trackPage(){
+  pageShell("🔎 متابعة شكوى","متابعة شكوى",`<div class="box"><p>اكتب رقم المتابعة (مثال: C-1A2B3C). يظهر الرقم وحالته فقط.</p><input id="tr" placeholder="رقم المتابعة" maxlength="10" dir="ltr"><button class="btn" type="button" id="tg">عرض الحالة</button><div id="tres"></div></div>`);
+  document.getElementById("tg").onclick=async()=>{
+    const ref=document.getElementById("tr").value.trim().toUpperCase(), o=document.getElementById("tres");
+    if(!/^C-[0-9A-F]{6}$/.test(ref)){ o.innerHTML="<p>الرقم غير صحيح. تأكد من كتابته كما وصلك.</p>"; return; }
+    o.innerHTML="<p class='muted'>جاري البحث...</p>";
+    const r=await jsonp(S.visitorsEndpoint+"?action=cstatus&ref="+encodeURIComponent(ref),"c");
+    if(r&&r.status) o.innerHTML=`<div class="post"><b class="ref">${esc(r.ref)}</b><p>الحالة: <b>${esc(r.status)}</b></p></div>`;
+    else if(r==="notfound") o.innerHTML="<p>لا توجد شكوى بهذا الرقم.</p>";
+    else o.innerHTML="<p>تعذر الاستعلام الآن. حاول بعد قليل.</p>";
+  };
+}
+function calendarPage(){
+  const ev=(S.events||[]).slice().sort((x,y)=>String(x.date).localeCompare(String(y.date)));
+  pageShell("📅 التقويم","التقويم",ev.length?`<div class="box"><table class="tbl"><thead><tr><th>التاريخ</th><th>الحدث</th><th>النوع</th></tr></thead><tbody>${ev.map(e=>`<tr><td>${esc(e.date)}</td><td>${esc(e.title)}</td><td>${esc(e.kind||"")}</td></tr>`).join("")}</tbody></table></div>`
+  :`<div class="box"><p>مواعيد الامتحانات والإجازات وتقديم رياض الأطفال ستُنشر هنا بعد اعتمادها من الإدارة.</p><p class="muted">لا نعرض أي موعد غير معتمد.</p></div>`);
+}
+function newsPage(){
+  pageShell("📰 الأخبار والفعاليات","الأخبار",`${announceBox(DEPTS.pr,false).replace(/<details[\s\S]*<\/details>/,"")}`);
+  loadFeed(DEPTS.pr);
+}
+function libraryPage(){
+  const L=S.library||[];
+  pageShell("🗃️ النماذج والتعاميم","النماذج",L.length?`<div class="box">${L.map(x=>`<p><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.t)}</a></p>`).join("")}</div>`:`<div class="box"><p>مكتبة النماذج الجاهزة للطباعة (طلب إجازة، تقارير، تعاميم) ستُضاف بعد اعتماد النماذج من الإدارة.</p></div>`);
+}
+function faqPage(){
+  const F=S.faq||[];
+  pageShell("❓ دليل الإجراءات والأسئلة الشائعة","الأسئلة الشائعة",F.map(x=>`<details class="box"><summary><b>${esc(x.q)}</b></summary><p>${esc(x.a)}</p></details>`).join("")+`<div class="note">الأوراق المطلوبة لكل إجراء (نقل، قيد، غيره) ستُضاف هنا بعد اعتمادها من الإدارة. لا نكتب شروطا غير مؤكدة.</div>`);
+}
+function govPage(){
+  pageShell("🔗 خدمات الوزارة الرسمية","خدمات الوزارة",`<div class="note">هذه روابط لمواقع رسمية خارجية. نتائج الطلاب وغيابهم تُعرض هناك فقط وليس على هذا الموقع.</div>${(S.gov||[]).map(x=>`<a class="sc" href="${esc(x.url)}" target="_blank" rel="noopener"><span><b>${esc(x.t)}</b><br><small>${esc(x.d)}</small></span><span>فتح ←</span></a>`).join("")}`);
+}
+async function directorPage(){
+  const v=JSON.parse(localStorage.getItem("visitor")||"{}");
+  pageShell("📊 لوحة مدير الإدارة","لوحة المدير",`<div id="dsh"><p class="muted">جاري التحميل...</p></div>`);
+  const d=await jsonp(S.visitorsEndpoint+"?"+new URLSearchParams({action:"dash",name:v.name||"",phone:v.phone||"",email:v.email||""}).toString(),"d");
+  const o=document.getElementById("dsh");
+  if(d==="denied"){ o.innerHTML="<div class='note'>⛔ هذه الصفحة لمدير الإدارة فقط. اطلب الصلاحية بالتسجيل بقسم «مدير الإدارة».</div>"; return; }
+  if(!d||typeof d!=="object"){ o.innerHTML="<p>تعذر التحميل الآن.</p>"; return; }
+  o.innerHTML=`<div class="grid"><div class="box"><b>${d.visitors}</b><br>زائر مسجل</div><div class="box"><b>${d.teacherFiles}</b><br>ملف مرفوع من المعلمين</div><div class="box"><b>${d.pendingCoord}</b><br>طلب تنسيق بانتظار المراجعة</div>
+  <div class="box"><b>${d.complaints.r}</b><br>شكوى جديدة</div><div class="box"><b>${d.complaints.v}</b><br>قيد المراجعة</div><div class="box"><b>${d.complaints.a}</b><br>تم الرد</div></div>
+  <h2>الطلبات المتأخرة (3 أيام أو أكثر)</h2>${d.delayed.length?`<table class="tbl"><thead><tr><th>الرقم</th><th>القسم</th><th>الحالة</th><th>أيام</th></tr></thead><tbody>${d.delayed.map(x=>`<tr><td dir="ltr">${esc(x.ref)}</td><td>${esc(x.dept)}</td><td>${esc(x.status)}</td><td>${x.days}</td></tr>`).join("")}</tbody></table>`:"<p>لا توجد طلبات متأخرة.</p>"}
+  <div class="note">أرقام إجمالية فقط. لا تظهر أسماء أو ملفات طلاب أو نصوص الشكاوى.</div>`;
+}
+function pay(){
+  app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / الصرف والحوافز</p><h2>قسم الصرف الإلكتروني للعاملين</h2>
+  <div class="note">هذا القسم للمعلومات والاستفسارات فقط. لا توجد أي عمليات دفع على الموقع.</div>
+  ${announceBox(DEPTS.pay,false)}
+  <div class="box"><b>📅 مواعيد الصرف</b><table class="tbl"><tbody>${(S.payDates||[]).map(d=>`<tr><td>${d.item}</td><td>${d.when}</td></tr>`).join("")}</tbody></table></div>
+  <div class="grid"><div class="box"><b>❓ سؤال عن الحوافز أو المستحقات</b><p>لجميع العاملين.</p>${btn("pay_question","اسأل الآن")}</div>
+  <div class="box"><b>⏱️ معلمو أجر وحصة</b><p>اسأل هل تم صرف شهورك.</p>${btn("hourly_check","استعلام الحصة")}</div></div></div>`;
+  wireAnnounce(DEPTS.pay,false);
+}
+function reg(){
+  const dopts = Object.values(DEPTS).concat(["مدير الإدارة"]);
+  app.innerHTML = `<div class="hero"><div class="wrap"><h1>${S.name}</h1><p>أهلا بك. سجّل بياناتك للدخول</p></div></div>
+  <div class="wrap"><div class="box reg"><h2>تسجيل الدخول</h2>
+  <div id="g_id_signin"></div><p class="muted">أو أدخل بياناتك يدويا (لمن ليس لديه حساب جوجل):</p>
+  <form id="rf"><input id="rn" placeholder="الاسم" required><input id="re" type="email" placeholder="البريد الإلكتروني (اختياري)"><input id="rp" type="tel" inputmode="tel" placeholder="رقم الهاتف" required pattern="[0-9+ ]{10,15}">
+  <select id="rd"><option value="">القسم الذي تتبعه (للعاملين فقط - اختياري)</option>${dopts.map(d=>`<option>${d}</option>`).join("")}</select>
+  <select id="rr"><option value="">الصفة (اختياري)</option>${ROLE_OPTS.map(d=>`<option>${d}</option>`).join("")}</select>
+  <button class="btn" type="submit">دخول</button></form>
+  <div class="note">🔒 بياناتك محفوظة بخصوصية تامة لدى الإدارة فقط، ولا تُنشر ولا تُشارك مع أي جهة أخرى. العاملون: اختيارك للقسم يرسل طلب صلاحية نشر لمدير الإدارة، وهو وحده من يعتمدها.</div></div></div>`;
+  const done = (v)=>{ localStorage.setItem("visitor", JSON.stringify(v)); if(S.visitorsEndpoint){ try{fetch(S.visitorsEndpoint,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(Object.assign({action:"register"},v))});}catch(e){} } route(); };
+  document.getElementById("rf").onsubmit=e=>{e.preventDefault();done({name:rn.value.trim(),email:re.value.trim(),phone:rp.value.trim(),dept:rd.value,role:rr.value,via:"manual",ts:new Date().toISOString()});};
+  const initG=(n)=>{ if(!S.googleClientId) return; if(!window.google||!google.accounts){ if(n<40) setTimeout(()=>initG(n+1),250); return; }  google.accounts.id.initialize({client_id:S.googleClientId,callback:r=>{ const p=JSON.parse(decodeURIComponent(escape(atob(r.credential.split(".")[1].replace(/-/g,"+").replace(/_/g,"/"))))); const ph=prompt("أدخل رقم هاتفك"); if(!ph)return; done({name:p.name,email:p.email,phone:ph,dept:document.getElementById("rd").value,role:document.getElementById("rr").value,via:"google",token:r.credential,ts:new Date().toISOString()});}}); google.accounts.id.renderButton(document.getElementById("g_id_signin"),{theme:"filled_blue",size:"large",text:"signin_with",locale:"ar"});  }; initG(0);
+}
+
+async function loadTicker(){
+  const tk=document.getElementById("tk"); if(!tk||!S.visitorsEndpoint) return;
+  const names=Object.values(DEPTS);
+  const all=(await Promise.all(names.map(d=>jsonp(S.visitorsEndpoint+"?dept="+encodeURIComponent(d),"t").then(r=>(r||[]).map(p=>({...p,dept:d}))))) ).flat();
+  all.sort((x,y)=>new Date(y.time)-new Date(x.time));
+  const top=all.filter(p=>p.text&&!/تجرب/.test(p.text)).slice(0,10);
+  const items=top.length?top.map(p=>`<span><b>${esc(p.dept)}:</b>${esc(p.text.replace(/\s+/g," ").slice(0,140))}</span>`).join(""):"<span>أهلا بك في بوابة إدارة العياط التعليمية. ستظهر هنا آخر إعلانات الأقسام.</span>";
+  tk.innerHTML=items+items;
+  tk.style.animationDuration=Math.max(25,top.length*9)+"s";
+}
+function route(){
+  document.body.classList.toggle("regpage",!localStorage.getItem("visitor"));
+  if(!localStorage.getItem("visitor")) return reg();
+  const h = location.hash.replace(/^#\/?/,"").split("/");
+  window.scrollTo(0,0);
+  if(h[0]==="role"&&roles[h[1]]) return roles[h[1]].school?picker(h[1]):staff(h[1]);
+  if(h[0]==="school") return school(h[1],h[2]||"school");
+  if(h[0]==="pay") return pay();
+  if(h[0]==="pr") return pr();
+  if(h[0]==="admins") return admins();
+  if(h[0]==="teachers") return teachers();
+  if(h[0]==="complaint") return complaintPage(h[1]);
+  if(h[0]==="track") return trackPage();
+  if(h[0]==="calendar") return calendarPage();
+  if(h[0]==="news") return newsPage();
+  if(h[0]==="library") return libraryPage();
+  if(h[0]==="faq") return faqPage();
+  if(h[0]==="gov") return govPage();
+  if(h[0]==="links") return linksPage(h[1]);
+  if(h[0]==="director") return directorPage();
+  gate();
+}
+document.getElementById("wa").href=S.whatsapp; document.getElementById("ph").textContent=S.phone;
+document.getElementById("own").textContent=S.owner; document.getElementById("nm").textContent=S.name;
+document.title=S.name; window.onhashchange=route; route(); loadTicker();
+if(localStorage.getItem("visitor")){const b=document.getElementById("who");if(b){b.innerHTML="<a href='#' id='lo'>تسجيل خروج</a>";document.getElementById("lo").onclick=e=>{e.preventDefault();localStorage.removeItem("visitor");route();b.innerHTML="";};}}
+})();
