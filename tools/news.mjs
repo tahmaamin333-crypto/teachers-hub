@@ -61,6 +61,14 @@ function parseMasrawy(html, base) {
   return out;
 }
 
+// بنقبل بس لينكات المقالات الحقيقية، مش صفحات الأقسام/القوائم
+function looksArticle(u) {
+  try {
+    const url = new URL(u), p = url.pathname + url.search;
+    return /\d{4}-\d{2}-\d{2}/.test(p) || /\/(20\d{2})\//.test(p) || /[?&]p=\d+/.test(p) || /\d{4,}/.test(p);
+  } catch { return false; }
+}
+
 function parseGeneric(html, base) {
   const out = [];
   const re = /<a[^>]+href="([^"#]+)"[^>]*>([\s\S]{0,500}?)<\/a>/g;
@@ -68,6 +76,7 @@ function parseGeneric(html, base) {
   while ((m = re.exec(html))) {
     const url = absolute(m[1], base);
     if (!url || !/^https?:/.test(url)) continue;
+    if (!looksArticle(url)) continue;
     const title = clean(m[2]);
     if (title.length < 25 || title.length > 180) continue;
     if (!/[\u0600-\u06FF]/.test(title)) continue;
