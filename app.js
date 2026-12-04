@@ -541,9 +541,52 @@ function calendarPage(){
   pageShell("📅 التقويم","التقويم",ev.length?`<div class="box"><table class="tbl"><thead><tr><th>التاريخ</th><th>الحدث</th><th>النوع</th></tr></thead><tbody>${ev.map(e=>`<tr><td>${esc(e.date)}</td><td>${esc(e.title)}</td><td>${esc(e.kind||"")}</td></tr>`).join("")}</tbody></table></div>`
   :`<div class="box"><p>مواعيد الامتحانات والإجازات وتقديم رياض الأطفال ستُنشر هنا بعد اعتمادها من الإدارة.</p><p class="muted">لا نعرض أي موعد غير معتمد.</p></div>`);
 }
-function newsPage(){
-  pageShell("📰 الأخبار والفعاليات","الأخبار",`${announceBox(DEPTS.pr,false).replace(/<details[\s\S]*<\/details>/,"")}`);
+let NW={items:[],src:"all",q:""};
+function nwDate(d){ if(!d) return ""; const t=new Date(d); if(isNaN(t)) return String(d).slice(0,10);
+  const day=86400000, now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  const that=new Date(t.getFullYear(),t.getMonth(),t.getDate()), diff=Math.round((today-that)/day);
+  if(diff===0) return "اليوم"; if(diff===1) return "أمس"; if(diff>1&&diff<8) return "قبل "+diff+" أيام";
+  return String(t.getDate()).padStart(2,"0")+"/"+String(t.getMonth()+1).padStart(2,"0")+"/"+t.getFullYear(); }
+function nwCard(it){
+  const img=it.image?`<img class="nwimg" src="${esc(it.image)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`:`<span class="nwimg nwph">📰</span>`;
+  return `<a class="nwcard" href="${esc(it.url)}" target="_blank" rel="noopener">${img}<span class="nwtxt"><b>${esc(it.title)}</b><small>${esc(it.excerpt||"")}</small><span class="nwrow"><span class="tag">${esc(it.source||"")}</span><span class="nwdate">${esc(nwDate(it.date))}</span></span></span></a>`;
+}
+function nwRender(){
+  const list=document.getElementById("nwlist"); if(!list) return;
+  const q=nrm(NW.q);
+  const rows=NW.items.filter(it=>(NW.src==="all"||it.sourceId===NW.src)&&(!q||nrm((it.title||"")+" "+(it.excerpt||"")).indexOf(q)>-1));
+  list.innerHTML=rows.length?rows.map(nwCard).join(""):`<p class="muted">لا توجد أخبار مطابقة. جرّب كلمة أخرى أو اختر «كل المصادر».</p>`;
+  const m=document.getElementById("nwmeta"); if(m) m.textContent="عدد الأخبار المعروضة: "+rows.length;
+}
+async function newsPage(){
+  pageShell("📰 الأخبار والفعاليات","الأخبار",`${announceBox(DEPTS.pr,false).replace(/<details[\s\S]*<\/details>/,"")}
+  <div class="box"><b class="nwh">🗞️ أخبار التعليم من الصحافة</b>
+   <p class="muted nwsub">أخبار منشورة على مواقع صحفية ومواقع تعليمية. كل خبر يفتح على مصدره الأصلي، والإدارة لا تعدّل فيه.</p>
+   <input id="nws" class="nwsearch" placeholder="ابحث في الأخبار: امتحانات، إجازات، رياض أطفال..." autocomplete="off">
+   <div class="bar nwchips" id="nwchips"></div>
+   <div id="nwlist"><p class="muted">جاري تحميل الأخبار...</p></div>
+   <p class="muted nwmeta" id="nwmeta"></p>
+   <div class="note" id="nwblocked"></div></div>`);
   loadFeed(DEPTS.pr);
+  let d=null;
+  try{ const r=await fetch("news.json?v="+Date.now(),{cache:"no-store"}); d=await r.json(); }catch(e){ d=null; }
+  if(!d||!d.items||!d.items.length){ const l=document.getElementById("nwlist"); if(l) l.innerHTML="<p class='muted'>الأخبار مش متاحة دلوقتي. جرّب تحديث الصفحة بعد شوية.</p>"; return; }
+  NW.items=d.items;
+  const names={}; (d.sources||[]).forEach(s=>names[s.id]=s.name);
+  const cnt={}; NW.items.forEach(it=>cnt[it.sourceId]=(cnt[it.sourceId]||0)+1);
+  const chips=document.getElementById("nwchips");
+  if(chips){
+    chips.innerHTML=`<button class="chip on" data-src="all">كل المصادر (${NW.items.length})</button>`+
+      Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]).map(k=>`<button class="chip" data-src="${esc(k)}">${esc(names[k]||k)} (${cnt[k]})</button>`).join("");
+    chips.onclick=e=>{ const b=e.target.closest(".chip"); if(!b) return; NW.src=b.dataset.src;
+      Array.from(chips.querySelectorAll(".chip")).forEach(x=>x.classList.toggle("on",x===b)); nwRender(); };
+  }
+  const s=document.getElementById("nws");
+  if(s) s.oninput=()=>{ NW.q=s.value; nwRender(); };
+  const bl=(d.sources||[]).filter(x=>x.status==="blocked"||x.status==="empty");
+  const bb=document.getElementById("nwblocked");
+  if(bb){ if(bl.length) bb.innerHTML="ℹ️ مصادر لم نتمكن من قراءتها آليًا: "+bl.map(x=>esc(x.name)+(x.note?" ("+esc(x.note)+")":"")).join(" · ")+". الأخبار المنشورة على فيسبوك مش بتظهر هنا."; else bb.style.display="none"; }
+  nwRender();
 }
 function libraryPage(){
   const L=S.library||[];
