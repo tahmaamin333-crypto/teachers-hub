@@ -573,7 +573,8 @@ async function newsPage(){
   let d=null;
   try{ const r=await fetch("news.json?v="+Date.now(),{cache:"no-store"}); d=await r.json(); }catch(e){ d=null; }
   if(!d||!d.items||!d.items.length){ const l=document.getElementById("nwlist"); if(l) l.innerHTML="<p class='muted'>الأخبار مش متاحة دلوقتي. جرّب تحديث الصفحة بعد شوية.</p>"; return; }
-  NW.items=d.items;
+  const looksArticle=u=>{try{const url=new URL(u);const q=url.pathname+url.search;return /\d{4}-\d{2}-\d{2}/.test(q)||/\/(20\d{2})\//.test(q)||/[?&]p=\d+/.test(q)||/\d{4,}/.test(q);}catch(e){return false;}};
+  NW.items=d.items.filter(it=>looksArticle(it.url));
   const ic={}; NW.items.forEach(it=>{ if(it.image) ic[it.image]=(ic[it.image]||0)+1; });
   NWREPEAT={}; Object.keys(ic).forEach(k=>{ if(ic[k]>2) NWREPEAT[k]=1; });
   const names={}; (d.sources||[]).forEach(s=>names[s.id]=s.name);
