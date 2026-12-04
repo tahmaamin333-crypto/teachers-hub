@@ -187,3 +187,6 @@ details.box summary{cursor:pointer}
 .nwdate{font-size:13px;color:var(--muted)}
 .nwmeta{font-size:13px;margin:6px 0 0}
 @media(max-width:520px){.nwimg{width:74px;height:74px;flex:0 0 74px}.nwtxt b{font-size:15px}}
+/* نماذج جاهزة */
+.fmb{display:inline-block;background:#eef7ee;color:#1d6b2f;border:1px solid #bfe3c6;border-radius:12px;padding:1px 8px;font-size:12px;font-weight:700}
+.fmb:not(.ok){background:#fdf3e6;color:#8a5300;border-color:#f0d6a8}
