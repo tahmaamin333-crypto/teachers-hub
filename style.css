@@ -159,3 +159,12 @@ details.box summary{cursor:pointer}
 .vmeta small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
 .vlink{display:inline-block;margin-top:6px;font-size:13px;color:var(--brand)}
 @media(max-width:600px){.vthumb{width:110px;height:64px}.vmeta b{font-size:14px}}
+
+/* بحث المدارس: نتايج ظاهرة تحت الخانة */
+.schres{margin:6px 0 2px}
+.schrow{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:right;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:8px;cursor:pointer;font-family:inherit;font-size:15px}
+.schrow:hover{border-color:var(--brand)}
+.schrow b{display:inline;font-size:15px}
+.schrow small{color:var(--muted);font-size:12px}
+.schgo{color:var(--brand);font-size:13px;flex:none}
+.schmore{padding:8px 4px;font-size:13px}
