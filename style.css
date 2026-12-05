@@ -190,3 +190,9 @@ details.box summary{cursor:pointer}
 /* نماذج جاهزة */
 .fmb{display:inline-block;background:#eef7ee;color:#1d6b2f;border:1px solid #bfe3c6;border-radius:12px;padding:1px 8px;font-size:12px;font-weight:700}
 .fmb:not(.ok){background:#fdf3e6;color:#8a5300;border-color:#f0d6a8}
+
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:12px 0}
+.drow{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.dhead{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.dcard p{margin:2px 0;font-size:14px}
+.btn.sm{padding:6px 12px;font-size:13px;border-radius:10px}
