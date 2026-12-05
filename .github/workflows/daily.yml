@@ -1,0 +1,50 @@
+name: أدوات الأقسام اليومية (فحص فقط)
+
+# المرحلة ١: فحص بدون أي كتابة على بيانات الموقع.
+# التوقيت: ٢ الفجر بتوقيت القاهرة. الكرونين مع بعض + بوابة تتأكد من ساعة القاهرة
+# عشان التوقيت الصيفي ما يزحلقش التشغيل.
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+    - cron: '0 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: بوابة التوقيت (٢ صباحًا بتوقيت القاهرة)
+        id: guard
+        run: |
+          H=$(TZ=Africa/Cairo date +%H)
+          echo "ساعة القاهرة: $H"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$H" = "02" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "مش وقت التشغيل، هنخرج من غير شغل."
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.guard.outputs.run == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.guard.outputs.run == 'true'
+        with:
+          node-version: '20'
+
+      - name: فحص الأقسام (dry-run)
+        if: steps.guard.outputs.run == 'true'
+        run: node tools/daily/check.mjs --all --dry-run
+
+      - name: حفظ التقرير
+        if: steps.guard.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-report-${{ github.run_id }}
+          path: reports/
+          retention-days: 30
