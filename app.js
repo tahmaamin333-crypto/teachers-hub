@@ -207,6 +207,7 @@ const SERVICES = [
   {n:"دليل الإجراءات والأسئلة الشائعة",d:"الأوراق المطلوبة والخطوات",h:"#/faq",ic:"❓",pub:1,kw:"اسئلة شائعة اوراق مطلوبة نقل اجراءات دليل"},
   {n:"روابط خدمات الوزارة",d:"روابط رسمية لخدمات الوزارة",h:"#/gov",ic:"🔗",pub:1,kw:"وزارة نتيجة خدمات روابط رسمية"},
   {n:"روابط تعلم مجانية",d:"يوتيوب ومنصات لكل صف ومادة",h:"#/links",ic:"🎬",pub:1,kw:"روابط تعلم يوتيوب فيسبوك منصات مجانية شرح مذكرات مراجعة صف مادة دروس"},
+  {n:"دورات مجانية",d:"دورات عربية بشهادة مجانية للطلبة والمدرسين",h:"#/free",ic:"🎓",pub:1,kw:"دورات مجانية كورسات شهادة تدريب معلمين طلبة رواق مهارة تك"},
   {n:"التوجيه المالي",d:"زيارات التوجيه المالي والحسابات",h:"#/role/finance",ic:"💼",kw:"توجيه مالي"},
   {n:"المتابعة",d:"تسجيل زيارات المتابعة للمدارس",h:"#/role/follow",ic:"📋",kw:"متابعة زيارات"},
   {n:"التخطيط",d:"أنشطة وأسئلة قسم التخطيط",h:"#/role/plan",ic:"🗂️",kw:"تخطيط"},
@@ -416,6 +417,53 @@ function vcard(r, st){
     <div class="vmeta"><b>${esc(title)}</b>${note?`<small>${esc(note)}</small>`:""}<a class="vlink" href="${esc(r.url)}" target="_blank" rel="noopener nofollow">فتح على يوتيوب ←</a></div>
   </div>`;
 }
+
+/* ---------- الدورات المجانية ---------- */
+let FREE = null;
+async function freeList(){
+  if(FREE) return FREE;
+  try{
+    const r = await fetch("free-courses.json?v="+Math.floor(Date.now()/600000),{cache:"default"});
+    const d = await r.json();
+    FREE = (d.items||[]);
+  }catch(e){ FREE = []; }
+  return FREE;
+}
+function freeCard(c){
+  const st = c.status==="ok";
+  return `<div class="box dcard">
+   <div class="dhead"><b>${esc(c.title)}</b><span class="tag">${esc(c.category||"")}</span></div>
+   <p class="muted">${esc(c.provider||"")}${c.cert?' · <span class="tag ok">شهادة مجانية</span>':""}</p>
+   <p>${st?`<a class="btn sm" href="${esc(c.url)}" target="_blank" rel="noopener">اشترك</a>`:`<span class="muted">مش متاح دلوقتي</span>`}</p>
+  </div>`;
+}
+async function freePage(){
+  pageShell("🎓 دورات مجانية","دورات مجانية",`<div class="box">
+   <p class="muted">دورات عربية مجانية من منصات معروفة، وكل كارت فيه لينك الاشتراك المباشر. اللينكات بتتفحص كل يوم.</p>
+   <div class="drow">
+    <button class="btn sm fa" data-a="all" type="button">الكل</button>
+    <button class="btn sm off fa" data-a="students" type="button">للطلبة</button>
+    <button class="btn sm off fa" data-a="teachers" type="button">للمدرسين</button>
+   </div>
+   <div id="fc" class="muted">جاري التحميل...</div>
+  </div>
+  <div id="fr" class="grid dgrid"></div>`);
+  const items = await freeList();
+  let aud = "all";
+  const out = document.getElementById("fr"), cnt = document.getElementById("fc");
+  const draw = ()=>{
+    const list = items.filter(c=> aud==="all" ? true : (c.audience||[]).indexOf(aud)>=0);
+    cnt.textContent = list.length+" دورة";
+    out.innerHTML = list.map(freeCard).join("") || '<div class="box">مفيش دورات في التبويب ده دلوقتي.</div>';
+  };
+  document.querySelectorAll(".fa").forEach(b=>{
+    b.onclick = ()=>{ aud = b.getAttribute("data-a");
+      document.querySelectorAll(".fa").forEach(x=>{x.classList.add("off");});
+      b.classList.remove("off"); draw(); };
+  });
+  draw();
+}
+
 function linksPage(sid){
   const s = sid ? schools.find(x=>x.id==sid) : null;
   const st0 = s ? stageOf(s.stage) : "";
@@ -756,6 +804,7 @@ function route(){
   if(h[0]==="faq") return faqPage();
   if(h[0]==="gov") return govPage();
   if(h[0]==="links") return linksPage(h[1]);
+  if(h[0]==="free") return freePage();
   if(h[0]==="director") return directorPage();
   gate();
 }
