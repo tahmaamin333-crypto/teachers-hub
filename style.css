@@ -228,3 +228,8 @@ details.box summary{cursor:pointer}
 .okbox{background:#f2fbf5;border-color:#bfe5cd}
 .btn.sm{padding:6px 12px;font-size:13px;border-radius:10px}
 @media(max-width:640px){.cgrid{grid-template-columns:1fr}}
+.steps{margin:8px 18px 0 0;padding:0;line-height:2}
+.steps li{margin-bottom:6px}
+details.fq{border-top:1px solid #eee;padding:8px 0}
+details.fq summary{cursor:pointer;font-weight:600}
+details.fq p{margin:8px 0 0;color:#555}

@@ -299,20 +299,46 @@ function picker(role){
   };
   document.getElementById("q").oninput=draw; document.getElementById("st").onchange=draw; draw();
 }
-function staff(role){
-  const r = roles[role], dept = DEPTS[role];
+const DEPT_INFO = {
+  finance:{ic:"💼",about:"قسم التوجيه المالي بيتابع الحسابات والعهد والمستندات المالية في المدارس، وبيراجع الملاحظات المالية لكل زيارة.",
+    steps:["سجّل الزيارة من نموذج «تسجيل زيارة توجيه مالي» قبل الزيارة أو في نفس اليوم.","جهّز المستندات: دفتر الحسابات، إيصالات الصرف، وحصر العهد.","اكتب ملاحظاتك والتوصيات في خانة الملاحظات بالنموذج.","تابع رد القسم على ملاحظاتك بعد المراجعة."],
+    faq:[["إمتى أعرف نتيجة الزيارة؟","بعد ما القسم يراجع الزيارة، والرد بيوصل على بياناتك المسجلة."],["هل أرفع صور مستندات على الموقع؟","لأ. ممنوع رفع صور بطاقات أو مستندات حساسة. المستندات الأصلية بتتسلم للقسم مباشرة."]]},
+  follow:{ic:"📋",about:"قسم المتابعة بيتابع زيارات المدارس والانضباط وخطة العمل، وبيسجل الملاحظات والتوصيات لكل زيارة.",
+    steps:["سجّل الزيارة من نموذج «تسجيل زيارة متابعة لمدرسة».","اكتب نوع الزيارة والملاحظات والتوصيات.","حدد الإجراء المطلوب من المدرسة والمسؤول عنه.","تابع تنفيذ التوصيات في الزيارة اللي بعدها."],
+    faq:[["هل أسجل الزيارة في نفس اليوم؟","الأفضل نفس اليوم عشان الملاحظات تتحفظ أول بأول ومتنسيش."],["هل تظهر ملاحظات الزيارة على الموقع؟","لأ. ملاحظات الزيارات بتتحفظ في ملفات القسم الخاصة، والموقع بيعرض نماذج التسجيل بس."]]},
+  plan:{ic:"🗂️",about:"قسم التخطيط بيجمع أنشطة الإدارة وتقاريرها ويجهّز خطة العمل والفعاليات.",
+    steps:["اكتب النشاط أو التقرير من نموذج القسم.","حدد الفترة الزمنية والجهة المنفذة.","اكتب وصف مختصر للنتيجة أو المستهدف.","تابع اعتماد القسم للنشاط."],
+    faq:[["هل الأنشطة بتظهر في أخبار الموقع؟","الأنشطة المعتمدة بس اللي بتظهر في قسم الأخبار، وبعد مراجعة العلاقات العامة."]]},
+  hr:{ic:"🧾",about:"قسم شؤون العاملين بيستقبل طلبات البيانات والملفات الوظيفية من المدارس والإدارات.",
+    steps:["اختر المدارس المطلوبة من نموذج طلب البيانات.","حدد نوع البيانات المطلوبة بدقة.","ابعث الطلب وانتظر تأكيد الاستلام.","تابع الرد من القسم على نفس بياناتك."],
+    faq:[["إمتى يترد على طلب البيانات؟","حسب نوع الطلب؛ لو مستعجل اكتب ده في خانة الملاحظات."],["هل بيانات العاملين بتظهر على الموقع؟","لأ. بيانات العاملين والملفات الوظيفية بتتحفظ في ملفات الإدارة الخاصة فقط."]]}
+};
+function deptPage(role){
+  const r = roles[role], dept = DEPTS[role], info = DEPT_INFO[role] || {};
   const items = {
     follow:[["visit_log","تسجيل زيارة متابعة لمدرسة"],["activity","كتابة نشاط للمتابعة"],["question","سؤال لقسم المتابعة"]],
     finance:[["finance_visit","تسجيل زيارة توجيه مالي"],["activity","كتابة نشاط للتوجيه المالي"],["question","سؤال للتوجيه المالي"]],
     plan:[["activity","كتابة نشاط للتخطيط"],["question","سؤال لقسم التخطيط"]],
     hr:[["data_request","إرسال طلب بيانات لمدارس (اختيار المدارس من قائمة)"],["question","سؤال لشؤون العاملين"],["activity","كتابة نشاط لشؤون العاملين"]]
-  }[role];
-  app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / ${r.n}</p><h2>قسم ${r.n}</h2>
+  }[role] || [];
+  app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / ${r.n}</p>
+  <h2>${info.ic||r.ic} قسم ${r.n}</h2>
+  <p class="muted">${esc(info.about||r.d)}</p>
   ${dept?announceBox(dept,false):""}
-  <div class="box"><b>نماذج القسم</b>${items.map(i=>`<p>${btn(i[0],i[1])}</p>`).join("")}</div>
-  <div class="note">النماذج هنا مخصصة للعاملين المصرح لهم، والإجابات تُحفظ في جدول خاص بالقسم.</div></div>`;
+  <div class="grid" style="margin-top:14px">
+    <div class="box"><b>📝 خطوات الإجراء</b><ol class="steps">${(info.steps||[]).map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>
+    <div class="box"><b>🔗 نماذج القسم</b>${items.map(i=>`<p>${btn(i[0],i[1])}</p>`).join("")||"<p class='muted'>النماذج تُضاف بعد اعتمادها.</p>"}</div>
+  </div>
+  ${(info.faq&&info.faq.length)?`<div class="box"><b>❓ أسئلة شائعة عن القسم</b>${info.faq.map(q=>`<details class="fq"><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div>`:""}
+  <div class="grid">
+    <a class="tile" href="#/calendar"><div class="ic">📅</div><b>التقويم</b><small>مواعيد الامتحانات والإجازات</small></a>
+    <a class="tile" href="#/news"><div class="ic">📰</div><b>أخبار التعليم</b><small>آخر أخبار الإدارة والصحافة</small></a>
+    <a class="tile" href="#/faq"><div class="ic">❓</div><b>دليل الإجراءات</b><small>الأوراق المطلوبة والخطوات</small></a>
+  </div>
+  <div class="note">النماذج هنا مخصصة للعاملين المصرح لهم، والإجابات تُحفظ في جدول خاص بالقسم ولا تُنشر على الموقع.</div></div>`;
   if(dept) wireAnnounce(dept,false);
 }
+function staff(role){ return deptPage(role); }
 function pr(){
   const fb = (S.facebook||[]).filter(x=>x.url);
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / العلاقات العامة</p><h2>📢 قسم العلاقات العامة</h2>
@@ -353,6 +379,8 @@ function publicSchool(s, role){
    <a class="tile" href="#/faq"><div class="ic">❓</div><b>أسئلة شائعة</b><small>الأوراق والإجراءات</small></a>
    <a class="tile" href="#/links/${s.id}"><div class="ic">🎬</div><b>روابط تعلم مجانية</b><small>لكل صف ومادة</small></a>
    <a class="tile" href="#/gov"><div class="ic">🔗</div><b>خدمات الوزارة</b><small>روابط رسمية</small></a>
+   <a class="tile" href="#/notes"><div class="ic">📚</div><b>المذكرات والملخصات</b><small>مراجعات لكل صف وترم</small></a>
+   <a class="tile" href="#/courses"><div class="ic">🎫</div><b>الدورات المتاحة</b><small>تدريبات ومواعيدها</small></a>
   </div><div class="note">نتائج الطلاب وغيابهم تُعرض فقط في مواقع الوزارة الرسمية، ولا يعرضها هذا الموقع.</div></div>`;
 }
 function school(id, role){
@@ -680,8 +708,20 @@ async function bookingsPage(){
 }
 function calendarPage(){
   const ev=(S.events||[]).slice().sort((x,y)=>String(x.date).localeCompare(String(y.date)));
-  pageShell("📅 التقويم","التقويم",ev.length?`<div class="box"><table class="tbl"><thead><tr><th>التاريخ</th><th>الحدث</th><th>النوع</th></tr></thead><tbody>${ev.map(e=>`<tr><td>${esc(e.date)}</td><td>${esc(e.title)}</td><td>${esc(e.kind||"")}</td></tr>`).join("")}</tbody></table></div>`
-  :`<div class="box"><p>مواعيد الامتحانات والإجازات وتقديم رياض الأطفال ستُنشر هنا بعد اعتمادها من الإدارة.</p><p class="muted">لا نعرض أي موعد غير معتمد.</p></div>`);
+  const SAMPLE=[["2027-01-16","بداية امتحانات الشهادة الإعدادية","امتحانات"],["2027-01-28","إجازة نصف العام (تقديري)","إجازة"],["2027-02-08","بداية الفصل الدراسي الثاني (تقديري)","دراسة"],["2027-03-21","عيد الأم","مناسبة"]];
+  const rows = ev.length ? ev.map(e=>[e.date,e.title,e.kind||""]) : [];
+  app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / التقويم</p><h2>📅 التقويم</h2>
+  ${rows.length?`<div class="box"><b>مواعيد معتمدة</b><table class="tbl"><thead><tr><th>التاريخ</th><th>الحدث</th><th>النوع</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("")}</tbody></table></div>`
+  :`<div class="box"><b>المواعيد المعتمدة</b><p class="muted">لسه مفيش مواعيد معتمدة من الإدارة. أول ما تُعتمد هتظهر هنا بالتفصيل.</p></div>`}
+  <div class="box"><b>📌 نموذج توضيحي للمواعيد — بيانات تجريبية</b>
+   <p class="muted">الجدول ده للتوضيح بس (نموذج/بيانات تجريبية — تُستبدل بالحقيقي المعتمد من الإدارة).</p>
+   <table class="tbl"><thead><tr><th>التاريخ</th><th>الحدث</th><th>النوع</th></tr></thead><tbody>${SAMPLE.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("")}</tbody></table>
+   <p class="muted">التواريخ دي تقديرية ومش رسمية.</p></div>
+  <div class="grid">
+   <a class="tile" href="#/notes"><div class="ic">📚</div><b>المذكرات والملخصات</b><small>مراجعات لكل صف وترم</small></a>
+   <a class="tile" href="#/library"><div class="ic">🗃️</div><b>النماذج والتعاميم</b><small>نماذج جاهزة للطباعة</small></a>
+   <a class="tile" href="#/news"><div class="ic">📰</div><b>أخبار التعليم</b><small>آخر الأخبار من الصحافة</small></a>
+  </div></div>`;
 }
 let NW={items:[],src:"all",q:""};
 function nwDate(d){ if(!d) return ""; const t=new Date(d); if(isNaN(t)) return String(d).slice(0,10);
