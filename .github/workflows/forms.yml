@@ -16,6 +16,8 @@ jobs:
           node-version: '20'
       - name: جمع النماذج
         run: node tools/forms.mjs
+        env:
+          FORMS_SYNC_URL: ${{ secrets.FORMS_SYNC_URL }}
       - name: حفظ النماذج
         run: |
           git config user.name "forms-bot"
