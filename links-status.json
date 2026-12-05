@@ -1,9 +1,10 @@
 {
- "generatedAt": "2026-12-05T12:57:58.179Z",
+ "generatedAt": "2026-12-05T16:25:32.047Z",
  "total": 261,
  "okCount": 258,
  "brokenCount": 3,
  "videoCount": 258,
+ "needsAlternativeCount": 0,
  "links": [
   {
    "url": "https://www.youtube.com/playlist?list=PLGaxreYbblB4",
@@ -14,7 +15,9 @@
    "thumb": "https://i.ytimg.com/vi/1I540Z2vPpo/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T12:57:42.307Z"
+   "checked": "2026-12-05T16:25:22.258Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLRe_cZa0pmvg",
@@ -25,7 +28,9 @@
    "thumb": "https://i.ytimg.com/vi/QKwo3tpeGe8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:42.596Z"
+   "checked": "2026-12-05T16:25:22.237Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLUVSIQCx0lZ76Tt2lNkWP-DtFa5DYjc7g",
@@ -36,7 +41,9 @@
    "thumb": "https://i.ytimg.com/vi/grhvVo3Bje0/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:42.422Z"
+   "checked": "2026-12-05T16:25:22.446Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLP4kLT4L5t7w",
@@ -47,7 +54,9 @@
    "thumb": "https://i.ytimg.com/vi/c5szsxMRgLc/hqdefault.jpg",
    "items": 6,
    "note": "",
-   "checked": "2026-12-05T12:57:42.281Z"
+   "checked": "2026-12-05T16:25:22.249Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLAjVJEPt3bp8",
@@ -58,7 +67,9 @@
    "thumb": "https://i.ytimg.com/vi/5QmaTX9s1rw/hqdefault.jpg",
    "items": 9,
    "note": "",
-   "checked": "2026-12-05T12:57:42.318Z"
+   "checked": "2026-12-05T16:25:22.217Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=qZWEd2yLtLM",
@@ -69,7 +80,9 @@
    "thumb": "https://i.ytimg.com/vi/qZWEd2yLtLM/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:42.060Z"
+   "checked": "2026-12-05T16:25:22.116Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=f99_DoSqpxY",
@@ -80,7 +93,9 @@
    "thumb": "https://i.ytimg.com/vi/f99_DoSqpxY/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:42.634Z"
+   "checked": "2026-12-05T16:25:22.491Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=VEKuagsxuA4",
@@ -91,7 +106,9 @@
    "thumb": "https://i.ytimg.com/vi/VEKuagsxuA4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:42.633Z"
+   "checked": "2026-12-05T16:25:22.484Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=ZLN3ng8ChVI",
@@ -102,7 +119,9 @@
    "thumb": "https://i.ytimg.com/vi/ZLN3ng8ChVI/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:42.637Z"
+   "checked": "2026-12-05T16:25:22.485Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLQ4w28XqhtEM",
@@ -113,7 +132,9 @@
    "thumb": "https://i.ytimg.com/vi/XdoSH7EwQMU/hqdefault.jpg",
    "items": 6,
    "note": "",
-   "checked": "2026-12-05T12:57:42.794Z"
+   "checked": "2026-12-05T16:25:22.540Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLQaaRoBs7Dgk",
@@ -124,7 +145,9 @@
    "thumb": "https://i.ytimg.com/vi/6_CU-QecWtM/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:42.919Z"
+   "checked": "2026-12-05T16:25:22.647Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLaO3G90YZaY4",
@@ -135,7 +158,9 @@
    "thumb": "https://i.ytimg.com/vi/3D11YDKVxrg/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:42.608Z"
+   "checked": "2026-12-05T16:25:22.620Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLedSnh-Ehc4A",
@@ -146,7 +171,9 @@
    "thumb": "https://i.ytimg.com/vi/CRNUt_xIZ6I/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T12:57:43.150Z"
+   "checked": "2026-12-05T16:25:22.843Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=f4-ga703Ask",
@@ -157,7 +184,9 @@
    "thumb": "https://i.ytimg.com/vi/f4-ga703Ask/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:42.969Z"
+   "checked": "2026-12-05T16:25:22.684Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=YjMyRHDGEIo",
@@ -168,7 +197,9 @@
    "thumb": "https://i.ytimg.com/vi/YjMyRHDGEIo/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:42.967Z"
+   "checked": "2026-12-05T16:25:22.689Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLZCEhjNJlt1k",
@@ -176,10 +207,12 @@
    "ok": true,
    "code": 200,
    "title": "علوم الصف الثالث الإعدادي 2027",
-   "thumb": "https://i.ytimg.com/vi/ivU3U2I9Twg/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/yYOVtf0anMM/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:43.312Z"
+   "checked": "2026-12-05T16:25:22.812Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLAhxMwrit4Ko",
@@ -190,7 +223,9 @@
    "thumb": "https://i.ytimg.com/vi/bwPlkcUs5NI/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T12:57:43.365Z"
+   "checked": "2026-12-05T16:25:22.860Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLcsW4cRQDqoQ",
@@ -201,7 +236,9 @@
    "thumb": "https://i.ytimg.com/vi/fQp7NgTHdy0/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T12:57:43.194Z"
+   "checked": "2026-12-05T16:25:22.841Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLd8mvaTyPjxE",
@@ -212,7 +249,9 @@
    "thumb": "https://i.ytimg.com/vi/YRsic3YuBX4/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:43.608Z"
+   "checked": "2026-12-05T16:25:23.006Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=9BVWgN1dMDs",
@@ -223,7 +262,9 @@
    "thumb": "https://i.ytimg.com/vi/9BVWgN1dMDs/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:43.403Z"
+   "checked": "2026-12-05T16:25:22.898Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=ZLrgzBFP_2Y",
@@ -234,7 +275,9 @@
    "thumb": "https://i.ytimg.com/vi/ZLrgzBFP_2Y/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:43.402Z"
+   "checked": "2026-12-05T16:25:22.904Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLPLy9WU2-TjA",
@@ -245,7 +288,9 @@
    "thumb": "https://i.ytimg.com/vi/MNCYgZVvoOI/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:43.616Z"
+   "checked": "2026-12-05T16:25:23.153Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=LghMRGgPitE",
@@ -256,7 +301,9 @@
    "thumb": "https://i.ytimg.com/vi/LghMRGgPitE/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:43.421Z"
+   "checked": "2026-12-05T16:25:22.900Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLZqLLbYIUWrI",
@@ -267,7 +314,9 @@
    "thumb": "https://i.ytimg.com/vi/rxouDOv4ia8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:43.624Z"
+   "checked": "2026-12-05T16:25:23.064Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=OhivJJcsB6Q",
@@ -278,7 +327,9 @@
    "thumb": "https://i.ytimg.com/vi/OhivJJcsB6Q/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:43.659Z"
+   "checked": "2026-12-05T16:25:23.188Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLaKsNDw-Abp0",
@@ -289,7 +340,9 @@
    "thumb": "https://i.ytimg.com/vi/_ap5fdlZAl8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:43.633Z"
+   "checked": "2026-12-05T16:25:23.299Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=Tg3tkE8Swsc",
@@ -300,7 +353,9 @@
    "thumb": "https://i.ytimg.com/vi/Tg3tkE8Swsc/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:43.646Z"
+   "checked": "2026-12-05T16:25:23.187Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLT5tWSZxV8fM",
@@ -311,7 +366,9 @@
    "thumb": "https://i.ytimg.com/vi/a3guoQcwDDQ/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T12:57:44.046Z"
+   "checked": "2026-12-05T16:25:23.330Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLKf-QP1Sa0AQ",
@@ -322,7 +379,9 @@
    "thumb": "https://i.ytimg.com/vi/i8p5r0TmI1w/hqdefault.jpg",
    "items": 3,
    "note": "",
-   "checked": "2026-12-05T12:57:43.788Z"
+   "checked": "2026-12-05T16:25:23.254Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=_xNOWH0znTM",
@@ -333,7 +392,9 @@
    "thumb": "https://i.ytimg.com/vi/_xNOWH0znTM/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:43.666Z"
+   "checked": "2026-12-05T16:25:23.201Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=wgvMMY8fqOk",
@@ -344,7 +405,9 @@
    "thumb": "https://i.ytimg.com/vi/wgvMMY8fqOk/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:44.090Z"
+   "checked": "2026-12-05T16:25:23.358Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLQMo0dTPfcqE",
@@ -355,7 +418,9 @@
    "thumb": "https://i.ytimg.com/vi/IBHBLwogja8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:44.312Z"
+   "checked": "2026-12-05T16:25:23.490Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=ZjiLPA0K0zo",
@@ -366,7 +431,9 @@
    "thumb": "https://i.ytimg.com/vi/ZjiLPA0K0zo/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:44.066Z"
+   "checked": "2026-12-05T16:25:23.380Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLJ6cW0_n2QnDnYf9yaTFe6CV7EtYEupsm",
@@ -377,7 +444,9 @@
    "thumb": "https://i.ytimg.com/vi/PbjX9annljY/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:44.227Z"
+   "checked": "2026-12-05T16:25:23.655Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLHCuB631T2xE",
@@ -385,10 +454,12 @@
    "ok": true,
    "code": 200,
    "title": "عربي تالته ثانوي 2027 | مستر تامر العربي",
-   "thumb": "https://i.ytimg.com/vi/X-bW65TjAus/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/KqMi-hIA1aQ/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:44.298Z"
+   "checked": "2026-12-05T16:25:23.477Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=7UDkEWIPbm4",
@@ -399,7 +470,9 @@
    "thumb": "https://i.ytimg.com/vi/7UDkEWIPbm4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:44.068Z"
+   "checked": "2026-12-05T16:25:23.371Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=7YIDeU18_B0",
@@ -410,7 +483,9 @@
    "thumb": "https://i.ytimg.com/vi/7YIDeU18_B0/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:44.345Z"
+   "checked": "2026-12-05T16:25:23.688Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLNE5Y0x_fVs8WiYghVcqfRD-qnXk-ADbh",
@@ -421,7 +496,9 @@
    "thumb": "https://i.ytimg.com/vi/9N-TX2z-VlI/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T12:57:44.634Z"
+   "checked": "2026-12-05T16:25:23.928Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLbO1RYtwmBShXSNxAh0Ln0ET6xzvxUE_L",
@@ -432,7 +509,9 @@
    "thumb": "https://i.ytimg.com/vi/PTd9SmfRMhs/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:44.582Z"
+   "checked": "2026-12-05T16:25:23.835Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLZr_gwNQr4D0",
@@ -443,7 +522,9 @@
    "thumb": "https://i.ytimg.com/vi/mZ3ADYTZUbQ/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:44.632Z"
+   "checked": "2026-12-05T16:25:23.800Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLHzYiGKnaaa0",
@@ -454,7 +535,9 @@
    "thumb": "https://i.ytimg.com/vi/GP8RVzJ1aN8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:44.596Z"
+   "checked": "2026-12-05T16:25:23.807Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=J_WBAxdxIWo",
@@ -465,7 +548,9 @@
    "thumb": "https://i.ytimg.com/vi/J_WBAxdxIWo/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:44.354Z"
+   "checked": "2026-12-05T16:25:23.690Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=KiYd7uHjuRA",
@@ -476,7 +561,9 @@
    "thumb": "https://i.ytimg.com/vi/KiYd7uHjuRA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:44.674Z"
+   "checked": "2026-12-05T16:25:23.976Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=LxGqZDO05VU",
@@ -487,7 +574,9 @@
    "thumb": "https://i.ytimg.com/vi/LxGqZDO05VU/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:44.677Z"
+   "checked": "2026-12-05T16:25:23.956Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=ukzScah1egw",
@@ -498,7 +587,9 @@
    "thumb": "https://i.ytimg.com/vi/ukzScah1egw/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:44.667Z"
+   "checked": "2026-12-05T16:25:23.963Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PL1FPVISya9TLibkjdC7htkBJdIecWRd1Y",
@@ -509,7 +600,9 @@
    "thumb": "https://i.ytimg.com/vi/sZdYScQjqAw/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:44.945Z"
+   "checked": "2026-12-05T16:25:24.090Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLVy8ec--rOtM",
@@ -520,7 +613,9 @@
    "thumb": "https://i.ytimg.com/vi/znu8ctsod4E/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:44.937Z"
+   "checked": "2026-12-05T16:25:24.096Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLJwyTXdjPfG3dz8k-aov61Pqbei3yTUcT",
@@ -531,7 +626,9 @@
    "thumb": "https://i.ytimg.com/vi/EuqtFQLqhdQ/hqdefault.jpg",
    "items": 5,
    "note": "",
-   "checked": "2026-12-05T12:57:45.046Z"
+   "checked": "2026-12-05T16:25:24.120Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLhtPvWcm13GqO5v3bZ8VcDBQEvMlI_eyX",
@@ -542,7 +639,9 @@
    "thumb": "https://i.ytimg.com/vi/JUjJyJTP9Gg/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T12:57:45.360Z"
+   "checked": "2026-12-05T16:25:24.284Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLucE54UKkzwsd-ABwtsSEYaDljBJ025hO",
@@ -553,7 +652,9 @@
    "thumb": "https://i.ytimg.com/vi/FqAORZ89Uks/hqdefault.jpg",
    "items": 2,
    "note": "",
-   "checked": "2026-12-05T12:57:45.217Z"
+   "checked": "2026-12-05T16:25:24.222Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PL5oLG_oU5VxHwOlFcmQukZPC8CIgmgX8Z",
@@ -564,7 +665,9 @@
    "thumb": "https://i.ytimg.com/vi/h442KkLBHZ0/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:45.336Z"
+   "checked": "2026-12-05T16:25:24.281Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLATk9LYF2aiU",
@@ -575,7 +678,9 @@
    "thumb": "https://i.ytimg.com/vi/zuNXVVd6utw/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T12:57:45.385Z"
+   "checked": "2026-12-05T16:25:24.309Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=sW2Z6eEXIbc",
@@ -586,7 +691,9 @@
    "thumb": "https://i.ytimg.com/vi/sW2Z6eEXIbc/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:45.082Z"
+   "checked": "2026-12-05T16:25:24.156Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=EYPSFlwXr3M",
@@ -597,7 +704,9 @@
    "thumb": "https://i.ytimg.com/vi/EYPSFlwXr3M/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:45.084Z"
+   "checked": "2026-12-05T16:25:24.144Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=6wmq4Pf3lmw",
@@ -608,7 +717,9 @@
    "thumb": "https://i.ytimg.com/vi/6wmq4Pf3lmw/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:45.406Z"
+   "checked": "2026-12-05T16:25:24.346Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLx0vLWnnwcF7vhb91q0hx4dRDpuqMUkrR",
@@ -619,7 +730,9 @@
    "thumb": "https://i.ytimg.com/vi/Q-_OkpE6SaA/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T12:57:45.739Z"
+   "checked": "2026-12-05T16:25:24.436Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLSY_g6DyZJuM",
@@ -630,7 +743,9 @@
    "thumb": "https://i.ytimg.com/vi/AZixCYGl1zA/hqdefault.jpg",
    "items": 13,
    "note": "",
-   "checked": "2026-12-05T12:57:45.645Z"
+   "checked": "2026-12-05T16:25:24.574Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=nMWHJkzJhu4",
@@ -641,7 +756,9 @@
    "thumb": "https://i.ytimg.com/vi/nMWHJkzJhu4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:45.422Z"
+   "checked": "2026-12-05T16:25:24.351Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLGSKTJrAxFvA",
@@ -652,7 +769,9 @@
    "thumb": "https://i.ytimg.com/vi/zSAdRGM2FpM/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:45.628Z"
+   "checked": "2026-12-05T16:25:24.613Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLXud8eMNb0gs",
@@ -663,7 +782,9 @@
    "thumb": "https://i.ytimg.com/vi/9JgnFfnEZFo/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:45.548Z"
+   "checked": "2026-12-05T16:25:24.458Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=hqduJ_bCC4U",
@@ -674,7 +795,9 @@
    "thumb": "https://i.ytimg.com/vi/hqduJ_bCC4U/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:45.780Z"
+   "checked": "2026-12-05T16:25:24.653Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=RUT2U6pRMjk",
@@ -685,7 +808,9 @@
    "thumb": "https://i.ytimg.com/vi/RUT2U6pRMjk/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:45.789Z"
+   "checked": "2026-12-05T16:25:24.652Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PL72rCS-zMk3o9ovTdZygIe_2PBf7waUby",
@@ -696,7 +821,9 @@
    "thumb": "https://i.ytimg.com/vi/vqKEGwHfB7w/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:45.961Z"
+   "checked": "2026-12-05T16:25:24.761Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=jSRGUSqIUuk",
@@ -707,7 +834,9 @@
    "thumb": "https://i.ytimg.com/vi/jSRGUSqIUuk/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:45.790Z"
+   "checked": "2026-12-05T16:25:24.641Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLJ9VJgmsJxrU",
@@ -718,7 +847,9 @@
    "thumb": "https://i.ytimg.com/vi/kv1rqf0VLt4/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:45.969Z"
+   "checked": "2026-12-05T16:25:24.841Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLTorXbqjYjLg",
@@ -729,7 +860,9 @@
    "thumb": "https://i.ytimg.com/vi/jUBALwy7L0U/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:46.001Z"
+   "checked": "2026-12-05T16:25:24.725Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=omeIbwKSY6s",
@@ -740,7 +873,9 @@
    "thumb": "https://i.ytimg.com/vi/omeIbwKSY6s/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:46.044Z"
+   "checked": "2026-12-05T16:25:24.878Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=EpbKwuF7zy0",
@@ -751,7 +886,9 @@
    "thumb": "https://i.ytimg.com/vi/EpbKwuF7zy0/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:46.040Z"
+   "checked": "2026-12-05T16:25:24.876Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLR6CDukuLqNg",
@@ -762,7 +899,9 @@
    "thumb": "https://i.ytimg.com/vi/9JPc-3y6nlA/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:46.417Z"
+   "checked": "2026-12-05T16:25:25.005Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLamAaFil_byo",
@@ -773,7 +912,9 @@
    "thumb": "https://i.ytimg.com/vi/R323OXQny_4/hqdefault.jpg",
    "items": 9,
    "note": "",
-   "checked": "2026-12-05T12:57:46.177Z"
+   "checked": "2026-12-05T16:25:24.946Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLOwhN-yejmPk",
@@ -784,7 +925,9 @@
    "thumb": "https://i.ytimg.com/vi/zZ16qU6V4EE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:46.534Z"
+   "checked": "2026-12-05T16:25:24.962Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLcph04pAGZ1k",
@@ -795,7 +938,9 @@
    "thumb": "https://i.ytimg.com/vi/sAZ8QC9aiBw/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T12:57:46.313Z"
+   "checked": "2026-12-05T16:25:25.009Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLEDCmd3ItfNk",
@@ -806,7 +951,9 @@
    "thumb": "",
    "items": 0,
    "note": "not-found",
-   "checked": "2026-12-05T12:57:46.624Z"
+   "checked": "2026-12-05T16:25:25.053Z",
+   "failStreak": 1,
+   "status": "مكسور"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLBN9AJj7nyCY",
@@ -817,7 +964,9 @@
    "thumb": "",
    "items": 0,
    "note": "not-found",
-   "checked": "2026-12-05T12:57:46.632Z"
+   "checked": "2026-12-05T16:25:25.103Z",
+   "failStreak": 1,
+   "status": "مكسور"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PL75p_25_USnGdMqfIQEbhZxYAiMdx6WuH",
@@ -828,7 +977,9 @@
    "thumb": "https://i.ytimg.com/vi/KIrDe6TSBHc/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T12:57:47.026Z"
+   "checked": "2026-12-05T16:25:25.174Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLB0eKIGBBaJM",
@@ -839,7 +990,9 @@
    "thumb": "https://i.ytimg.com/vi/QuzIwTH_o2o/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:46.833Z"
+   "checked": "2026-12-05T16:25:25.144Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLNAzjCjg6otY",
@@ -850,7 +1003,9 @@
    "thumb": "https://i.ytimg.com/vi/iXhexJf_r_Y/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:46.776Z"
+   "checked": "2026-12-05T16:25:25.186Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLVz4wWAxTXuI",
@@ -858,10 +1013,12 @@
    "ok": true,
    "code": 200,
    "title": "حل كتاب المدرسة رياضيات الصف الثاني الابتدائي الترم الأول 2027 | المنهج الجديد كاملًا",
-   "thumb": "https://i.ytimg.com/vi/hoE5F6ywi48/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/rGT-wS9BmiI/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:46.731Z"
+   "checked": "2026-12-05T16:25:25.198Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLIRopGNE3e_s",
@@ -869,10 +1026,12 @@
    "ok": true,
    "code": 200,
    "title": "شرح منهج الإنجليزي الصف الثاني الابتدائي | الترم الأول 2027",
-   "thumb": "https://i.ytimg.com/vi/Bnio3xWUEwI/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/zLu4dA-2XTg/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:47.264Z"
+   "checked": "2026-12-05T16:25:25.374Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLfLmS1mjFsYs",
@@ -883,7 +1042,9 @@
    "thumb": "https://i.ytimg.com/vi/ukbIb1zu2bQ/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T12:57:47.264Z"
+   "checked": "2026-12-05T16:25:25.393Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLCl7VoOFwdZ0",
@@ -894,7 +1055,9 @@
    "thumb": "https://i.ytimg.com/vi/MmZVupeZUOw/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:47.380Z"
+   "checked": "2026-12-05T16:25:25.425Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLIL-yhsU8ef8",
@@ -905,7 +1068,9 @@
    "thumb": "https://i.ytimg.com/vi/4Y1IPD8Shrk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:47.335Z"
+   "checked": "2026-12-05T16:25:25.354Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=CfmyJVFKacA",
@@ -916,7 +1081,9 @@
    "thumb": "https://i.ytimg.com/vi/CfmyJVFKacA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:47.063Z"
+   "checked": "2026-12-05T16:25:25.229Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=o5YDhHcB7VU",
@@ -927,7 +1094,9 @@
    "thumb": "https://i.ytimg.com/vi/o5YDhHcB7VU/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:47.083Z"
+   "checked": "2026-12-05T16:25:25.217Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLKY0ryQyyZQ0",
@@ -938,7 +1107,9 @@
    "thumb": "https://i.ytimg.com/vi/wpcvO_QBJzw/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:47.593Z"
+   "checked": "2026-12-05T16:25:25.557Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLKN6bv2PgE2U",
@@ -949,7 +1120,9 @@
    "thumb": "https://i.ytimg.com/vi/3nPsSnqkIF0/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:47.823Z"
+   "checked": "2026-12-05T16:25:25.623Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=ARyo5cwoELQ",
@@ -960,7 +1133,9 @@
    "thumb": "https://i.ytimg.com/vi/ARyo5cwoELQ/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:47.416Z"
+   "checked": "2026-12-05T16:25:25.462Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=8JKK1O7egqI",
@@ -971,7 +1146,9 @@
    "thumb": "https://i.ytimg.com/vi/8JKK1O7egqI/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:47.420Z"
+   "checked": "2026-12-05T16:25:25.463Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PL1_y1lQKjrk7cU6G04eoon7cxG4NIkngG",
@@ -982,7 +1159,9 @@
    "thumb": "https://i.ytimg.com/vi/3s3aWCK5qLs/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T12:57:47.788Z"
+   "checked": "2026-12-05T16:25:25.560Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=1kc2t0mJ0xY",
@@ -993,7 +1172,9 @@
    "thumb": "https://i.ytimg.com/vi/1kc2t0mJ0xY/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:47.418Z"
+   "checked": "2026-12-05T16:25:25.460Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLRNNnfUxOztY",
@@ -1004,7 +1185,9 @@
    "thumb": "https://i.ytimg.com/vi/i1cPLwwMH7I/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:48.009Z"
+   "checked": "2026-12-05T16:25:25.745Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLE8TalJQDkLs",
@@ -1015,7 +1198,9 @@
    "thumb": "https://i.ytimg.com/vi/QNM8EhrZOV0/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:48.130Z"
+   "checked": "2026-12-05T16:25:25.761Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLpybSqhnKfzaxYbGC-NGMKYTiE9YkA8Cq",
@@ -1026,7 +1211,9 @@
    "thumb": "https://i.ytimg.com/vi/BHBaTBaBOTg/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:48.077Z"
+   "checked": "2026-12-05T16:25:25.747Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLEr4FDZY9ANc",
@@ -1034,10 +1221,12 @@
    "ok": true,
    "code": 200,
    "title": "شرح إنجليزي الصف الثالث الابتدائي | الترم الأول 2027",
-   "thumb": "https://i.ytimg.com/vi/N39asv1cDuI/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/zLu4dA-2XTg/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T12:57:48.155Z"
+   "checked": "2026-12-05T16:25:25.816Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLGVpsdjKrvEo",
@@ -1048,7 +1237,9 @@
    "thumb": "https://i.ytimg.com/vi/Na-rCSkGGIM/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:48.042Z"
+   "checked": "2026-12-05T16:25:25.830Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLcPXzf4NEwJc",
@@ -1059,7 +1250,9 @@
    "thumb": "https://i.ytimg.com/vi/R2eH-omOyqE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:48.069Z"
+   "checked": "2026-12-05T16:25:25.859Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLZGZwMZ5n-sQ",
@@ -1070,7 +1263,9 @@
    "thumb": "https://i.ytimg.com/vi/-X6TzdQ4gTU/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T12:57:48.346Z"
+   "checked": "2026-12-05T16:25:25.973Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=0oBGWU0snW8",
@@ -1081,7 +1276,9 @@
    "thumb": "https://i.ytimg.com/vi/0oBGWU0snW8/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:48.192Z"
+   "checked": "2026-12-05T16:25:25.895Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLShXD1oadqCk",
@@ -1092,7 +1289,9 @@
    "thumb": "https://i.ytimg.com/vi/RSrMviFnXn4/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:48.402Z"
+   "checked": "2026-12-05T16:25:25.964Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLWqG-3_m2hKg",
@@ -1103,7 +1302,9 @@
    "thumb": "https://i.ytimg.com/vi/jygKq_UgWQs/hqdefault.jpg",
    "items": 13,
    "note": "",
-   "checked": "2026-12-05T12:57:48.324Z"
+   "checked": "2026-12-05T16:25:25.979Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=U5t2YYFtIzQ",
@@ -1114,7 +1315,9 @@
    "thumb": "https://i.ytimg.com/vi/U5t2YYFtIzQ/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:48.192Z"
+   "checked": "2026-12-05T16:25:25.898Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=VKd1j5-c1Q4",
@@ -1125,7 +1328,9 @@
    "thumb": "https://i.ytimg.com/vi/VKd1j5-c1Q4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:48.194Z"
+   "checked": "2026-12-05T16:25:25.896Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLYGJU1U6eacOxJsR2Q8rx1VnxiYaq9FTE",
@@ -1136,7 +1341,9 @@
    "thumb": "https://i.ytimg.com/vi/fYW2ekiUwOE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:48.762Z"
+   "checked": "2026-12-05T16:25:26.105Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLt3brbx_ooTPXpshKo5HTJ5VPdLbhg4DK",
@@ -1147,7 +1354,9 @@
    "thumb": "",
    "items": 0,
    "note": "empty-playlist",
-   "checked": "2026-12-05T12:57:48.661Z"
+   "checked": "2026-12-05T16:25:26.164Z",
+   "failStreak": 1,
+   "status": "مكسور"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PL3DPpwERai4AxjABBb9Z_HzsKhOfybB5b",
@@ -1158,7 +1367,9 @@
    "thumb": "https://i.ytimg.com/vi/CSt_WRAoKAE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:48.698Z"
+   "checked": "2026-12-05T16:25:26.142Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLUUHyNqkdSUZHYEzs4492vmVvrqBTuBQD",
@@ -1169,7 +1380,9 @@
    "thumb": "https://i.ytimg.com/vi/7o2iyHwDUe8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:48.757Z"
+   "checked": "2026-12-05T16:25:26.114Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLFZzJ299UCYw",
@@ -1180,7 +1393,9 @@
    "thumb": "https://i.ytimg.com/vi/OZHtNDdVFoc/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:48.894Z"
+   "checked": "2026-12-05T16:25:26.129Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLDNNS1wL9Np0",
@@ -1191,7 +1406,9 @@
    "thumb": "https://i.ytimg.com/vi/t9-DuSm6p5c/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:48.710Z"
+   "checked": "2026-12-05T16:25:26.109Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLMUon-aS94Uw",
@@ -1202,7 +1419,9 @@
    "thumb": "https://i.ytimg.com/vi/-0bfLzap5wk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:49.272Z"
+   "checked": "2026-12-05T16:25:26.384Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLPWLrlWonzak",
@@ -1213,7 +1432,9 @@
    "thumb": "https://i.ytimg.com/vi/87f_M0B0xdc/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:49.165Z"
+   "checked": "2026-12-05T16:25:26.344Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLS5jQRSQ5yag",
@@ -1224,7 +1445,9 @@
    "thumb": "https://i.ytimg.com/vi/0CbkhTWSzlI/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:49.142Z"
+   "checked": "2026-12-05T16:25:26.292Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLVnxLtiUI61g",
@@ -1235,7 +1458,9 @@
    "thumb": "https://i.ytimg.com/vi/6awyBkEtP44/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:49.141Z"
+   "checked": "2026-12-05T16:25:26.337Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=y7kbhU30uNU",
@@ -1246,7 +1471,9 @@
    "thumb": "https://i.ytimg.com/vi/y7kbhU30uNU/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:48.942Z"
+   "checked": "2026-12-05T16:25:26.194Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLMa5LDsosg9s",
@@ -1257,7 +1484,9 @@
    "thumb": "https://i.ytimg.com/vi/iR3oBuwvCHQ/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:49.161Z"
+   "checked": "2026-12-05T16:25:26.292Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLZvpnI_IiTyU",
@@ -1268,7 +1497,9 @@
    "thumb": "https://i.ytimg.com/vi/048d3M2-O5o/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T12:57:49.444Z"
+   "checked": "2026-12-05T16:25:26.493Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLBrzKEAEF_Ac",
@@ -1279,7 +1510,9 @@
    "thumb": "https://i.ytimg.com/vi/1PSa2jEgS7k/hqdefault.jpg",
    "items": 6,
    "note": "",
-   "checked": "2026-12-05T12:57:49.496Z"
+   "checked": "2026-12-05T16:25:26.534Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLVgMHXltMLGU",
@@ -1290,7 +1523,9 @@
    "thumb": "https://i.ytimg.com/vi/5cXA5LYfiDU/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:49.475Z"
+   "checked": "2026-12-05T16:25:26.505Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLRwNSPNWWEjE",
@@ -1301,7 +1536,9 @@
    "thumb": "https://i.ytimg.com/vi/SgK8YDQdkaU/hqdefault.jpg",
    "items": 9,
    "note": "",
-   "checked": "2026-12-05T12:57:49.452Z"
+   "checked": "2026-12-05T16:25:26.490Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLbzOPWGYiw6o",
@@ -1312,7 +1549,9 @@
    "thumb": "https://i.ytimg.com/vi/7PzZh_xqusE/hqdefault.jpg",
    "items": 6,
    "note": "",
-   "checked": "2026-12-05T12:57:49.452Z"
+   "checked": "2026-12-05T16:25:26.487Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLBP66Wz9OUB0",
@@ -1323,7 +1562,9 @@
    "thumb": "https://i.ytimg.com/vi/w0fX7Q6cuEg/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T12:57:49.488Z"
+   "checked": "2026-12-05T16:25:26.554Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLN8Jk_Y_vIqM",
@@ -1334,7 +1575,9 @@
    "thumb": "https://i.ytimg.com/vi/8X02pmkxzos/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T12:57:49.783Z"
+   "checked": "2026-12-05T16:25:26.659Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLCLcJOU8sy-4",
@@ -1342,10 +1585,12 @@
    "ok": true,
    "code": 200,
    "title": "لغه عربيه الصف الخامس الابتدائى الترم الاول المنهج الجديد 2027(ميس رضوى يوسف)",
-   "thumb": "https://i.ytimg.com/vi/mGQwwUb_hpc/hqdefault.jpg",
-   "items": 8,
+   "thumb": "https://i.ytimg.com/vi/NoqB7Qybx_g/hqdefault.jpg",
+   "items": 9,
    "note": "",
-   "checked": "2026-12-05T12:57:50.037Z"
+   "checked": "2026-12-05T16:25:26.668Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=cVJVjQeSN0U",
@@ -1356,7 +1601,9 @@
    "thumb": "https://i.ytimg.com/vi/cVJVjQeSN0U/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:49.539Z"
+   "checked": "2026-12-05T16:25:26.591Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=qZ_nak8uSZE",
@@ -1367,7 +1614,9 @@
    "thumb": "https://i.ytimg.com/vi/qZ_nak8uSZE/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:49.542Z"
+   "checked": "2026-12-05T16:25:26.585Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLDMCPuUCZO9E",
@@ -1378,7 +1627,9 @@
    "thumb": "https://i.ytimg.com/vi/9aVZI14FI3s/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T12:57:50.014Z"
+   "checked": "2026-12-05T16:25:26.735Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=PGH0CVHPkRo",
@@ -1389,7 +1640,9 @@
    "thumb": "https://i.ytimg.com/vi/PGH0CVHPkRo/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:49.532Z"
+   "checked": "2026-12-05T16:25:26.594Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLbuJKfCNPays",
@@ -1400,7 +1653,9 @@
    "thumb": "https://i.ytimg.com/vi/BSJzpaLSRfI/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:50.276Z"
+   "checked": "2026-12-05T16:25:26.863Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLZVuvu-MVZuE",
@@ -1411,7 +1666,9 @@
    "thumb": "https://i.ytimg.com/vi/cSapjicYZsU/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T12:57:50.343Z"
+   "checked": "2026-12-05T16:25:26.882Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLGNhs_JXgFhnYoSIQ8SFrg3chsTcNpteS",
@@ -1422,7 +1679,9 @@
    "thumb": "https://i.ytimg.com/vi/54g2VBQF5eU/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:50.344Z"
+   "checked": "2026-12-05T16:25:26.936Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLYSV-UPB4PFQ",
@@ -1433,7 +1692,9 @@
    "thumb": "https://i.ytimg.com/vi/esWx7CIdfLg/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:50.255Z"
+   "checked": "2026-12-05T16:25:26.903Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLIiA1-UK3whQ",
@@ -1444,7 +1705,9 @@
    "thumb": "https://i.ytimg.com/vi/XbqOUqjlRoI/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:50.239Z"
+   "checked": "2026-12-05T16:25:26.870Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLC8d5VvduW_8",
@@ -1455,7 +1718,9 @@
    "thumb": "https://i.ytimg.com/vi/aUYsy8ZMCCE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:50.323Z"
+   "checked": "2026-12-05T16:25:26.891Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLXkiSM5HEa4I",
@@ -1466,7 +1731,9 @@
    "thumb": "https://i.ytimg.com/vi/lqnxb6UDIPk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:50.601Z"
+   "checked": "2026-12-05T16:25:27.111Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLojbeUEBKTNi8ixf6_VKlsKA80-25S00w",
@@ -1477,7 +1744,9 @@
    "thumb": "https://i.ytimg.com/vi/mo9qCQMvfqs/hqdefault.jpg",
    "items": 5,
    "note": "",
-   "checked": "2026-12-05T12:57:50.724Z"
+   "checked": "2026-12-05T16:25:27.146Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLNq5kGiVSI9Y",
@@ -1488,7 +1757,9 @@
    "thumb": "https://i.ytimg.com/vi/Te8NJ5yyzNI/hqdefault.jpg",
    "items": 13,
    "note": "",
-   "checked": "2026-12-05T12:57:50.685Z"
+   "checked": "2026-12-05T16:25:27.111Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLN9GrhGMRnAc",
@@ -1499,7 +1770,9 @@
    "thumb": "https://i.ytimg.com/vi/rOIiReDyZIE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:50.647Z"
+   "checked": "2026-12-05T16:25:27.214Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLOsJJ5IpjRb4",
@@ -1510,7 +1783,9 @@
    "thumb": "https://i.ytimg.com/vi/9wNPis_JmCQ/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:50.638Z"
+   "checked": "2026-12-05T16:25:27.114Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=WpEc0L_CDuY",
@@ -1521,7 +1796,9 @@
    "thumb": "https://i.ytimg.com/vi/WpEc0L_CDuY/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:50.380Z"
+   "checked": "2026-12-05T16:25:26.984Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLKU9ar_QPZz4",
@@ -1532,7 +1809,9 @@
    "thumb": "https://i.ytimg.com/vi/7xL2Gv3QCfI/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T12:57:50.929Z"
+   "checked": "2026-12-05T16:25:27.562Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLQsztXQrRq3w",
@@ -1543,7 +1822,9 @@
    "thumb": "https://i.ytimg.com/vi/xRvbjLzoc1o/hqdefault.jpg",
    "items": 9,
    "note": "",
-   "checked": "2026-12-05T12:57:50.918Z"
+   "checked": "2026-12-05T16:25:27.357Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLA3pey7BBYiI",
@@ -1554,7 +1835,9 @@
    "thumb": "https://i.ytimg.com/vi/F4vjqDJ5yw4/hqdefault.jpg",
    "items": 6,
    "note": "",
-   "checked": "2026-12-05T12:57:50.981Z"
+   "checked": "2026-12-05T16:25:27.338Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLLlAtMWzpLVg",
@@ -1565,7 +1848,9 @@
    "thumb": "https://i.ytimg.com/vi/UGiUE-VfLrU/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T12:57:50.949Z"
+   "checked": "2026-12-05T16:25:27.352Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLVRvVR06eFHk",
@@ -1576,7 +1861,9 @@
    "thumb": "https://i.ytimg.com/vi/p-XmFT1blkU/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T12:57:51.071Z"
+   "checked": "2026-12-05T16:25:27.365Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLALl11517oaM",
@@ -1587,7 +1874,9 @@
    "thumb": "https://i.ytimg.com/vi/yh2Kvkjad2k/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:50.921Z"
+   "checked": "2026-12-05T16:25:27.338Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLOwN1nVCwarA",
@@ -1598,7 +1887,9 @@
    "thumb": "https://i.ytimg.com/vi/j3zgSVB--hY/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T12:57:51.475Z"
+   "checked": "2026-12-05T16:25:27.749Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=B-6rnsHqADA",
@@ -1609,7 +1900,9 @@
    "thumb": "https://i.ytimg.com/vi/B-6rnsHqADA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:51.106Z"
+   "checked": "2026-12-05T16:25:27.597Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLh4AHUFUSQWAHHjq1UPnxVcW4d2UkjAeL",
@@ -1620,7 +1913,9 @@
    "thumb": "https://i.ytimg.com/vi/Zz79bHVGr6w/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:51.372Z"
+   "checked": "2026-12-05T16:25:27.742Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLMprHX158kHg",
@@ -1631,7 +1926,9 @@
    "thumb": "https://i.ytimg.com/vi/YQA9ix1yNUs/hqdefault.jpg",
    "items": 9,
    "note": "",
-   "checked": "2026-12-05T12:57:51.310Z"
+   "checked": "2026-12-05T16:25:27.669Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLPbjffKnaqq0",
@@ -1642,7 +1939,9 @@
    "thumb": "https://i.ytimg.com/vi/Js70YXwH2wE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:51.634Z"
+   "checked": "2026-12-05T16:25:27.690Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLUXilOZrIwKU",
@@ -1653,7 +1952,9 @@
    "thumb": "https://i.ytimg.com/vi/3pnnoEq_PNQ/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:51.331Z"
+   "checked": "2026-12-05T16:25:27.693Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=R98hG5P-B_0",
@@ -1664,7 +1965,9 @@
    "thumb": "https://i.ytimg.com/vi/R98hG5P-B_0/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:51.667Z"
+   "checked": "2026-12-05T16:25:27.781Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLSUdhLMPmz0s",
@@ -1675,7 +1978,9 @@
    "thumb": "https://i.ytimg.com/vi/wQbbkEq8nZA/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:51.824Z"
+   "checked": "2026-12-05T16:25:27.907Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLWImVLm3R1cU",
@@ -1686,7 +1991,9 @@
    "thumb": "https://i.ytimg.com/vi/vRegR8siKxo/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:52.026Z"
+   "checked": "2026-12-05T16:25:27.908Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLRvRK8Xi9J2k",
@@ -1697,7 +2004,9 @@
    "thumb": "https://i.ytimg.com/vi/yU5cV9gr8YA/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:51.844Z"
+   "checked": "2026-12-05T16:25:27.866Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLA-pr1Q5iFxA",
@@ -1708,7 +2017,9 @@
    "thumb": "https://i.ytimg.com/vi/_H2IypxyVbU/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T12:57:51.891Z"
+   "checked": "2026-12-05T16:25:27.904Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLDphnuqznCp8",
@@ -1719,7 +2030,9 @@
    "thumb": "https://i.ytimg.com/vi/ifr-vCoLugI/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:51.849Z"
+   "checked": "2026-12-05T16:25:27.879Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLP0u3A3AZc_8",
@@ -1730,7 +2043,9 @@
    "thumb": "https://i.ytimg.com/vi/1COsS1TH7tk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:52.250Z"
+   "checked": "2026-12-05T16:25:28.081Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLLUKm-zfy44o",
@@ -1741,7 +2056,9 @@
    "thumb": "https://i.ytimg.com/vi/tF9l5xGJa1U/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:52.330Z"
+   "checked": "2026-12-05T16:25:28.058Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLNlqpGzHPGY0",
@@ -1752,7 +2069,9 @@
    "thumb": "https://i.ytimg.com/vi/KvYmJ_pCbVU/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:52.261Z"
+   "checked": "2026-12-05T16:25:28.106Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLRY_3VRCxwTM",
@@ -1763,7 +2082,9 @@
    "thumb": "https://i.ytimg.com/vi/VtpO43VEJ60/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T12:57:52.234Z"
+   "checked": "2026-12-05T16:25:28.034Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLGnU9k7GA1sA",
@@ -1774,7 +2095,9 @@
    "thumb": "https://i.ytimg.com/vi/-hmPiqQ-wfk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:52.242Z"
+   "checked": "2026-12-05T16:25:28.041Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=mxl303DR0G8",
@@ -1785,7 +2108,9 @@
    "thumb": "https://i.ytimg.com/vi/mxl303DR0G8/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:52.068Z"
+   "checked": "2026-12-05T16:25:27.941Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLUsTqVq8kBow",
@@ -1796,7 +2121,9 @@
    "thumb": "https://i.ytimg.com/vi/ScQHM4UnymA/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:52.576Z"
+   "checked": "2026-12-05T16:25:28.227Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLJ7BGdslvgOs",
@@ -1807,7 +2134,9 @@
    "thumb": "https://i.ytimg.com/vi/6X3FPI2FzEg/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:52.647Z"
+   "checked": "2026-12-05T16:25:28.248Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=Vh1GJldSBbA",
@@ -1818,7 +2147,9 @@
    "thumb": "https://i.ytimg.com/vi/Vh1GJldSBbA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:52.373Z"
+   "checked": "2026-12-05T16:25:28.134Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLM9jt93cDMFk",
@@ -1829,7 +2160,9 @@
    "thumb": "https://i.ytimg.com/vi/lRD56OitG1I/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:52.730Z"
+   "checked": "2026-12-05T16:25:28.247Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=s-1fgzbLZR4",
@@ -1840,7 +2173,9 @@
    "thumb": "https://i.ytimg.com/vi/s-1fgzbLZR4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:52.367Z"
+   "checked": "2026-12-05T16:25:28.135Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLVK2OIHzoyPkGJwI68-7one2OlheSdDEi",
@@ -1851,7 +2186,9 @@
    "thumb": "https://i.ytimg.com/vi/XLrVOp4Cdjw/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T12:57:52.546Z"
+   "checked": "2026-12-05T16:25:28.252Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLFG41tcDn5AU",
@@ -1862,7 +2199,9 @@
    "thumb": "https://i.ytimg.com/vi/Q2qLkmvCRrs/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:52.970Z"
+   "checked": "2026-12-05T16:25:28.424Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=yFsmfm3Qu0I",
@@ -1873,7 +2212,9 @@
    "thumb": "https://i.ytimg.com/vi/yFsmfm3Qu0I/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:52.765Z"
+   "checked": "2026-12-05T16:25:28.284Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLMnNkOMWH5p4",
@@ -1884,7 +2225,9 @@
    "thumb": "https://i.ytimg.com/vi/VZ8NTx90hUU/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T12:57:52.949Z"
+   "checked": "2026-12-05T16:25:28.405Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=fnjsZ_d1OKQ",
@@ -1895,7 +2238,9 @@
    "thumb": "https://i.ytimg.com/vi/fnjsZ_d1OKQ/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:52.764Z"
+   "checked": "2026-12-05T16:25:28.279Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLJeNhwSOfEV71HXxHwvl7bXv1tEGunHKv",
@@ -1906,7 +2251,9 @@
    "thumb": "https://i.ytimg.com/vi/1z2VJT9RcYU/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:53.043Z"
+   "checked": "2026-12-05T16:25:28.408Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLGweC4G9b7mU",
@@ -1917,7 +2264,9 @@
    "thumb": "https://i.ytimg.com/vi/j0e_Y_vbE3Q/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:53.032Z"
+   "checked": "2026-12-05T16:25:28.437Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=Y3PoXfE711c",
@@ -1928,7 +2277,9 @@
    "thumb": "https://i.ytimg.com/vi/Y3PoXfE711c/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:53.099Z"
+   "checked": "2026-12-05T16:25:28.469Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLS-mjFtM7f5M",
@@ -1939,7 +2290,9 @@
    "thumb": "https://i.ytimg.com/vi/XvW4kdP8H0c/hqdefault.jpg",
    "items": 13,
    "note": "",
-   "checked": "2026-12-05T12:57:53.231Z"
+   "checked": "2026-12-05T16:25:28.579Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLT745xHu9r7c",
@@ -1950,7 +2303,9 @@
    "thumb": "https://i.ytimg.com/vi/MU35UEtrd7Q/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:53.279Z"
+   "checked": "2026-12-05T16:25:28.618Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLSc4y1O3L4ao",
@@ -1961,7 +2316,9 @@
    "thumb": "https://i.ytimg.com/vi/ZZz-OArJK0I/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:53.255Z"
+   "checked": "2026-12-05T16:25:28.572Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLAHJf7sJqbsg",
@@ -1972,7 +2329,9 @@
    "thumb": "https://i.ytimg.com/vi/Nt7ot2chTe0/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:53.283Z"
+   "checked": "2026-12-05T16:25:28.587Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLF_h3fJyjXrk",
@@ -1983,7 +2342,9 @@
    "thumb": "https://i.ytimg.com/vi/Q1xuT1-HY50/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T12:57:53.231Z"
+   "checked": "2026-12-05T16:25:28.542Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLX1qnsJ0Y3G4",
@@ -1994,7 +2355,9 @@
    "thumb": "https://i.ytimg.com/vi/u0nUeuAHd20/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:53.535Z"
+   "checked": "2026-12-05T16:25:28.740Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLcISx8oKNdgs",
@@ -2005,7 +2368,9 @@
    "thumb": "https://i.ytimg.com/vi/YYP3R0fH1Wg/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T12:57:53.736Z"
+   "checked": "2026-12-05T16:25:28.838Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLCU_wFGyyflY",
@@ -2016,7 +2381,9 @@
    "thumb": "https://i.ytimg.com/vi/JmQidfzXLZM/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T12:57:53.570Z"
+   "checked": "2026-12-05T16:25:28.758Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLU7V9TmjngPg",
@@ -2027,7 +2394,9 @@
    "thumb": "https://i.ytimg.com/vi/dgbp3cRHay4/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T12:57:53.634Z"
+   "checked": "2026-12-05T16:25:28.736Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLWsMVm-qif4NKKpL4P5b3ajOIqAje5HwO",
@@ -2038,7 +2407,9 @@
    "thumb": "https://i.ytimg.com/vi/k1TqrMLeYhs/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:53.663Z"
+   "checked": "2026-12-05T16:25:28.769Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLeDYr1hx15KY",
@@ -2049,7 +2420,9 @@
    "thumb": "https://i.ytimg.com/vi/I8iI5l-Nl8I/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:53.622Z"
+   "checked": "2026-12-05T16:25:28.857Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLHrSj2bE0kss",
@@ -2060,7 +2433,9 @@
    "thumb": "https://i.ytimg.com/vi/GhoACbemWdo/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T12:57:54.032Z"
+   "checked": "2026-12-05T16:25:29.132Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLFr7Hcnr5HrA",
@@ -2071,7 +2446,9 @@
    "thumb": "https://i.ytimg.com/vi/HVmisATV-Uw/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:53.990Z"
+   "checked": "2026-12-05T16:25:29.032Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLTbIHim8RTi8",
@@ -2082,7 +2459,9 @@
    "thumb": "https://i.ytimg.com/vi/IYZ0cGin5zI/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T12:57:53.972Z"
+   "checked": "2026-12-05T16:25:28.993Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLLcLMSR6OSS8",
@@ -2093,7 +2472,9 @@
    "thumb": "https://i.ytimg.com/vi/v3RmCly5Pdg/hqdefault.jpg",
    "items": 6,
    "note": "",
-   "checked": "2026-12-05T12:57:53.948Z"
+   "checked": "2026-12-05T16:25:28.996Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLPwLUT0w50Ys",
@@ -2104,7 +2485,9 @@
    "thumb": "https://i.ytimg.com/vi/PqUb01XDgEU/hqdefault.jpg",
    "items": 9,
    "note": "",
-   "checked": "2026-12-05T12:57:53.927Z"
+   "checked": "2026-12-05T16:25:29.037Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLRZyqvEAp2oM",
@@ -2115,7 +2498,9 @@
    "thumb": "https://i.ytimg.com/vi/Er_xAPCmwUk/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T12:57:54.087Z"
+   "checked": "2026-12-05T16:25:29.027Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=PJy5n_2lFAY",
@@ -2126,7 +2511,9 @@
    "thumb": "https://i.ytimg.com/vi/PJy5n_2lFAY/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:54.107Z"
+   "checked": "2026-12-05T16:25:29.151Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLT0ZST2W3Lbw",
@@ -2137,7 +2524,9 @@
    "thumb": "https://i.ytimg.com/vi/e8-nFmzl7Cs/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:54.372Z"
+   "checked": "2026-12-05T16:25:29.325Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLSdfz-HswWMY",
@@ -2148,7 +2537,9 @@
    "thumb": "https://i.ytimg.com/vi/iDUPmu5Jdb4/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:54.337Z"
+   "checked": "2026-12-05T16:25:29.278Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLAZR8xsgNt9M",
@@ -2159,7 +2550,9 @@
    "thumb": "https://i.ytimg.com/vi/6Julap_gH6w/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T12:57:54.329Z"
+   "checked": "2026-12-05T16:25:29.420Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLWL7CJ3WrfkI",
@@ -2170,7 +2563,9 @@
    "thumb": "https://i.ytimg.com/vi/3exAIe1eO0s/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:54.337Z"
+   "checked": "2026-12-05T16:25:29.256Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLN3iRYk20FYc",
@@ -2181,7 +2576,9 @@
    "thumb": "https://i.ytimg.com/vi/zlL2ioxFgO8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:54.344Z"
+   "checked": "2026-12-05T16:25:29.333Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLBQS3k_U5sOE",
@@ -2192,7 +2589,9 @@
    "thumb": "https://i.ytimg.com/vi/aTYWoohyo6U/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:54.689Z"
+   "checked": "2026-12-05T16:25:29.574Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLPC1Vw20kMIo",
@@ -2203,7 +2602,9 @@
    "thumb": "https://i.ytimg.com/vi/3b4joE4laOk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:54.631Z"
+   "checked": "2026-12-05T16:25:29.579Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLBs07fW8Eujg",
@@ -2214,7 +2615,9 @@
    "thumb": "https://i.ytimg.com/vi/8xeogYs6aH4/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T12:57:54.856Z"
+   "checked": "2026-12-05T16:25:29.587Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLJSBCypDkePI",
@@ -2225,7 +2628,9 @@
    "thumb": "https://i.ytimg.com/vi/QV_pq727Ijc/hqdefault.jpg",
    "items": 13,
    "note": "",
-   "checked": "2026-12-05T12:57:54.734Z"
+   "checked": "2026-12-05T16:25:29.598Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLCIcEvXeOJEw",
@@ -2236,7 +2641,9 @@
    "thumb": "https://i.ytimg.com/vi/7lRjm7uqB5M/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T12:57:54.714Z"
+   "checked": "2026-12-05T16:25:29.539Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=VqYZQQsbWco",
@@ -2247,7 +2654,9 @@
    "thumb": "https://i.ytimg.com/vi/VqYZQQsbWco/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:54.417Z"
+   "checked": "2026-12-05T16:25:29.462Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLQ2mdOawK86Q",
@@ -2258,7 +2667,9 @@
    "thumb": "https://i.ytimg.com/vi/drfGr30QG94/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T12:57:55.088Z"
+   "checked": "2026-12-05T16:25:29.736Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLnuDHy-KNWpQuM5VEFTzYbu3grfSQcHMi",
@@ -2269,7 +2680,9 @@
    "thumb": "https://i.ytimg.com/vi/GTN2jIZQQgw/hqdefault.jpg",
    "items": 1,
    "note": "",
-   "checked": "2026-12-05T12:57:55.136Z"
+   "checked": "2026-12-05T16:25:29.875Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=VoEbPvb_-h4",
@@ -2280,7 +2693,9 @@
    "thumb": "https://i.ytimg.com/vi/VoEbPvb_-h4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:54.896Z"
+   "checked": "2026-12-05T16:25:29.649Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=43SSB6OaIAI",
@@ -2291,7 +2706,9 @@
    "thumb": "https://i.ytimg.com/vi/43SSB6OaIAI/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:54.876Z"
+   "checked": "2026-12-05T16:25:29.629Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=T83SNX4dQzY",
@@ -2302,7 +2719,9 @@
    "thumb": "https://i.ytimg.com/vi/T83SNX4dQzY/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:54.900Z"
+   "checked": "2026-12-05T16:25:29.631Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=JX3vldSrndk",
@@ -2313,7 +2732,9 @@
    "thumb": "https://i.ytimg.com/vi/JX3vldSrndk/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:54.896Z"
+   "checked": "2026-12-05T16:25:29.632Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLhoruaNx_Moif_Mx2kIFwcE7ZpDWy2faa",
@@ -2324,7 +2745,9 @@
    "thumb": "https://i.ytimg.com/vi/FTYC9DDuYXA/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:55.441Z"
+   "checked": "2026-12-05T16:25:30.067Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=xXoYK6NA59k",
@@ -2335,7 +2758,9 @@
    "thumb": "https://i.ytimg.com/vi/xXoYK6NA59k/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.178Z"
+   "checked": "2026-12-05T16:25:29.925Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=m1f6c62RaLA",
@@ -2346,7 +2771,9 @@
    "thumb": "https://i.ytimg.com/vi/m1f6c62RaLA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.173Z"
+   "checked": "2026-12-05T16:25:29.917Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=sGSbdi_7VhA",
@@ -2357,7 +2784,9 @@
    "thumb": "https://i.ytimg.com/vi/sGSbdi_7VhA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.180Z"
+   "checked": "2026-12-05T16:25:29.912Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLchtCcAAGA9Byku-xURt8TxREtkIqCzXi",
@@ -2368,7 +2797,9 @@
    "thumb": "https://i.ytimg.com/vi/ebt54Smzb8c/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T12:57:55.388Z"
+   "checked": "2026-12-05T16:25:30.093Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=b-DMJSNCOjg",
@@ -2379,7 +2810,9 @@
    "thumb": "https://i.ytimg.com/vi/b-DMJSNCOjg/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.170Z"
+   "checked": "2026-12-05T16:25:29.937Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=__tSWhHQ7So",
@@ -2390,7 +2823,9 @@
    "thumb": "https://i.ytimg.com/vi/__tSWhHQ7So/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.484Z"
+   "checked": "2026-12-05T16:25:30.135Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLRS0os7cFOs8",
@@ -2401,7 +2836,9 @@
    "thumb": "https://i.ytimg.com/vi/1FGlXMJrLCo/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T12:57:55.695Z"
+   "checked": "2026-12-05T16:25:30.249Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=F6740Tnhk5A",
@@ -2412,7 +2849,9 @@
    "thumb": "https://i.ytimg.com/vi/F6740Tnhk5A/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.482Z"
+   "checked": "2026-12-05T16:25:30.127Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=4YLp5T--bTM",
@@ -2423,7 +2862,9 @@
    "thumb": "https://i.ytimg.com/vi/4YLp5T--bTM/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.472Z"
+   "checked": "2026-12-05T16:25:30.133Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=uBVa6OzNv5w",
@@ -2434,7 +2875,9 @@
    "thumb": "https://i.ytimg.com/vi/uBVa6OzNv5w/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.479Z"
+   "checked": "2026-12-05T16:25:30.133Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=FG8WWNjkhio",
@@ -2445,7 +2888,9 @@
    "thumb": "https://i.ytimg.com/vi/FG8WWNjkhio/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.480Z"
+   "checked": "2026-12-05T16:25:30.152Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=DHiupjN9DwM",
@@ -2456,7 +2901,9 @@
    "thumb": "https://i.ytimg.com/vi/DHiupjN9DwM/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.730Z"
+   "checked": "2026-12-05T16:25:30.299Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=UOpRAP1J324",
@@ -2467,7 +2914,9 @@
    "thumb": "https://i.ytimg.com/vi/UOpRAP1J324/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.737Z"
+   "checked": "2026-12-05T16:25:30.282Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=dOYNS1HlkTw",
@@ -2478,7 +2927,9 @@
    "thumb": "https://i.ytimg.com/vi/dOYNS1HlkTw/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.739Z"
+   "checked": "2026-12-05T16:25:30.301Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLaURPeK9A7u0",
@@ -2489,7 +2940,9 @@
    "thumb": "https://i.ytimg.com/vi/lezqFX1RKBE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:56.041Z"
+   "checked": "2026-12-05T16:25:30.396Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=-NgnMA8g3Q4",
@@ -2500,7 +2953,9 @@
    "thumb": "https://i.ytimg.com/vi/-NgnMA8g3Q4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:55.735Z"
+   "checked": "2026-12-05T16:25:30.309Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLdub2LRE6sHo",
@@ -2511,7 +2966,9 @@
    "thumb": "https://i.ytimg.com/vi/Bzw2ZyyDYYI/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T12:57:56.053Z"
+   "checked": "2026-12-05T16:25:30.395Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLTT2xsDBuWt4",
@@ -2522,7 +2979,9 @@
    "thumb": "https://i.ytimg.com/vi/0IfplMZ_vVE/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T12:57:56.315Z"
+   "checked": "2026-12-05T16:25:30.518Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLUO3tLb1ganeZyRlgwpZyVEMr_tGN_F3H",
@@ -2533,7 +2992,9 @@
    "thumb": "https://i.ytimg.com/vi/85izfK4CiP8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:56.434Z"
+   "checked": "2026-12-05T16:25:30.572Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=HJxeop-aZ_o",
@@ -2544,7 +3005,9 @@
    "thumb": "https://i.ytimg.com/vi/HJxeop-aZ_o/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:56.108Z"
+   "checked": "2026-12-05T16:25:30.414Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=UTgNHgQ0Ddw",
@@ -2555,7 +3018,9 @@
    "thumb": "https://i.ytimg.com/vi/UTgNHgQ0Ddw/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:56.095Z"
+   "checked": "2026-12-05T16:25:30.429Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=cVb4FY1QQng",
@@ -2566,7 +3031,9 @@
    "thumb": "https://i.ytimg.com/vi/cVb4FY1QQng/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:56.085Z"
+   "checked": "2026-12-05T16:25:30.425Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLcH0Zuf8uQ7U",
@@ -2577,7 +3044,9 @@
    "thumb": "https://i.ytimg.com/vi/yykpfKe8RWY/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T12:57:56.354Z"
+   "checked": "2026-12-05T16:25:30.582Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLYzs5r5vr7HA",
@@ -2586,9 +3055,11 @@
    "code": 200,
    "title": "شرح وحل منهج اللغة العربية بالكامل | الصف الثاني الثانوي البكالوريا المنهج الجديد 2027 | ميس نيروز محمد",
    "thumb": "https://i.ytimg.com/vi/_icaxr1mRyA/hqdefault.jpg",
-   "items": 15,
+   "items": 14,
    "note": "",
-   "checked": "2026-12-05T12:57:56.668Z"
+   "checked": "2026-12-05T16:25:30.780Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLU20JwftpSE8",
@@ -2599,7 +3070,9 @@
    "thumb": "https://i.ytimg.com/vi/NveIeeYCjco/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:56.690Z"
+   "checked": "2026-12-05T16:25:30.895Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLMa-RDgRmjuY",
@@ -2610,7 +3083,9 @@
    "thumb": "https://i.ytimg.com/vi/u0OqTgxSLoU/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:56.636Z"
+   "checked": "2026-12-05T16:25:30.845Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLBn2StpK7O8Y",
@@ -2621,7 +3096,9 @@
    "thumb": "https://i.ytimg.com/vi/xuk1v7Tn-6A/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:56.679Z"
+   "checked": "2026-12-05T16:25:30.735Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLfa90Rcp7Qp8",
@@ -2632,7 +3109,9 @@
    "thumb": "https://i.ytimg.com/vi/WnbUEPbB97U/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:56.734Z"
+   "checked": "2026-12-05T16:25:30.738Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLHmLgvEcbV6A",
@@ -2643,7 +3122,9 @@
    "thumb": "https://i.ytimg.com/vi/lAYukXb1QI4/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:56.668Z"
+   "checked": "2026-12-05T16:25:30.770Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLan_ZjsUpVto",
@@ -2654,7 +3135,9 @@
    "thumb": "https://i.ytimg.com/vi/DcZUiJfGevw/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T12:57:56.978Z"
+   "checked": "2026-12-05T16:25:31.104Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLNKvBiicwu9o",
@@ -2665,7 +3148,9 @@
    "thumb": "https://i.ytimg.com/vi/7gEgMu4bgI4/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T12:57:57.008Z"
+   "checked": "2026-12-05T16:25:31.027Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLUMEzzaF7XlM",
@@ -2676,7 +3161,9 @@
    "thumb": "https://i.ytimg.com/vi/9oPqGKvIkkQ/hqdefault.jpg",
    "items": 13,
    "note": "",
-   "checked": "2026-12-05T12:57:57.114Z"
+   "checked": "2026-12-05T16:25:31.144Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLbFOVbBfnu70",
@@ -2687,7 +3174,9 @@
    "thumb": "https://i.ytimg.com/vi/0K7t78IM3Nk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:56.996Z"
+   "checked": "2026-12-05T16:25:31.048Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=OuJ7Hm2sOws",
@@ -2698,7 +3187,9 @@
    "thumb": "https://i.ytimg.com/vi/OuJ7Hm2sOws/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:56.770Z"
+   "checked": "2026-12-05T16:25:30.929Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=0PrgZ5YwVHA",
@@ -2709,7 +3200,9 @@
    "thumb": "https://i.ytimg.com/vi/0PrgZ5YwVHA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:56.770Z"
+   "checked": "2026-12-05T16:25:30.939Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLJ8_56eVM6tg",
@@ -2720,7 +3213,9 @@
    "thumb": "https://i.ytimg.com/vi/3qINdWOLE_Q/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:57.485Z"
+   "checked": "2026-12-05T16:25:31.353Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLZo4dUrGEFwE",
@@ -2731,7 +3226,9 @@
    "thumb": "https://i.ytimg.com/vi/wIry_5pzyog/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:57.372Z"
+   "checked": "2026-12-05T16:25:31.573Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=uaBV5SNPd00",
@@ -2742,7 +3239,9 @@
    "thumb": "https://i.ytimg.com/vi/uaBV5SNPd00/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:57.144Z"
+   "checked": "2026-12-05T16:25:31.177Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=yucNYUy0LK8",
@@ -2753,7 +3252,9 @@
    "thumb": "https://i.ytimg.com/vi/yucNYUy0LK8/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:57.158Z"
+   "checked": "2026-12-05T16:25:31.182Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLL04T2rlFEeE",
@@ -2764,7 +3265,9 @@
    "thumb": "https://i.ytimg.com/vi/PhpLkkOllEw/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:57.345Z"
+   "checked": "2026-12-05T16:25:31.325Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLdO9A61QZQW4",
@@ -2775,7 +3278,9 @@
    "thumb": "https://i.ytimg.com/vi/R_fe6QlfESY/hqdefault.jpg",
    "items": 4,
    "note": "",
-   "checked": "2026-12-05T12:57:57.297Z"
+   "checked": "2026-12-05T16:25:31.255Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/watch?v=lZXxBOD8yuY",
@@ -2786,7 +3291,9 @@
    "thumb": "https://i.ytimg.com/vi/lZXxBOD8yuY/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T12:57:57.532Z"
+   "checked": "2026-12-05T16:25:31.608Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLT_QfEX_VHXQ",
@@ -2797,7 +3304,9 @@
    "thumb": "https://i.ytimg.com/vi/yRQosKaUDHA/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T12:57:57.730Z"
+   "checked": "2026-12-05T16:25:31.842Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLLZ9WUkyB7wk",
@@ -2808,7 +3317,9 @@
    "thumb": "https://i.ytimg.com/vi/Ylo6x8OHqSc/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:57.808Z"
+   "checked": "2026-12-05T16:25:31.731Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLdpWPQjOg_18",
@@ -2819,7 +3330,9 @@
    "thumb": "https://i.ytimg.com/vi/MAxDkUdzZg8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:57.774Z"
+   "checked": "2026-12-05T16:25:31.742Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLFQTr_AJ-PJI",
@@ -2830,7 +3343,9 @@
    "thumb": "https://i.ytimg.com/vi/UNDodSKIbIk/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T12:57:57.747Z"
+   "checked": "2026-12-05T16:25:31.712Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLd4LWmONgOSM",
@@ -2841,7 +3356,9 @@
    "thumb": "https://i.ytimg.com/vi/GsLdToga4fk/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T12:57:57.693Z"
+   "checked": "2026-12-05T16:25:31.691Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLdzhZN04MDiU",
@@ -2852,7 +3369,9 @@
    "thumb": "https://i.ytimg.com/vi/r0OB_UxLS9k/hqdefault.jpg",
    "items": 5,
    "note": "",
-   "checked": "2026-12-05T12:57:57.995Z"
+   "checked": "2026-12-05T16:25:31.945Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLL10D0vDcsNk",
@@ -2863,7 +3382,9 @@
    "thumb": "https://i.ytimg.com/vi/Tpl5IE9wgrM/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:58.178Z"
+   "checked": "2026-12-05T16:25:32.042Z",
+   "failStreak": 0,
+   "status": "شغال"
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLP3EcNCd_gSs",
@@ -2874,7 +3395,9 @@
    "thumb": "https://i.ytimg.com/vi/KV9orzrFTlo/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T12:57:58.007Z"
+   "checked": "2026-12-05T16:25:32.045Z",
+   "failStreak": 0,
+   "status": "شغال"
   }
  ]
 }
