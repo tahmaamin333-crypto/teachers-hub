@@ -619,9 +619,16 @@ function trackPage(){
 /* ===== الدورات والحجز ===== */
 function CEP(){ return S.coursesEndpoint||""; }
 async function coursesList(){
-  if(!CEP()) return [];
-  const r = await jsonp(CEP()+"?action=courses&_="+Date.now(),"cv");
-  return (r && Array.isArray(r.items)) ? r.items : [];
+  if(CEP()){
+    const r = await jsonp(CEP()+"?action=courses&_="+Date.now(),"cv");
+    if(r && Array.isArray(r.items)) return r.items;
+  }
+  try{
+    const r = await fetch("courses.json?v="+Math.floor(Date.now()/600000),{cache:"default"});
+    const d = await r.json();
+    const arr = Array.isArray(d) ? d : (d.items||[]);
+    return arr.filter(c=>c && c.title);
+  }catch(e){ return []; }
 }
 function cStatus(c){ const t=Number(c.seats||0), k=Number(c.taken||0); if(String(c.status||"").indexOf("مكتمل")>=0) return "مكتمل"; return (t>0 && k>=t) ? "مكتمل" : "متاح"; }
 function courseCard(c){
