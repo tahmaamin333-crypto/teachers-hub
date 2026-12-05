@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:14:13.926Z",
+ "generatedAt": "2026-12-05T00:17:28.782Z",
  "sources": [
   {
    "id": "masrawy",
@@ -167,65 +167,29 @@
    "sourceId": "masrawy"
   },
   {
-   "title": "مدارس أخبار التعليم قبل الجامعي والامتحانات",
-   "url": "https://edu-news.org/ar/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3/",
+   "title": "تحديث سفير بريطانيا بالقاهرة: توسع مرتقب للجامعات البريطانية في مصر خلال 2027",
+   "url": "https://edu-news.org/ar/news/2026-12-04/%D8%B3%D9%81%D9%8A%D8%B1-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D9%88%D8%B3%D8%B9-%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D9%84%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "تغطية شاملة لأخبار المدارس الحكومية والخاصة والدولية والتقويم الدراسي.",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/31a5fe8462d1b29a45c18626e1c3c159cbec272e-960x640.jpg?w=960&amp;h=503&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "أعلن السفير البريطاني لدى مصر عن خطط لزيادة تواجد الجامعات البريطانية في البلاد العام المقبل، مشيراً إلى وجود 40 ألف طالب مصري يدرسون للحصول على درجات علمية بريطانية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
   {
-   "title": "جامعات التعليم العالي والبحث العلمي",
-   "url": "https://edu-news.org/ar/%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA/",
+   "title": "تحديث تأهل طالبات جامعة سوهاج لكرة السلة للنهائي بدورة الشهيد الرفاعي",
+   "url": "https://edu-news.org/ar/news/2026-12-04/%D8%AA%D8%A3%D9%87%D9%84-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B3%D9%88%D9%87%D8%A7%D8%AC-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A9-%D9%84%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D8%A8%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF-%D8%A7%D9%84%D8%B1%D9%81/",
    "date": null,
    "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "أحدث قرارات الجامعات، التنسيق، ومستجدات البحث العلمي والتعليم العالي.",
+   "excerpt": "تأهل فريق طالبات جامعة سوهاج لكرة السلة إلى الدور النهائي بدورة الشهيد الرفاعي الـ54 بعد فوزه على جامعة قنا.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
   {
-   "title": "التعليم الفني والتكنولوجي المهارات ومسارات التدريب",
-   "url": "https://edu-news.org/ar/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D9%81%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A/",
+   "title": "تحديث جامعة القاهرة تختتم البرنامج التدريبي «إرادة وقيادة» لتمكين الطلاب ذوي الإعاقة",
+   "url": "https://edu-news.org/ar/news/2026-12-04/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%AE%D8%AA%D8%AA%D9%85-%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A-%C2%AB%D8%A5%D8%B1%D8%A7%D8%AF%D8%A9-%D9%88%D9%82%D9%8A%D8%A7%D8%AF%D8%A9%C2%BB-%D9%84%D8%AA%D9%85%D9%83%D9%8A%D9%86/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "مستجدات مدارس التكنولوجيا التطبيقية والجامعات التكنولوجية وسوق العمل.",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "السياسات والقرارات قرارات الوزارة والقوانين",
-   "url": "https://edu-news.org/ar/%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA/",
-   "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "قرارات وزارة التربية والتعليم، وزارة التعليم العالي، واللوائح المنظمة.",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "مقالات وتقارير تحليل ورأي",
-   "url": "https://edu-news.org/ar/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/",
-   "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "تحليلات عميقة وآراء خبراء حول استراتيجيات التعليم ومستقبله.",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "اقتصاد واستثمار التعليم التمويل والتقنية والصفقات",
-   "url": "https://edu-news.org/ar/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%88%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85/",
-   "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "أخبار الاستثمار التعليمي، الشراكات الدولية، والمشروعات الجديدة.",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "دليل المدارس والجامعات ابحث عن مدرسة أو جامعة",
-   "url": "https://edu-news.org/ar/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA/",
-   "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "دليل موثوق وشامل للمؤسسات التعليمية والبرامج الأكاديمية والاعتمادات.",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/3e39dd134bc90f06beb1ab178cb95941412777cd-1280x720.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "اختتم المجلس القومي للأشخاص ذوي الإعاقة فعاليات برنامج «إرادة وقيادة» بجامعة القاهرة، والذي استهدف تنمية المهارات القيادية والحياتية للطلاب على مدار خمسة أيام.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -296,8 +260,8 @@
    "title": "تحديث المديريات التعليمية تحدد ضوابط صارمة لحماية الطلاب من مخاطر سقوط الأمطار",
    "url": "https://edu-news.org/ar/news/2026-12-03/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AF%D8%AF-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%B5%D8%A7%D8%B1%D9%85%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D9%85%D9%86-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "أعلنت المديريات التعليمية عن حزمة إجراءات وقائية للتعامل مع سوء الأحوال الجوية، تتضمن فصل التيار الكهربائي عن الفصول وتشكيل لجان لإدارة الأزمات.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -305,8 +269,8 @@
    "title": "تحديث قطاع المعاهد الأزهرية يحدد ضوابط لجان الطلاب المرضى وامتحانات المكفوفين",
    "url": "https://edu-news.org/ar/news/2026-12-03/%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D9%8A%D8%AD%D8%AF%D8%AF-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D9%84%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%B6%D9%89-%D9%88%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "أعلن قطاع المعاهد الأزهرية عن القواعد المنظمة لعقد لجان خاصة للطلاب المرضى، وآليات أداء الطلاب المكفوفين للامتحانات، لضمان سير العملية الامتحانية بانتظام.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -314,8 +278,8 @@
    "title": "تحديث أكاديمية الشرطة تعلن اليوم نتيجة قبول دفعة جديدة من الطلاب",
    "url": "https://edu-news.org/ar/news/2026-12-03/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%82%D8%A8%D9%88%D9%84-%D8%AF%D9%81%D8%B9%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "تعقد أكاديمية الشرطة مؤتمراً صحفياً اليوم الخميس للإعلان عن نتائج قبول الطلاب الجدد، وذلك بعد الانتهاء من كافة الاختبارات والفحوصات المقررة.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -323,8 +287,8 @@
    "title": "تحديث تعطيل الدراسة وتأجيل امتحانات نوفمبر في 6 محافظات بسبب سوء الطقس",
    "url": "https://edu-news.org/ar/news/2026-12-03/%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%88%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D9%81%D9%8A-6-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B3%D9%88%D8%A1-%D8%A7/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "قررت 6 محافظات مصرية تعطيل الدراسة أو تأجيل امتحانات شهر نوفمبر، تزامناً مع موجة من الطقس السيئ واقتراب نوة قاسم.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -385,6 +349,42 @@
   {
    "title": "تحديث تعطيل الدراسة بالإسكندرية غداً الخميس وتأجيل الامتحانات بسبب سوء الأحوال الجوية",
    "url": "https://edu-news.org/ar/news/2026-12-02/%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A8%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%BA%D8%AF%D8%A7-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D9%88%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D8%B3%D8%A8%D8%A8/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث جامعة الدلتا تستضيف رئيس هيئة الاستعلامات لمناقشة مواجهة الشائعات والذكاء الاصطناعي",
+   "url": "https://edu-news.org/ar/news/2026-12-02/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85%D8%A7%D8%AA-%D9%84%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B4/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث تعطيل الدراسة غداً بكفر الشيخ وتأجيل الامتحانات إلى الأحد بسبب الطقس السيئ",
+   "url": "https://edu-news.org/ar/news/2026-12-02/%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%BA%D8%AF%D8%A7-%D8%A8%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%88%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D8%A8%D8%B3%D8%A8/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث قيادات جامعة IMC النمساوية تبحث سير برنامج إدارة السياحة بجامعة 6 أكتوبر",
+   "url": "https://edu-news.org/ar/news/2026-12-02/%D9%82%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-imc-%D8%A7%D9%84%D9%86%D9%85%D8%B3%D8%A7%D9%88%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%B3%D9%8A%D8%B1-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A8%D8%AC%D8%A7/",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث تأجيل امتحانات شهر نوفمبر بجميع المراحل التعليمية في محافظة الغربية",
+   "url": "https://edu-news.org/ar/news/2026-12-02/%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%B4%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D8%A8%D8%AC%D9%85%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AD%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9/",
    "date": null,
    "image": null,
    "excerpt": "",
