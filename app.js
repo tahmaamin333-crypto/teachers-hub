@@ -651,8 +651,9 @@ async function coursesPage(){
   const l=document.getElementById("cl"), g=document.getElementById("cg");
   if(!l||!g) return;
   if(!items.length){ l.innerHTML=`<div class="box"><b>لا توجد دورات منشورة حالياً</b><p class="muted">هتُنشر الدورات هنا بعد اعتمادها من الإدارة.</p></div>`; return; }
-  l.innerHTML="";
+  l.remove();
   g.innerHTML = items.map(courseCard).join("");
+  const cl=document.getElementById("cl"); if(cl) cl.remove();
 }
 async function bookPage(cid){
   const v = JSON.parse(localStorage.getItem("visitor")||"{}");
