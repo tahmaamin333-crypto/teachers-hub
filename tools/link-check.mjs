@@ -1,7 +1,7 @@
 // فحص يومي لروابط الطلاب: بيتأكد إن كل رابط فيديو أو قائمة تشغيل شغال فعلاً،
 // وبيجيب عنوان الفيديو وصورته، ويكتب النتيجة في links-status.json
 // مفيش أي كلمات سر أو مفاتيح هنا: كله لينكات عامة.
-import { writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 
 const ENDPOINT = 'https://script.google.com/macros/s/AKfycbwRR8-XRQgHnAsUb1vlLPW_Pj9qr7GoD_M-2WFpXbbZyITaouZ_ARN4O_XB3A28Q49LzA/exec';
 const OUT = 'links-status.json';
@@ -96,6 +96,20 @@ for (let i = 0; i < urls.length; i += 6) {
   links.push(...res);
 }
 
+// عدّاد التكسّر المتتالي: بنقارن بالملف السابق عشان الرابط اللي يفضل مكسور ٣ تشغيلات ورا بعض يبان لوحده
+let prevLinks = [];
+try {
+  const prev = JSON.parse(await readFile(OUT, 'utf8'));
+  if (Array.isArray(prev.links)) prevLinks = prev.links;
+} catch { prevLinks = []; }
+const prevStreak = new Map(prevLinks.map(l => [l.url, Number(l.failStreak || 0)]));
+for (const l of links) {
+  const before = prevStreak.get(l.url) || 0;
+  l.failStreak = l.ok ? 0 : before + 1;
+  l.status = l.ok ? 'شغال' : (l.failStreak >= 3 ? 'محتاج بديل' : 'مكسور');
+  if (l.failStreak >= 3) l.needsAlternative = true;
+}
+
 const broken = links.filter(l => !l.ok);
 const videos = links.filter(l => l.kind !== 'other' && l.ok);
 const out = {
@@ -104,7 +118,8 @@ const out = {
   okCount: links.length - broken.length,
   brokenCount: broken.length,
   videoCount: videos.length,
+  needsAlternativeCount: links.filter(l => l.needsAlternative).length,
   links
 };
 await writeFile(OUT, JSON.stringify(out, null, 1) + '\n', 'utf8');
-console.log('اتفحص ' + links.length + ' رابط: فيديو/قائمة شغالة ' + videos.length + '، مكسور ' + broken.length);
+console.log('اتفحص ' + links.length + ' رابط: فيديو/قائمة شغالة ' + videos.length + '، مكسور ' + broken.length + '، محتاج بديل ' + out.needsAlternativeCount);
