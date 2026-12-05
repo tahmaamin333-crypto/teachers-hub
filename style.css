@@ -190,3 +190,30 @@ details.box summary{cursor:pointer}
 /* نماذج جاهزة */
 .fmb{display:inline-block;background:#eef7ee;color:#1d6b2f;border:1px solid #bfe3c6;border-radius:12px;padding:1px 8px;font-size:12px;font-weight:700}
 .fmb:not(.ok){background:#fdf3e6;color:#8a5300;border-color:#f0d6a8}
+
+/* ===== الشكل الجديد: غلاف بأزرار زي تصميم كانفا ===== */
+.cover{background:linear-gradient(160deg,#004d8f 0%,#003a6d 100%);color:#fff;padding:30px 0 36px;position:relative;overflow:hidden}
+.cover .wrap{max-width:900px;text-align:center}
+.cv-logo{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:26px;line-height:1.15;margin-bottom:14px}
+.cv-star{color:#e8442a;font-size:24px;line-height:1}
+.cv-title{margin:0 0 6px;font-size:38px;color:#fff;font-family:"Reem Kufi","Cairo",sans-serif}
+.cv-sub{margin:0 0 22px;font-size:17px;opacity:.92}
+.cv-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:560px;margin:0 auto 18px}
+.cv-btn{display:flex;align-items:center;justify-content:center;background:#fff;color:#0c2337;border-radius:999px;padding:13px 16px;font-weight:700;font-size:17px;box-shadow:0 6px 16px rgba(0,0,0,.18);transition:.15s;text-decoration:none;min-height:50px}
+.cv-btn:hover,.cv-btn:focus{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.26);color:#0c2337}
+.cover .gsearch{display:block;margin:0 auto;max-width:560px;background:#fff;border:0;border-radius:999px;padding:14px 20px}
+@media(max-width:600px){.cv-title{font-size:27px}.cv-logo{font-size:20px}.cv-btn{font-size:15px;padding:11px 12px;min-height:46px}}
+
+/* ===== شريط أخبار متحرك داخل صفحة الأخبار ===== */
+.nticker{display:flex;align-items:stretch;background:#0f2b46;color:#fff;border-radius:12px;overflow:hidden;margin:4px 0 14px;border:1px solid #14385c}
+.ntk-label{flex:none;background:#ce1126;padding:8px 14px;font-weight:700;font-size:16px;white-space:nowrap;z-index:1;display:flex;align-items:center}
+.ntk-view{flex:1;overflow:hidden;position:relative;direction:ltr}
+.ntk-track{display:inline-flex;align-items:center;white-space:nowrap;direction:rtl;animation:ntk 45s linear infinite;will-change:transform;padding:9px 0}
+.ntk-view:hover .ntk-track{animation-play-state:paused}
+.ntk-item{color:#fff;text-decoration:none;padding:0 28px;font-size:17px;position:relative;display:inline-block}
+.ntk-item b{color:#ffc561;margin-inline-end:8px;font-weight:700}
+.ntk-item:after{content:"◆";color:#f08a24;margin-inline-start:28px}
+.ntk-item:hover{color:#ffd9a8}
+@keyframes ntk{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(max-width:600px){.ntk-label{padding:6px 8px;font-size:13px}.ntk-item{font-size:15px;padding:0 18px}}
+.nwmore{display:block;width:100%;margin:4px 0 10px;background:#fff;color:var(--brand);border:1px solid var(--brand);border-radius:12px;padding:12px;font-family:inherit;font-weight:700;font-size:16px;cursor:pointer}

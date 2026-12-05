@@ -246,8 +246,20 @@ function wireSchSearch(inputId, resId, onPick){
   return draw;
 }
 function gate(){
-  app.innerHTML = `<div class="hero"><div class="wrap"><h1>${S.name}</h1><p>اختر الخدمة اللي محتاجها</p>
-  <input id="gs" class="gsearch" type="search" placeholder="🔎 ابحث عن مدرسة أو خدمة (مثال: شكوى، نقل، اسم مدرسة)"></div></div>
+  app.innerHTML = `<div class="cover"><div class="wrap">
+  <div class="cv-logo"><span class="cv-star">✳</span><span>العياط<br>التعليمية</span></div>
+  <h1 class="cv-title">إدارة العياط التعليمية</h1>
+  <p class="cv-sub">اختر الخدمة اللي محتاجها</p>
+  <div class="cv-grid">
+   <a class="cv-btn" href="#/faq">عن الإدارة</a>
+   <a class="cv-btn" href="#/links">الدورات المتاحة</a>
+   <a class="cv-btn" href="#/role/school">الدورات الخاصة</a>
+   <a class="cv-btn" href="#/notes">المذكرات والملخصات</a>
+   <a class="cv-btn" href="#/teachers">احجز حصتك</a>
+   <a class="cv-btn" href="${esc(S.whatsapp||'')}" target="_blank" rel="noopener">بيانات التواصل</a>
+  </div>
+  <input id="gs" class="gsearch" type="search" placeholder="🔎 ابحث عن مدرسة أو خدمة (مثال: شكوى، نقل، اسم مدرسة)">
+  </div></div>
   <div class="wrap"><div id="gres"></div><div id="ghome">
   <h2>الخدمات العامة</h2><div class="grid">${SERVICES.filter(s=>s.pub).map(tile).join("")}</div>
   <h2>أقسام الإدارة والعاملين</h2><p class="muted">للعاملين بالإدارة والمدارس فقط. بعض الأقسام تطلب صلاحية من مدير الإدارة.</p>
@@ -554,17 +566,40 @@ function nwCard(it){
   const img=useImg?`<img class="nwimg" src="${esc(it.image)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`:`<span class="nwimg nwph">📰</span>`;
   return `<a class="nwcard" href="${esc(it.url)}" target="_blank" rel="noopener">${img}<span class="nwtxt"><b>${esc(it.title)}</b><small>${esc(it.excerpt||"")}</small><span class="nwrow"><span class="tag">${esc(it.source||"")}</span><span class="nwdate">${esc(nwDate(it.date))}</span></span></span></a>`;
 }
-function nwRender(){
+let NWLIMIT=18;
+function nwRender(reset){
   const list=document.getElementById("nwlist"); if(!list) return;
+  if(reset!==false) NWLIMIT=18;
   const q=nrm(NW.q);
   const rows=NW.items.filter(it=>(NW.src==="all"||it.sourceId===NW.src)&&(!q||nrm((it.title||"")+" "+(it.excerpt||"")).indexOf(q)>-1));
-  list.innerHTML=rows.length?rows.map(nwCard).join(""):`<p class="muted">لا توجد أخبار مطابقة. جرّب كلمة أخرى أو اختر «كل المصادر».</p>`;
-  const m=document.getElementById("nwmeta"); if(m) m.textContent="عدد الأخبار المعروضة: "+rows.length;
+  NW.rows=rows;
+  const shown=rows.slice(0,NWLIMIT);
+  list.innerHTML=rows.length
+    ? shown.map(nwCard).join("")+(rows.length>NWLIMIT?`<button class="nwmore" id="nwmore">عرض المزيد (${rows.length-NWLIMIT})</button>`:"")
+    : `<p class="muted">لا توجد أخبار مطابقة. جرّب كلمة أخرى أو اختر «كل المصادر».</p>`;
+  const more=document.getElementById("nwmore");
+  if(more) more.onclick=()=>{ NWLIMIT+=18; nwRender(false); };
+  const m=document.getElementById("nwmeta"); if(m) m.textContent="عدد الأخبار المعروضة: "+Math.min(NWLIMIT,rows.length)+" من "+rows.length;
+}
+function nwTicker(){
+  const tk=document.getElementById("ntk"); if(!tk) return;
+  const items=NW.items.slice(0,20);
+  if(!items.length){ tk.innerHTML=`<span class="ntk-item">لا توجد أخبار متاحة الآن.</span>`; return; }
+  const one=items.map(it=>`<a class="ntk-item" href="${esc(it.url)}" target="_blank" rel="noopener"><b>${esc(it.source||"")}</b>${esc(it.title)}</a>`).join("");
+  tk.innerHTML=one+one;
+  const half=tk.scrollWidth/2;
+  tk.style.animationDuration=Math.max(30,Math.round(half/60))+"s";
+}
+async function getNews(){
+  const KEY="news.v1";
+  try{ const c=JSON.parse(sessionStorage.getItem(KEY)||"null"); if(c&&c.d&&Date.now()-c.t<600000) return c.d; }catch(e){}
+  try{ const r=await fetch("news.json",{cache:"default"}); const d=await r.json(); try{ sessionStorage.setItem(KEY,JSON.stringify({t:Date.now(),d:d})); }catch(e){} return d; }catch(e){ return null; }
 }
 async function newsPage(){
   pageShell("📰 الأخبار والفعاليات","الأخبار",`${announceBox(DEPTS.pr,false).replace(/<details[\s\S]*<\/details>/,"")}
   <div class="box"><b class="nwh">🗞️ أخبار التعليم من الصحافة</b>
    <p class="muted nwsub">أخبار منشورة على مواقع صحفية ومواقع تعليمية. كل خبر يفتح على مصدره الأصلي، والإدارة لا تعدّل فيه.</p>
+   <div class="nticker" aria-label="شريط الأخبار"><span class="ntk-label">🗞️ الأخبار</span><div class="ntk-view"><div class="ntk-track" id="ntk"><span class="ntk-item">جاري تحميل الأخبار...</span></div></div></div>
    <input id="nws" class="nwsearch" placeholder="ابحث في الأخبار: امتحانات، إجازات، رياض أطفال..." autocomplete="off">
    <div class="bar nwchips" id="nwchips"></div>
    <div id="nwlist"><p class="muted">جاري تحميل الأخبار...</p></div>
@@ -572,10 +607,11 @@ async function newsPage(){
    <div class="note" id="nwblocked"></div></div>`);
   loadFeed(DEPTS.pr);
   let d=null;
-  try{ const r=await fetch("news.json?v="+Date.now(),{cache:"no-store"}); d=await r.json(); }catch(e){ d=null; }
+  try{ d=await getNews(); }catch(e){ d=null; }
   if(!d||!d.items||!d.items.length){ const l=document.getElementById("nwlist"); if(l) l.innerHTML="<p class='muted'>الأخبار مش متاحة دلوقتي. جرّب تحديث الصفحة بعد شوية.</p>"; return; }
   const looksArticle=u=>{try{const url=new URL(u);const q=url.pathname+url.search;return /\d{4}-\d{2}-\d{2}/.test(q)||/\/(20\d{2})\//.test(q)||/[?&]p=\d+/.test(q)||/\d{4,}/.test(q);}catch(e){return false;}};
   NW.items=d.items.filter(it=>looksArticle(it.url));
+  nwTicker();
   const ic={}; NW.items.forEach(it=>{ if(it.image) ic[it.image]=(ic[it.image]||0)+1; });
   NWREPEAT={}; Object.keys(ic).forEach(k=>{ if(ic[k]>2) NWREPEAT[k]=1; });
   const names={}; (d.sources||[]).forEach(s=>names[s.id]=s.name);
