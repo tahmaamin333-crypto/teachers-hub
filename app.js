@@ -406,7 +406,7 @@ function vcard(r, st){
   const thumb = (st && st.thumb) || (info.kind==="video" ? "https://i.ytimg.com/vi/"+info.id+"/hqdefault.jpg" : "");
   const note = r.note || "";
   if(kind === "other"){
-    return `<a class="lkcard" href="${esc(r.url)}" target="_blank" rel="noopener nofollow"><span class="lkic">🔗</span><span class="lkbody"><b>${esc(title)}</b>${st&&st.needsAlternative?'<span class="tag" style="background:#f4efe9;color:#8a6d3b;font-size:12px">محتاج بديل</span>':""}${note?`<small>${esc(note)}</small>`:""}</span><span class="lkgo">افتح ←</span></a>`;
+    return `<a class="lkcard" href="${esc(r.url)}" target="_blank" rel="noopener nofollow"><span class="lkic">🔗</span><span class="lkbody"><b>${esc(title)}</b>${note?`<small>${esc(note)}</small>`:""}</span><span class="lkgo">افتح ←</span></a>`;
   }
   const embed = info.embed || ((st&&st.kind==="playlist") ? "https://www.youtube-nocookie.com/embed/videoseries?list="+((r.url.match(/[?&]list=([\w-]+)/)||[])[1]||"")+"&rel=0" : "");
   const ic = thumb ? `<img src="${esc(thumb)}" alt="" loading="lazy"><span class="vplay">▶</span>`
@@ -415,7 +415,7 @@ function vcard(r, st){
       : `<span class="vplay">▶</span>`);
   return `<div class="vcard" data-embed="${esc(embed)}">
     <button class="vthumb${thumb?"":" noimg"}" type="button" aria-label="${kind==="playlist"?"تشغيل قائمة التشغيل":"تشغيل الفيديو"}">${ic}</button>
-    <div class="vmeta"><b>${esc(title)}</b>${st&&st.needsAlternative?'<span class="tag" style="background:#f4efe9;color:#8a6d3b;font-size:12px">محتاج بديل</span>':""}${note?`<small>${esc(note)}</small>`:""}<a class="vlink" href="${esc(r.url)}" target="_blank" rel="noopener nofollow">فتح على يوتيوب ←</a></div>
+    <div class="vmeta"><b>${esc(title)}</b>${note?`<small>${esc(note)}</small>`:""}<a class="vlink" href="${esc(r.url)}" target="_blank" rel="noopener nofollow">فتح على يوتيوب ←</a></div>
   </div>`;
 }
 
@@ -572,6 +572,7 @@ function linksPage(sid){
     if(req!==LKREQ) return;
     const alive = rows0.filter(r=>{ const st=ST[r.url]; return !(st && st.ok===false); });
     const bad = rows0.length - alive.length;
+    const altCount = rows0.filter(r=>{ const st=ST[r.url]; return st && st.needsAlternative; }).length;
     const vids = alive.filter(r=>{ const st=ST[r.url]; const k=(st&&st.kind)||ytInfo(r.url).kind; return k!=="other"; });
     const others = alive.filter(r=>{ const st=ST[r.url]; const k=(st&&st.kind)||ytInfo(r.url).kind; return k==="other"; });
     if(!alive.length){ out.innerHTML = `<div class="box"><b>لسه مفيش فيديوهات للجزء ده</b><p class="muted">إحنا بنجمع فيديوهات لكل مادة وصف وفصل، وبتتضاف أول بأول. جرّب تاني بعد يومين، ولو عندك قناة بتفيدك ابعتلنا على واتساب ${esc(S.phone)}.</p></div>`; return; }
@@ -583,7 +584,7 @@ function linksPage(sid){
       ${bySub[sname].map(r=>vcard(r, ST[r.url])).join("")}
       </div>`).join("")
       + (vids.length?"":`<div class="note">الروابط المتاحة دلوقتي لسه صفحات مصادر مش فيديوهات مباشرة، وبنستبدلها بفيديوهات لكل درس.</div>`)
-      + (bad?`<p class="muted"><small>اتشال ${bad} رابط لأنهم مش شغالين دلوقتي، وبنفحصهم كل يوم.</small></p>`:"")
+      + (bad?`<p class="muted"><small>اتشال ${bad} رابط لأنهم مش شغالين دلوقتي${altCount?`، منهم ${altCount} محتاج بديل`:""}، وبنفحصهم كل يوم.</small></p>`:"")
       + `<div class="note">كل رابط بيفتح فيديو أو قائمة تشغيل للدرس نفسه. لو فيديو مش شغال قوللنا على واتساب ${esc(S.phone)}.</div>`;
     out.querySelectorAll(".vcard").forEach(c=>{
       const b=c.querySelector(".vthumb");
