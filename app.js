@@ -259,6 +259,7 @@ function gate(){
    <a class="cv-btn" href="#/faq">عن الإدارة</a>
    <a class="cv-btn" href="#/courses">الدورات المتاحة</a>
    <a class="cv-btn" href="#/private">الدورات الخاصة</a>
+   <a class="cv-btn" href="#/directory">دليل المدارس</a>
    <a class="cv-btn" href="#/notes">المذكرات والملخصات</a>
    <a class="cv-btn" href="#/book">احجز حصتك</a>
    <a class="cv-btn" href="${esc(S.whatsapp||'')}" target="_blank" rel="noopener">بيانات التواصل</a>
