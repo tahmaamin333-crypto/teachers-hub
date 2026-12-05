@@ -629,7 +629,7 @@ async function coursesList(){
     const r = await fetch("courses.json?v="+Math.floor(Date.now()/600000),{cache:"default"});
     const d = await r.json();
     const arr = Array.isArray(d) ? d : (d.items||[]);
-    return arr.filter(c=>c && c.title);
+    return arr.filter(c=>c && c.title && c.title.indexOf("تجريبية")<0);
   }catch(e){ return []; }
 }
 function cStatus(c){ const t=Number(c.seats||0), k=Number(c.taken||0); if(String(c.status||"").indexOf("مكتمل")>=0) return "مكتمل"; return (t>0 && k>=t) ? "مكتمل" : "متاح"; }
@@ -659,8 +659,8 @@ function dirCard(s){
   return `<div class="box dcard">
    <div class="dhead"><b>${esc(s.name)}</b><span class="tag">${esc(s.stage)}</span></div>
    <p class="muted">${esc(s.type)}</p>
-   <p>👤 ${esc(s.principal||"—")}${s.flag==="اسم"?' <span class="tag offt">اسم يحتاج مراجعة</span>':""}</p>
-   <p>📞 ${ok?`<a href="tel:${esc(ph)}">${esc(ph)}</a> · <a href="${esc(w)}" target="_blank" rel="noopener">واتساب</a>`:`<span class="tag offt">رقم يحتاج مراجعة</span>`}</p>
+   <p>👤 ${esc(s.principal||"—")}</p>
+   <p>📞 ${ok?`<a href="tel:${esc(ph)}">${esc(ph)}</a> · <a href="${esc(w)}" target="_blank" rel="noopener">واتساب</a>`:"—"}</p>
   </div>`;
 }
 async function directoryPage(){
@@ -812,10 +812,7 @@ function calendarPage(){
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / التقويم</p><h2>📅 التقويم</h2>
   ${rows.length?`<div class="box"><b>مواعيد معتمدة</b><table class="tbl"><thead><tr><th>التاريخ</th><th>الحدث</th><th>النوع</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td><button class="btn sm" type="button" data-d="${esc(r[0])}" data-t="${esc(r[1])}">أضف للتقويم</button></td></tr>`).join("")}</tbody></table></div>`
   :`<div class="box"><b>المواعيد المعتمدة</b><p class="muted">لسه مفيش مواعيد معتمدة من الإدارة. أول ما تُعتمد هتظهر هنا بالتفصيل.</p></div>`}
-  <div class="box"><b>📌 نموذج توضيحي للمواعيد — بيانات تجريبية</b>
-   <p class="muted">الجدول ده للتوضيح بس (نموذج/بيانات تجريبية — تُستبدل بالحقيقي المعتمد من الإدارة).</p>
-   <table class="tbl"><thead><tr><th>التاريخ</th><th>الحدث</th><th>النوع</th></tr></thead><tbody>${SAMPLE.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td><button class="btn sm" type="button" data-d="${esc(r[0])}" data-t="${esc(r[1])}">أضف للتقويم</button></td></tr>`).join("")}</tbody></table>
-   <p class="muted">التواريخ دي تقديرية ومش رسمية.</p></div>
+
   <div class="grid">
    <a class="tile" href="#/notes"><div class="ic">📚</div><b>المذكرات والملخصات</b><small>مراجعات لكل صف وترم</small></a>
    <a class="tile" href="#/library"><div class="ic">🗃️</div><b>النماذج والتعاميم</b><small>نماذج جاهزة للطباعة</small></a>
