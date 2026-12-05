@@ -1,0 +1,35 @@
+name: free-courses
+on:
+  schedule:
+    # ٢ الفجر بتوقيت القاهرة: 00:00 UTC شتاءً، و23:00 UTC صيفًا (التوقيت الصيفي المصري).
+    - cron: "0 0 * * *"
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: تأكد إن الساعة ٢ الفجر في القاهرة
+        run: python3 -c "import os,sys;from datetime import datetime;from zoneinfo import ZoneInfo;h=datetime.now(ZoneInfo('Africa/Cairo')).hour;print('Cairo hour:',h);sys.exit(0 if (os.environ.get('GITHUB_EVENT_NAME')=='workflow_dispatch' or h==2) else 1)"
+      - name: بناء قائمة الدورات المجانية
+        env:
+          LIMIT_PER_SOURCE: "40"
+          MAX_CHECK: "60"
+        run: python3 tools/fetch_free_courses.py
+      - name: حفظ التغييرات لو فيه جديد
+        run: |
+          if [ -n "$(git status --porcelain free-courses.json)" ]; then
+            git config user.name "free-courses-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add free-courses.json
+            git commit -m "chore: تحديث الدورات المجانية"
+            git push
+          else
+            echo "no change"
+          fi
