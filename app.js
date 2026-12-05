@@ -265,6 +265,12 @@ function gate(){
   <input id="gs" class="gsearch" type="search" placeholder="🔎 ابحث عن مدرسة أو خدمة (مثال: شكوى، نقل، اسم مدرسة)">
   </div></div>
   <div class="wrap"><div id="gres"></div><div id="ghome">
+  <div class="grid qstrip">
+   <a class="tile" href="#/complaint"><div class="ic">✉️</div><b>قدّم شكوى</b><small>برقم متابعة</small></a>
+   <a class="tile" href="#/courses"><div class="ic">🎫</div><b>الدورات المتاحة</b><small>واحجز مكانك</small></a>
+   <a class="tile" href="#/notes"><div class="ic">📚</div><b>المذكرات</b><small>مراجعات لكل صف</small></a>
+   <a class="tile" href="#/news"><div class="ic">📰</div><b>أخبار التعليم</b><small>آخر الأخبار</small></a>
+  </div>
   <h2>الخدمات العامة</h2><div class="grid">${SERVICES.filter(s=>s.pub).map(tile).join("")}</div>
   <h2>أقسام الإدارة والعاملين</h2><p class="muted">للعاملين بالإدارة والمدارس فقط. بعض الأقسام تطلب صلاحية من مدير الإدارة.</p>
   <div class="grid">${SERVICES.filter(s=>!s.pub).map(tile).join("")}</div></div>

@@ -233,3 +233,6 @@ details.box summary{cursor:pointer}
 details.fq{border-top:1px solid #eee;padding:8px 0}
 details.fq summary{cursor:pointer;font-weight:600}
 details.fq p{margin:8px 0 0;color:#555}
+.qstrip{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:18px 0 6px}
+.qstrip .tile{padding:14px 10px}
+.qstrip .ic{font-size:26px;margin-bottom:6px}
