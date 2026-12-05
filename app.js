@@ -572,6 +572,7 @@ function linksPage(sid){
     if(req!==LKREQ) return;
     const alive = rows0.filter(r=>{ const st=ST[r.url]; return !(st && st.ok===false); });
     const bad = rows0.length - alive.length;
+    const altCount = rows0.filter(r=>{ const st=ST[r.url]; return st && st.needsAlternative; }).length;
     const vids = alive.filter(r=>{ const st=ST[r.url]; const k=(st&&st.kind)||ytInfo(r.url).kind; return k!=="other"; });
     const others = alive.filter(r=>{ const st=ST[r.url]; const k=(st&&st.kind)||ytInfo(r.url).kind; return k==="other"; });
     if(!alive.length){ out.innerHTML = `<div class="box"><b>لسه مفيش فيديوهات للجزء ده</b><p class="muted">إحنا بنجمع فيديوهات لكل مادة وصف وفصل، وبتتضاف أول بأول. جرّب تاني بعد يومين، ولو عندك قناة بتفيدك ابعتلنا على واتساب ${esc(S.phone)}.</p></div>`; return; }
@@ -583,7 +584,7 @@ function linksPage(sid){
       ${bySub[sname].map(r=>vcard(r, ST[r.url])).join("")}
       </div>`).join("")
       + (vids.length?"":`<div class="note">الروابط المتاحة دلوقتي لسه صفحات مصادر مش فيديوهات مباشرة، وبنستبدلها بفيديوهات لكل درس.</div>`)
-      + (bad?`<p class="muted"><small>اتشال ${bad} رابط لأنهم مش شغالين دلوقتي، وبنفحصهم كل يوم.</small></p>`:"")
+      + (bad?`<p class="muted"><small>اتشال ${bad} رابط لأنهم مش شغالين دلوقتي${altCount?`، منهم ${altCount} محتاج بديل`:""}، وبنفحصهم كل يوم.</small></p>`:"")
       + `<div class="note">كل رابط بيفتح فيديو أو قائمة تشغيل للدرس نفسه. لو فيديو مش شغال قوللنا على واتساب ${esc(S.phone)}.</div>`;
     out.querySelectorAll(".vcard").forEach(c=>{
       const b=c.querySelector(".vthumb");
