@@ -406,7 +406,7 @@ function vcard(r, st){
   const thumb = (st && st.thumb) || (info.kind==="video" ? "https://i.ytimg.com/vi/"+info.id+"/hqdefault.jpg" : "");
   const note = r.note || "";
   if(kind === "other"){
-    return `<a class="lkcard" href="${esc(r.url)}" target="_blank" rel="noopener nofollow"><span class="lkic">🔗</span><span class="lkbody"><b>${esc(title)}</b>${note?`<small>${esc(note)}</small>`:""}</span><span class="lkgo">افتح ←</span></a>`;
+    return `<a class="lkcard" href="${esc(r.url)}" target="_blank" rel="noopener nofollow"><span class="lkic">🔗</span><span class="lkbody"><b>${esc(title)}</b>${st&&st.needsAlternative?'<span class="tag" style="background:#f4efe9;color:#8a6d3b;font-size:12px">محتاج بديل</span>':""}${note?`<small>${esc(note)}</small>`:""}</span><span class="lkgo">افتح ←</span></a>`;
   }
   const embed = info.embed || ((st&&st.kind==="playlist") ? "https://www.youtube-nocookie.com/embed/videoseries?list="+((r.url.match(/[?&]list=([\w-]+)/)||[])[1]||"")+"&rel=0" : "");
   const ic = thumb ? `<img src="${esc(thumb)}" alt="" loading="lazy"><span class="vplay">▶</span>`
@@ -415,7 +415,7 @@ function vcard(r, st){
       : `<span class="vplay">▶</span>`);
   return `<div class="vcard" data-embed="${esc(embed)}">
     <button class="vthumb${thumb?"":" noimg"}" type="button" aria-label="${kind==="playlist"?"تشغيل قائمة التشغيل":"تشغيل الفيديو"}">${ic}</button>
-    <div class="vmeta"><b>${esc(title)}</b>${note?`<small>${esc(note)}</small>`:""}<a class="vlink" href="${esc(r.url)}" target="_blank" rel="noopener nofollow">فتح على يوتيوب ←</a></div>
+    <div class="vmeta"><b>${esc(title)}</b>${st&&st.needsAlternative?'<span class="tag" style="background:#f4efe9;color:#8a6d3b;font-size:12px">محتاج بديل</span>':""}${note?`<small>${esc(note)}</small>`:""}<a class="vlink" href="${esc(r.url)}" target="_blank" rel="noopener nofollow">فتح على يوتيوب ←</a></div>
   </div>`;
 }
 
