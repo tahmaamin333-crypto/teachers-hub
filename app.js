@@ -727,7 +727,7 @@ async function bookPage(cid){
     if(items.length && !c.value){ st.textContent="اختر الدورة."; c.focus(); return; }
     go.disabled=true; st.textContent="جاري الإرسال...";
     try{
-      const resp=await fetch(CEP(),{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action:"book",name:n,phone:p,email:v.email||"",school:document.getElementById("bs").value.trim(),course:c.value,courseTitle:(c.options[c.selectedIndex]||{}).text||"",notes:document.getElementById("bm").value.trim()})});
+      const resp=await fetch(CEP(),{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action:"book",name:n,phone:"'"+p,email:v.email||"",school:document.getElementById("bs").value.trim(),course:c.value,courseTitle:(c.options[c.selectedIndex]||{}).text||"",notes:document.getElementById("bm").value.trim()})});
       const t=(await resp.text()).trim();
       if(t.indexOf("ok:")===0){ const ref=t.slice(3);
         document.getElementById("bst").innerHTML=`<div class="box okbox"><b>✅ تم استلام طلب الحجز</b><p>رقم المتابعة: <span class="ref">${esc(ref)}</span></p><p class="muted">الإدارة هتراجع الطلب وتأكده. احتفظ بالرقم.</p><a class="btn" href="#/bstatus">متابعة الحجز</a></div>`;
@@ -757,7 +757,7 @@ async function privatePage(){
     if(!/^[0-9+ ]{10,15}$/.test(ph)){ st.textContent="اكتب رقم هاتف صحيح."; return; }
     go.disabled=true; st.textContent="جاري الإرسال...";
     try{
-      const resp=await fetch(CEP(),{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action:"private",org:org,count:cnt,topic:topic,preferred:when,name:nm,phone:ph,email:v.email||""})});
+      const resp=await fetch(CEP(),{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action:"private",org:org,count:cnt,topic:topic,preferred:when,name:nm,phone:"'"+ph,email:v.email||""})});
       const t=(await resp.text()).trim();
       if(t.indexOf("ok:")===0){ const ref=t.slice(3);
         document.getElementById("pst").innerHTML=`<div class="box okbox"><b>✅ تم استلام الطلب</b><p>رقم المتابعة: <span class="ref">${esc(ref)}</span></p><p class="muted">الإدارة هتراجع الطلب وترد عليك.</p></div>`;
