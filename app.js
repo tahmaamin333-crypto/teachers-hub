@@ -356,6 +356,10 @@ function pr(){
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / العلاقات العامة</p><h2>📢 قسم العلاقات العامة</h2>
   <p class="muted">أخبار وفعاليات إدارة العياط التعليمية. تُنشر الصور والأخبار بعد اعتماد مسؤول العلاقات العامة.</p>
   ${announceBox(DEPTS.pr, true)}
+  <div class="grid">
+   <div class="box"><b>📝 إزاي تبعت خبر أو فعالية؟</b><ol class="steps"><li>اكتب الخبر في نموذج «كتابة نشاط» واختار القسم.</li><li>اكتب التاريخ والمكان والجهة المنفذة.</li><li>بلّغ عن الصور منفصلة (الموقع مش بيستقبل صور على السيرفر).</li><li>بعد الاعتماد الخبر بيظهر في قسم الأخبار.</li></ol></div>
+   <div class="box"><b>✅ قواعد النشر</b><p>ممنوع نشر صور طلاب أو أسماء أو أرقام تليفونات أو بيانات شخصية.</p><p>ممنوع أي خبر غير معتمد أو منسوب لجهة رسمية بدون مصدر.</p><p class="muted">الأخبار المنشورة من الصحافة بتظهر في قسم الأخبار مع اسم المصدر ورابط الأصل.</p></div>
+  </div>
   <div class="box"><b>🔗 تابعونا على فيسبوك</b>${fb.length?fb.map(x=>`<p><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.n||x.url)}</a></p>`).join(""):"<p class='muted'>روابط صفحات الإدارة على فيسبوك تُضاف قريبا.</p>"}</div></div>`;
   wireAnnounce(DEPTS.pr, true);
 }
@@ -373,8 +377,16 @@ async function admins(){
 }
 function teachers(){
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / تنسيق المعلمين</p><h2>👨‍🏫 تنسيق المعلمين</h2>
-  <div class="note">هنا تطلب تصحيح مدرستك المسجلة. كل طلب يُحفظ ويراجعه مدير الإدارة قبل اعتماده. الجداول العامة للمعلمين تُنشر بعد اعتماد البيانات.</div>
-  ${coordForm("معلم")}</div>`;
+  <p class="muted">هنا تطلب تصحيح مدرستك أو بياناتك المسجلة. كل طلب يُحفظ ويراجعه مدير الإدارة قبل اعتماده.</p>
+  <div class="grid">
+   <div class="box"><b>📝 خطوات الطلب</b><ol class="steps"><li>اختار نوع الطلب (تصحيح مدرسة / بيانات).</li><li>اكتب اسمك والمدرسة الحالية والمدرسة المطلوبة.</li><li>اكتب سبب التعديل باختصار.</li><li>ابعث الطلب وتابع اعتماده من مدير الإدارة.</li></ol></div>
+   <div class="box"><b>🔒 الخصوصية</b><p>بيانات المعلمين (الاسم، الهاتف، المدرسة) بتتحفظ في ملفات الإدارة الخاصة وما بتُنشرش على الموقع.</p><p class="muted">جداول التنسيق العامة تُنشر بعد اعتماد البيانات، وبدون بيانات شخصية.</p></div>
+  </div>
+  ${coordForm("معلم")}
+  <div class="box"><b>❓ أسئلة شائعة</b>
+   <details class="fq"><summary>هل تعديل البيانات بيتم فورًا؟</summary><p>لأ. الطلب بيراجعه مدير الإدارة الأول، وبعد الاعتماد بيتحدث السجل.</p></details>
+   <details class="fq"><summary>هل أقدر أطلب نقل مدرسة من هنا؟</summary><p>طلبات النقل بتتم في مواعيدها الرسمية. استخدم النموذج للتصحيح، وللنقل تابع إعلان المواعيد.</p></details>
+  </div></div>`;
   wireCoord("معلم"); wireCoordSearch();
 }
 function schoolInfo(s){
@@ -586,6 +598,7 @@ function complaintPage(sid){
 }
 function trackPage(){
   pageShell("🔎 متابعة شكوى","متابعة شكوى",`<div class="note">الرقم بيوصلك بعد إرسال الشكوى، وبيبدأ بحرف C. لو ضاع الرقم راسلنا على واتساب 01111201009.</div>
+  <div class="box"><b>📝 إزاي بتتابع؟</b><ol class="steps"><li>هتلاقي رقم المتابعة ظهر لك بعد إرسال الشكوى (شكل الرقم: C-1A2B3C).</li><li>اكتبه هنا واضغط «عرض الحالة».</li><li>بتشوف الحالة فقط: تم الاستلام / قيد المراجعة / تم الرد.</li></ol><p class="muted">الصفحة بتعرض الحالة بس، ومفيش أي بيانات شخصية.</p></div>
   <div class="box"><p>اكتب رقم المتابعة (مثال: C-1A2B3C). يظهر الرقم وحالته فقط.</p><input id="tr" placeholder="رقم المتابعة" maxlength="10" dir="ltr"><button class="btn" type="button" id="tg">عرض الحالة</button><div id="tres"></div></div>`);
   document.getElementById("tg").onclick=async()=>{
     const ref=document.getElementById("tr").value.trim().toUpperCase(), o=document.getElementById("tres");
@@ -959,8 +972,9 @@ async function directorPage(){
   pageShell("📊 لوحة مدير الإدارة","لوحة المدير",`<div id="dsh"><p class="muted">جاري التحميل...</p></div>`);
   const d=await jsonp(S.visitorsEndpoint+"?"+new URLSearchParams({action:"dash",name:v.name||"",phone:v.phone||"",email:v.email||""}).toString(),"d");
   const o=document.getElementById("dsh");
-  if(d==="denied"){ o.innerHTML="<div class='note'>⛔ هذه الصفحة لمدير الإدارة فقط. اطلب الصلاحية بالتسجيل بقسم «مدير الإدارة».</div>"; return; }
-  if(!d||typeof d!=="object"){ o.innerHTML="<p>تعذر التحميل الآن.</p>"; return; }
+  const help=`<div class="box"><b>الصفحة دي لمدير الإدارة بس</b><p>بتعرض أرقام إجمالية: عدد الزوار، الملفات المرفوعة، طلبات التنسيق المنتظرة، وحالات الشكاوى، والطلبات المتأخرة 3 أيام أو أكتر.</p><p class="muted">مفيش أسماء ولا نصوص شكاوى ولا ملفات طلاب — أرقام فقط.</p><p><a class="btn" href="#/">العودة للرئيسية</a></p></div>`;
+  if(d==="denied"){ o.innerHTML="<div class='note'>⛔ مش مسموح لك تشوف الأرقام دي.</div>"+help; return; }
+  if(!d||typeof d!=="object"){ o.innerHTML="<div class='note'>تعذر تحميل الأرقام دلوقتي.</div>"+help; return; }
   o.innerHTML=`<div class="grid"><div class="box"><b>${d.visitors}</b><br>زائر مسجل</div><div class="box"><b>${d.teacherFiles}</b><br>ملف مرفوع من المعلمين</div><div class="box"><b>${d.pendingCoord}</b><br>طلب تنسيق بانتظار المراجعة</div>
   <div class="box"><b>${d.complaints.r}</b><br>شكوى جديدة</div><div class="box"><b>${d.complaints.v}</b><br>قيد المراجعة</div><div class="box"><b>${d.complaints.a}</b><br>تم الرد</div></div>
   <h2>الطلبات المتأخرة (3 أيام أو أكثر)</h2>${d.delayed.length?`<table class="tbl"><thead><tr><th>الرقم</th><th>القسم</th><th>الحالة</th><th>أيام</th></tr></thead><tbody>${d.delayed.map(x=>`<tr><td dir="ltr">${esc(x.ref)}</td><td>${esc(x.dept)}</td><td>${esc(x.status)}</td><td>${x.days}</td></tr>`).join("")}</tbody></table>`:"<p>لا توجد طلبات متأخرة.</p>"}
