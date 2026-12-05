@@ -313,6 +313,12 @@ const DEPT_INFO = {
     steps:["اختر المدارس المطلوبة من نموذج طلب البيانات.","حدد نوع البيانات المطلوبة بدقة.","ابعث الطلب وانتظر تأكيد الاستلام.","تابع الرد من القسم على نفس بياناتك."],
     faq:[["إمتى يترد على طلب البيانات؟","حسب نوع الطلب؛ لو مستعجل اكتب ده في خانة الملاحظات."],["هل بيانات العاملين بتظهر على الموقع؟","لأ. بيانات العاملين والملفات الوظيفية بتتحفظ في ملفات الإدارة الخاصة فقط."]]}
 };
+const DEPT_KB = {
+  finance:[["سلفة","طلب السلفة بيتم من المدرسة وتُعتمد من الإدارة، والحدود والشروط بتُعلن من التوجيه المالي."],["عهدة","العهد بتُحصر قبل نهاية العام، وأي عهدة غير مستخدمة بترجع للقسم."],["صرف","أي صرف لازم يكون معاه مستند معتمد ومُوقّع قبل التسجيل في الدفتر."]],
+  follow:[["زيارة مفاجئة","بتتسجل زي أي زيارة، وبتتكتب ملاحظاتها في نفس اليوم."],["توصية","كل توصية لازم يكون لها مسؤول وميعاد تنفيذ واضح."],["غياب","متابعة الغياب بتتسجل في تقرير المدرسة، والموقع مش بيعرض بيانات طلاب."]],
+  hr:[["إجازة","طلب الإجازة بيتم على النموذج المعتمد من المدرسة ويُعتمد من الإدارة."],["بيان حالة","بيان الحالة بيتطلب من شؤون العاملين، والبيانات الشخصية مش بتُنشر على الموقع."],["نقل","طلب النقل بيتم في المواعيد اللي بتعلنها الإدارة."]],
+  plan:[["نشاط","النشاط بيتسجل بالتاريخ والجهة المنفذة والنتيجة."],["تقرير","التقارير الشهرية بتتجمع من الأقسام قبل نهاية الشهر."]]
+};
 function deptPage(role){
   const r = roles[role], dept = DEPTS[role], info = DEPT_INFO[role] || {};
   const items = {
@@ -330,6 +336,10 @@ function deptPage(role){
     <div class="box"><b>🔗 نماذج القسم</b>${items.map(i=>`<p>${btn(i[0],i[1])}</p>`).join("")||"<p class='muted'>النماذج تُضاف بعد اعتمادها.</p>"}</div>
   </div>
   ${(info.faq&&info.faq.length)?`<div class="box"><b>❓ أسئلة شائعة عن القسم</b>${info.faq.map(q=>`<details class="fq"><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div>`:""}
+  ${(DEPT_KB[role]&&DEPT_KB[role].length)?`<div class="box"><b>🔎 قاعدة معرفة سريعة</b>
+   <p class="muted">اكتب كلمة زي «سلفة» أو «إجازة» وتشوف الإرشاد المختصر. (إرشادات عامة — القرارات الرسمية بتُعلن من القسم.)</p>
+   <input id="kbq" class="nwsearch" placeholder="اكتب كلمة: سلفة، عهدة، إجازة..." autocomplete="off">
+   <div id="kbl">${DEPT_KB[role].map(k=>`<details class="fq"><summary><b>${esc(k[0])}</b></summary><p>${esc(k[1])}</p></details>`).join("")}</div></div>`:""}
   <div class="grid">
     <a class="tile" href="#/calendar"><div class="ic">📅</div><b>التقويم</b><small>مواعيد الامتحانات والإجازات</small></a>
     <a class="tile" href="#/news"><div class="ic">📰</div><b>أخبار التعليم</b><small>آخر أخبار الإدارة والصحافة</small></a>
@@ -337,6 +347,8 @@ function deptPage(role){
   </div>
   <div class="note">النماذج هنا مخصصة للعاملين المصرح لهم، والإجابات تُحفظ في جدول خاص بالقسم ولا تُنشر على الموقع.</div></div>`;
   if(dept) wireAnnounce(dept,false);
+  const kbq=document.getElementById("kbq");
+  if(kbq){ kbq.oninput=()=>{ const q=nrm(kbq.value.trim()); document.querySelectorAll("#kbl details").forEach(d=>{ d.style.display=(!q||nrm(d.innerText).includes(q))?"":"none"; }); }; }
 }
 function staff(role){ return deptPage(role); }
 function pr(){
@@ -353,7 +365,7 @@ async function admins(){
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / تنسيق الإداريين</p><h2>🏗️ تنسيق الإداريين</h2>
   <div class="note">بيانات مجمعة لكل مدرسة من برنامج تنسيق الإداريين. البيانات الشخصية والتفاصيل لا تُنشر هنا وتبقى في ملفات الإدارة الخاصة.</div>
   ${coordForm("إداري")}
-  ${rows.length?`<div class="box"><table class="tbl"><thead><tr><th>المدرسة</th><th>عدد الفصول</th><th>العجز</th><th>الزيادة</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r.school)}</td><td>${r.classes??""}</td><td>${r.shortage??""}</td><td>${r.surplus??""}</td></tr>`).join("")}</tbody></table></div>
+  ${rows.length?`<div class="box"><table class="tbl"><thead><tr><th>المدرسة</th><th>عدد الفصول</th><th>العجز</th><th>الزيادة</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r.school)}</td><td>${r.classes??""}</td><td${Number(r.shortage)>0?' style="color:#b3261e;font-weight:700"':""}>${r.shortage??""}</td><td${Number(r.surplus)>0?' style="color:#136c34;font-weight:700"':""}>${r.surplus??""}</td></tr>`).join("")}</tbody></table></div>
   <div class="box"><b>قائمة المدارس</b><p class="muted">${rows.map(r=>esc(r.school)).join(" · ")}</p></div>`
   :`<div class="box"><b>البيانات</b><p class="muted">ستُعرض هنا أعداد الفصول والعجز والزيادة لكل مدرسة فور اعتماد البيانات من برنامج تنسيق الإداريين.</p></div>`}
   </div>`;
@@ -367,7 +379,10 @@ function teachers(){
 }
 function schoolInfo(s){
   const rows=[["العنوان",s.address],["مدير المدرسة",s.principal],["هاتف المدرسة",s.phone],["القرية / المنطقة",s.village],["المرحلة",s.stage]];
-  return `<div class="box"><b>🏫 بيانات المدرسة</b><table class="tbl"><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]?esc(r[1]):"<span class='muted'>تُضاف قريبا</span>"}</td></tr>`).join("")}</tbody></table></div>`;
+  const q=encodeURIComponent(s.name+" "+(s.village||"")+" العياط الجيزة");
+  return `<div class="box"><b>🏫 بيانات المدرسة</b><table class="tbl"><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]?esc(r[1]):"<span class='muted'>تُضاف قريبا</span>"}</td></tr>`).join("")}</tbody></table>
+   <p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">🗺️ افتح موقع المدرسة على الخريطة</a></p>
+   <p class="muted">الرابط بيفتح بحث بالخريطة باسم المدرسة والقرية، مش عنوان موثّق.</p></div>`;
 }
 function publicSchool(s, role){
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / <a href="#/role/${role==="student"?"student":"parent"}">اختيار المدرسة</a> / ${esc(s.name)}</p>
@@ -570,7 +585,8 @@ function complaintPage(sid){
   };
 }
 function trackPage(){
-  pageShell("🔎 متابعة شكوى","متابعة شكوى",`<div class="box"><p>اكتب رقم المتابعة (مثال: C-1A2B3C). يظهر الرقم وحالته فقط.</p><input id="tr" placeholder="رقم المتابعة" maxlength="10" dir="ltr"><button class="btn" type="button" id="tg">عرض الحالة</button><div id="tres"></div></div>`);
+  pageShell("🔎 متابعة شكوى","متابعة شكوى",`<div class="note">الرقم بيوصلك بعد إرسال الشكوى، وبيبدأ بحرف C. لو ضاع الرقم راسلنا على واتساب 01111201009.</div>
+  <div class="box"><p>اكتب رقم المتابعة (مثال: C-1A2B3C). يظهر الرقم وحالته فقط.</p><input id="tr" placeholder="رقم المتابعة" maxlength="10" dir="ltr"><button class="btn" type="button" id="tg">عرض الحالة</button><div id="tres"></div></div>`);
   document.getElementById("tg").onclick=async()=>{
     const ref=document.getElementById("tr").value.trim().toUpperCase(), o=document.getElementById("tres");
     if(!/^C-[0-9A-F]{6}$/.test(ref)){ o.innerHTML="<p>الرقم غير صحيح. تأكد من كتابته كما وصلك.</p>"; return; }
@@ -706,22 +722,31 @@ async function bookingsPage(){
     }catch(e){ out.textContent="⛔ تعذر الحفظ."; }
   });
 }
+function icsDownload(date,title){
+  const d=String(date||"").replace(/-/g,"");
+  if(!/^[0-9]{8}$/.test(d)) return;
+  const body=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//El Ayat//Calendar//AR","BEGIN:VEVENT","UID:"+d+"-"+Math.random().toString(36).slice(2,8)+"@elayat","DTSTART;VALUE=DATE:"+d,"DTEND;VALUE=DATE:"+d,"SUMMARY:"+String(title||""),"END:VEVENT","END:VCALENDAR"].join("\r\n");
+  const a=document.createElement("a");
+  a.href="data:text/calendar;charset=utf-8,"+encodeURIComponent(body);
+  a.download="event-"+d+".ics"; document.body.appendChild(a); a.click(); a.remove();
+}
 function calendarPage(){
   const ev=(S.events||[]).slice().sort((x,y)=>String(x.date).localeCompare(String(y.date)));
   const SAMPLE=[["2027-01-16","بداية امتحانات الشهادة الإعدادية","امتحانات"],["2027-01-28","إجازة نصف العام (تقديري)","إجازة"],["2027-02-08","بداية الفصل الدراسي الثاني (تقديري)","دراسة"],["2027-03-21","عيد الأم","مناسبة"]];
   const rows = ev.length ? ev.map(e=>[e.date,e.title,e.kind||""]) : [];
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / التقويم</p><h2>📅 التقويم</h2>
-  ${rows.length?`<div class="box"><b>مواعيد معتمدة</b><table class="tbl"><thead><tr><th>التاريخ</th><th>الحدث</th><th>النوع</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("")}</tbody></table></div>`
+  ${rows.length?`<div class="box"><b>مواعيد معتمدة</b><table class="tbl"><thead><tr><th>التاريخ</th><th>الحدث</th><th>النوع</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td><button class="btn sm" type="button" data-d="${esc(r[0])}" data-t="${esc(r[1])}">أضف للتقويم</button></td></tr>`).join("")}</tbody></table></div>`
   :`<div class="box"><b>المواعيد المعتمدة</b><p class="muted">لسه مفيش مواعيد معتمدة من الإدارة. أول ما تُعتمد هتظهر هنا بالتفصيل.</p></div>`}
   <div class="box"><b>📌 نموذج توضيحي للمواعيد — بيانات تجريبية</b>
    <p class="muted">الجدول ده للتوضيح بس (نموذج/بيانات تجريبية — تُستبدل بالحقيقي المعتمد من الإدارة).</p>
-   <table class="tbl"><thead><tr><th>التاريخ</th><th>الحدث</th><th>النوع</th></tr></thead><tbody>${SAMPLE.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("")}</tbody></table>
+   <table class="tbl"><thead><tr><th>التاريخ</th><th>الحدث</th><th>النوع</th></tr></thead><tbody>${SAMPLE.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td><button class="btn sm" type="button" data-d="${esc(r[0])}" data-t="${esc(r[1])}">أضف للتقويم</button></td></tr>`).join("")}</tbody></table>
    <p class="muted">التواريخ دي تقديرية ومش رسمية.</p></div>
   <div class="grid">
    <a class="tile" href="#/notes"><div class="ic">📚</div><b>المذكرات والملخصات</b><small>مراجعات لكل صف وترم</small></a>
    <a class="tile" href="#/library"><div class="ic">🗃️</div><b>النماذج والتعاميم</b><small>نماذج جاهزة للطباعة</small></a>
    <a class="tile" href="#/news"><div class="ic">📰</div><b>أخبار التعليم</b><small>آخر الأخبار من الصحافة</small></a>
   </div></div>`;
+  document.querySelectorAll("button[data-d]").forEach(b=>b.onclick=()=>icsDownload(b.getAttribute("data-d"), b.getAttribute("data-t")));
 }
 let NW={items:[],src:"all",q:""};
 function nwDate(d){ if(!d) return ""; const t=new Date(d); if(isNaN(t)) return String(d).slice(0,10);
@@ -889,11 +914,45 @@ async function notesPage(){
   ntRender();
 }
 function faqPage(){
-  const F=S.faq||[];
-  pageShell("❓ دليل الإجراءات والأسئلة الشائعة","الأسئلة الشائعة",F.map(x=>`<details class="box"><summary><b>${esc(x.q)}</b></summary><p>${esc(x.a)}</p></details>`).join("")+`<div class="note">الأوراق المطلوبة لكل إجراء (نقل، قيد، غيره) ستُضاف هنا بعد اعتمادها من الإدارة. لا نكتب شروطا غير مؤكدة.</div>`);
+  const F=(S.faq||[]).slice();
+  const EXTRA=[
+    ["إزاي أطلب نقل لابني؟","النقل بيتم عن طريق المدرسة والإدارة التعليمية حسب الأوراق المطلوبة. الأوراق الرسمية هتُنشر هنا بعد اعتمادها من الإدارة.","نقل وقيد"],
+    ["هل الموقع بيصدر شهادات أو إفادات؟","لأ. الموقع للتعريف والنماذج والاستفسارات فقط. الشهادات والإفادات بتُصدر من المدرسة أو الإدارة.","نقل وقيد"],
+    ["هل في أي دفع على الموقع؟","لأ، مفيش أي دفع أونلاين على الموقع. الحجز أو الطلب بيتبعت للإدارة وبتراجعه.","عام"],
+    ["إزاي أحجز في دورة؟","من صفحة «الدورات المتاحة» اختار الدورة وابعت طلب حجز، وهتاخد رقم متابعة. الحجز بيتأكد من الإدارة.","دورات"],
+    ["مين اللي بيشوف بياناتي؟","الإدارة فقط. البيانات بتتحفظ في ملفات خاصة وما بتُنشرش على الموقع.","عام"],
+    ["إزاي أبلّغ عن خطأ في الموقع؟","راسلنا على واتساب 01111201009 واكتب الصفحة والمشكلة.","عام"]
+  ];
+  const ALL=F.map(x=>[x.q,x.a,"عام"]).concat(EXTRA);
+  pageShell("❓ دليل الإجراءات والأسئلة الشائعة","الأسئلة الشائعة",`<div class="box"><b>🔎 دوّر على سؤالك</b>
+   <input id="fqs" class="nwsearch" placeholder="اكتب كلمة: نقل، شكوى، مذكرات، دورة، نتائج..." autocomplete="off">
+   <div class="bar nwchips" id="fqc"></div></div>
+   <div id="fql">${ALL.map(x=>`<details class="box fqbox"><summary><b>${esc(x[0])}</b></summary><p>${esc(x[1])}</p></details>`).join("")}</div>
+   <div class="note">الأوراق المطلوبة لكل إجراء (نقل، قيد، غيره) ستُضاف هنا بعد اعتمادها من الإدارة. لا نكتب شروطا غير مؤكدة.</div>`);
+  const cats=["الكل"].concat([...new Set(ALL.map(x=>x[2]))]);
+  let cat="الكل";
+  const list=document.getElementById("fql"), chips=document.getElementById("fqc"), inp=document.getElementById("fqs");
+  const draw=()=>{
+    const q=nrm((inp&&inp.value||"").trim());
+    const rows=ALL.filter(x=>(cat==="الكل"||x[2]===cat)&&(!q||nrm(x[0]+" "+x[1]).includes(q)));
+    list.innerHTML=rows.length?rows.map(x=>`<details class="box fqbox"><summary><b>${esc(x[0])}</b></summary><p>${esc(x[1])}</p></details>`).join(""):`<div class="box muted">مفيش سؤال مطابق. جرّب كلمة تانية أو ابعتلنا على واتساب.</div>`;
+  };
+  if(chips) chips.innerHTML=cats.map(c=>`<button type="button" class="chip${c===cat?" on":""}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+  if(chips) chips.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{ cat=b.getAttribute("data-c"); chips.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b)); draw(); });
+  if(inp) inp.oninput=draw;
 }
 function govPage(){
-  pageShell("🔗 خدمات الوزارة الرسمية","خدمات الوزارة",`<div class="note">هذه روابط لمواقع رسمية خارجية. نتائج الطلاب وغيابهم تُعرض هناك فقط وليس على هذا الموقع.</div>${(S.gov||[]).map(x=>`<a class="sc" href="${esc(x.url)}" target="_blank" rel="noopener"><span><b>${esc(x.t)}</b><br><small>${esc(x.d)}</small></span><span>فتح ←</span></a>`).join("")}`);
+  const G=(S.gov||[]);
+  const results=G.filter(x=>/نتيج/.test(x.t+x.d));
+  const rest=G.filter(x=>!/نتيج/.test(x.t+x.d));
+  pageShell("🔗 خدمات الوزارة الرسمية","خدمات الوزارة",`<div class="note">روابط لمواقع رسمية خارجية. نتائج الطلاب وغيابهم تُعرض هناك فقط، وليس على هذا الموقع.</div>
+  ${results.length?`<div class="box"><b>🎓 نتيجة الطالب</b><p class="muted">الاستعلام بيتم من موقع الوزارة الرسمي برقم الجلوس أو بيانات التلميذ.</p>${results.map(x=>`<p><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.t)}</a></p>`).join("")}</div>`:""}
+  <div class="box"><b>🏛️ مواقع وخدمات</b>${rest.map(x=>`<a class="sc" href="${esc(x.url)}" target="_blank" rel="noopener"><span><b>${esc(x.t)}</b><br><small>${esc(x.d)}</small></span><span>فتح ←</span></a>`).join("")}</div>
+  <div class="grid">
+   <a class="tile" href="#/news"><div class="ic">📰</div><b>أخبار التعليم</b><small>آخر الأخبار من الصحافة</small></a>
+   <a class="tile" href="#/notes"><div class="ic">📚</div><b>المذكرات والملخصات</b><small>مراجعات لكل صف</small></a>
+   <a class="tile" href="#/calendar"><div class="ic">📅</div><b>التقويم</b><small>مواعيد الامتحانات</small></a>
+  </div>`);
 }
 async function directorPage(){
   const v=JSON.parse(localStorage.getItem("visitor")||"{}");
@@ -913,7 +972,12 @@ function pay(){
   ${announceBox(DEPTS.pay,false)}
   <div class="box"><b>📅 مواعيد الصرف</b><table class="tbl"><tbody>${(S.payDates||[]).map(d=>`<tr><td>${d.item}</td><td>${d.when}</td></tr>`).join("")}</tbody></table></div>
   <div class="grid"><div class="box"><b>❓ سؤال عن الحوافز أو المستحقات</b><p>لجميع العاملين.</p>${btn("pay_question","اسأل الآن")}</div>
-  <div class="box"><b>⏱️ معلمو أجر وحصة</b><p>اسأل هل تم صرف شهورك.</p>${btn("hourly_check","استعلام الحصة")}</div></div></div>`;
+  <div class="box"><b>⏱️ معلمو أجر وحصة</b><p>اسأل هل تم صرف شهورك.</p>${btn("hourly_check","استعلام الحصة")}</div></div>
+  <div class="box"><b>📝 خطوات الاستفسار عن مستحقاتك</b><ol class="steps"><li>اختار النموذج المناسب (سؤال عام أو استعلام حصة).</li><li>اكتب اسمك ورقم هاتفك والمدرسة.</li><li>اكتب الشهر أو البند اللي بتسأل عنه بالتفصيل.</li><li>تابع الرد على نفس بياناتك من القسم.</li></ol></div>
+  <div class="box"><b>❓ أسئلة شائعة عن الصرف</b>
+   <details class="fq"><summary>هل الموقع بيحوّل أي مبالغ؟</summary><p>لأ. مفيش أي دفع أو تحويل على الموقع. القسم للمعلومات والاستفسارات فقط.</p></details>
+   <details class="fq"><summary>إمتى تنزل المرتبات والحوافز؟</summary><p>المواعيد بتُحدّث من قسم الصرف وتظهر في الجدول فوق. أي موعد غير معتمد مش بنكتبه.</p></details>
+   <details class="fq"><summary>أنا معلم أجر وحصة، أسأل فين؟</summary><p>من نموذج «استعلام الحصة» فوق، واكتب الشهور اللي بتسأل عنها.</p></details></div></div>`;
   wireAnnounce(DEPTS.pay,false);
 }
 function reg(){
