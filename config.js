@@ -5,6 +5,8 @@ window.SITE = {
   phone: "01111201009",
   whatsapp: "https://wa.me/201111201009",
   // رابط تطبيق تسجيل الزوار (Apps Script) ومعرّف عميل جوجل - يُضافان بعد الإعداد
+  // رابط تطبيق الدورات والحجز (Apps Script منفصل عن تطبيق الزوار)
+  coursesEndpoint: "",
   visitorsEndpoint: "https://script.google.com/macros/s/AKfycbwRR8-XRQgHnAsUb1vlLPW_Pj9qr7GoD_M-2WFpXbbZyITaouZ_ARN4O_XB3A28Q49LzA/exec",
   googleClientId: "159916538145-jcf5lklt4n2v3g1kqk7r5lmkofrpli4m.apps.googleusercontent.com",
   // روابط صفحات الإدارة على فيسبوك (تظهر في قسم العلاقات العامة)

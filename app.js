@@ -198,6 +198,9 @@ const SERVICES = [
   {n:"طالب",d:"مدرستك وبيانات التواصل",h:"#/role/student",ic:"🎓",pub:1,kw:"طالب طلاب مدرسة"},
   {n:"ولي أمر",d:"مدرسة ابنك + شكوى أو رسالة",h:"#/role/parent",ic:"👪",pub:1,kw:"ولي امر اولياء شكوى رسالة"},
   {n:"مدرسة / معلم",d:"أدوات المعلم والمدرسة ورفع الملفات",h:"#/role/school",ic:"🏫",pub:1,kw:"معلم مدرسة رفع ملفات مذكرة"},
+  {n:"الدورات المتاحة",d:"دورات ومواعيد وأماكن",h:"#/courses",ic:"🎫",pub:1,kw:"دورات دورة تدريب حجز مواعيد"},
+  {n:"احجز حصتك",d:"طلب حجز في دورة برقم متابعة",h:"#/book",ic:"📝",pub:1,kw:"حجز حصتك طلب دورة"},
+  {n:"الدورات الخاصة",d:"اطلب دورة خاصة لمدرستك",h:"#/private",ic:"🏫",pub:1,kw:"دورة خاصة مدارس جهة"},
   {n:"تقديم شكوى",d:"شكوى برقم متابعة",h:"#/complaint",ic:"✉️",pub:1,kw:"شكوى شكاوى رسالة"},
   {n:"متابعة شكوى",d:"اعرف حالة شكواك برقمها",h:"#/track",ic:"🔎",pub:1,kw:"متابعة حالة شكوى رقم"},
   {n:"التقويم",d:"امتحانات وإجازات وتقديم رياض الأطفال",h:"#/calendar",ic:"📅",pub:1,kw:"تقويم امتحانات اجازات رياض اطفال تقديم مواعيد"},
@@ -215,6 +218,7 @@ const SERVICES = [
   {n:"الصرف والحوافز",d:"مواعيد الصرف وأسئلة العاملين",h:"#/pay",ic:"💳",kw:"صرف حوافز مرتبات"},
   {n:"تنسيق الإداريين",d:"أعداد الفصول والعجز والزيادة بالمدارس",h:"#/admins",ic:"🏗️",kw:"تنسيق اداريين فصول عجز زيادة"},
   {n:"تنسيق المعلمين",d:"تحديث بياناتك بمراجعة المدير",h:"#/teachers",ic:"👨‍🏫",kw:"تنسيق معلمين نقل"},
+  {n:"حجوزات الدورات",d:"مراجعة طلبات الحجز (للمصرح لهم)",h:"#/bookings",ic:"📋",kw:"حجوزات دورات طلبات"},
   {n:"لوحة مدير الإدارة",d:"أرقام إجمالية والطلبات المتأخرة (للمدير فقط)",h:"#/director",ic:"📊",kw:"مدير لوحة احصائيات"}
 ];
 const tile = s=>`<a class="tile" href="${s.h}"><div class="ic">${s.ic}</div><b>${s.n}</b><small>${s.d}</small></a>`;
@@ -252,10 +256,10 @@ function gate(){
   <p class="cv-sub">اختر الخدمة اللي محتاجها</p>
   <div class="cv-grid">
    <a class="cv-btn" href="#/faq">عن الإدارة</a>
-   <a class="cv-btn" href="#/links">الدورات المتاحة</a>
-   <a class="cv-btn" href="#/role/school">الدورات الخاصة</a>
+   <a class="cv-btn" href="#/courses">الدورات المتاحة</a>
+   <a class="cv-btn" href="#/private">الدورات الخاصة</a>
    <a class="cv-btn" href="#/notes">المذكرات والملخصات</a>
-   <a class="cv-btn" href="#/teachers">احجز حصتك</a>
+   <a class="cv-btn" href="#/book">احجز حصتك</a>
    <a class="cv-btn" href="${esc(S.whatsapp||'')}" target="_blank" rel="noopener">بيانات التواصل</a>
   </div>
   <input id="gs" class="gsearch" type="search" placeholder="🔎 ابحث عن مدرسة أو خدمة (مثال: شكوى، نقل، اسم مدرسة)">
@@ -549,6 +553,131 @@ function trackPage(){
     else o.innerHTML="<p>تعذر الاستعلام الآن. حاول بعد قليل.</p>";
   };
 }
+/* ===== الدورات والحجز ===== */
+function CEP(){ return S.coursesEndpoint||""; }
+async function coursesList(){
+  if(!CEP()) return [];
+  const r = await jsonp(CEP()+"?action=courses&_="+Date.now(),"cv");
+  return (r && Array.isArray(r.items)) ? r.items : [];
+}
+function cStatus(c){ const t=Number(c.seats||0), k=Number(c.taken||0); if(String(c.status||"").indexOf("مكتمل")>=0) return "مكتمل"; return (t>0 && k>=t) ? "مكتمل" : "متاح"; }
+function courseCard(c){
+  const st=cStatus(c), left=Math.max(0,Number(c.seats||0)-Number(c.taken||0));
+  return `<div class="box ccard">
+   <div class="cchead"><b>${esc(c.title)}</b><span class="tag ${st==="متاح"?"ok":"offt"}">${st}</span></div>
+   <p class="muted">${esc(c.subject||"")}${c.stage?" · "+esc(c.stage):""}</p>
+   ${c.trainer?`<p>👨‍🏫 ${esc(c.trainer)}</p>`:""}
+   ${(c.date||c.time)?`<p>📅 ${esc(c.date||"")} ${esc(c.time||"")}</p>`:""}
+   ${c.place?`<p>📍 ${esc(c.place)}</p>`:""}
+   <p>${st==="متاح"?`المقاعد المتاحة: <b>${left}</b>${c.seats?" من "+esc(c.seats):""}`:"لا توجد مقاعد متاحة"}</p>
+   ${st==="متاح"?`<a class="btn" href="#/book/${encodeURIComponent(c.id||"")}">احجز في الدورة</a>`:""}
+  </div>`;
+}
+async function coursesPage(){
+  pageShell("🎫 الدورات المتاحة","الدورات المتاحة",`<div id="cl" class="muted">جاري تحميل الدورات...</div><div id="cg" class="grid cgrid"></div>
+   <div class="note">الحجز طلب بيتراجع من الإدارة، ومفيش أي دفع أونلاين على الموقع.</div>
+   <p><a class="btn" href="#/private">عايز دورة خاصة لمدرستك؟</a></p>`);
+  const items = await coursesList();
+  const l=document.getElementById("cl"), g=document.getElementById("cg");
+  if(!l||!g) return;
+  if(!items.length){ l.innerHTML=`<div class="box"><b>لا توجد دورات منشورة حالياً</b><p class="muted">هتُنشر الدورات هنا بعد اعتمادها من الإدارة.</p></div>`; return; }
+  l.innerHTML="";
+  g.innerHTML = items.map(courseCard).join("");
+}
+async function bookPage(cid){
+  const v = JSON.parse(localStorage.getItem("visitor")||"{}");
+  const items = await coursesList();
+  const sel = decodeURIComponent(cid||"");
+  pageShell("📝 احجز حصتك","احجز حصتك",`<div class="note">الحجز طلب بيتراجع من الإدارة، ومفيش أي دفع على الموقع. هتاخد رقم متابعة تعرف بيه حالة الحجز.</div>
+  ${items.length?"":`<div class="box"><b>لا توجد دورات منشورة حالياً</b><p class="muted">تابع صفحة «الدورات المتاحة»، أو اطلب دورة خاصة لمدرستك من <a href="#/private">هنا</a>.</p></div>`}
+  <div class="box">
+   <input id="bn" placeholder="الاسم" value="${esc(v.name||"")}">
+   <input id="bp" type="tel" inputmode="tel" placeholder="رقم الهاتف" value="${esc(v.phone||"")}">
+   <input id="bs" placeholder="المدرسة / الإدارة">
+   <select id="bc"><option value="">-- اختر الدورة --</option>${items.map(c=>`<option value="${esc(c.id||"")}"${sel&&String(c.id)===sel?" selected":""}>${esc(c.title)}</option>`).join("")}</select>
+   <textarea id="bm" rows="3" maxlength="500" placeholder="ملاحظات (اختياري)"></textarea>
+   <button class="btn" type="button" id="bgo">إرسال طلب الحجز</button>
+   <div id="bst" class="muted"></div>
+  </div>
+  <p><a class="btn" href="#/bstatus">عندي رقم حجز — اعرف حالته</a></p>`);
+  const go=document.getElementById("bgo"); if(!go) return;
+  go.onclick=async()=>{
+    const st=document.getElementById("bst"), n=document.getElementById("bn").value.trim(), p=document.getElementById("bp").value.trim(), c=document.getElementById("bc");
+    if(n.length<3){ st.textContent="اكتب الاسم."; document.getElementById("bn").focus(); return; }
+    if(!/^[0-9+ ]{10,15}$/.test(p)){ st.textContent="اكتب رقم هاتف صحيح."; document.getElementById("bp").focus(); return; }
+    if(items.length && !c.value){ st.textContent="اختر الدورة."; c.focus(); return; }
+    go.disabled=true; st.textContent="جاري الإرسال...";
+    try{
+      const resp=await fetch(CEP(),{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action:"book",name:n,phone:p,email:v.email||"",school:document.getElementById("bs").value.trim(),course:c.value,courseTitle:(c.options[c.selectedIndex]||{}).text||"",notes:document.getElementById("bm").value.trim()})});
+      const t=(await resp.text()).trim();
+      if(t.indexOf("ok:")===0){ const ref=t.slice(3);
+        document.getElementById("bst").innerHTML=`<div class="box okbox"><b>✅ تم استلام طلب الحجز</b><p>رقم المتابعة: <span class="ref">${esc(ref)}</span></p><p class="muted">الإدارة هتراجع الطلب وتأكده. احتفظ بالرقم.</p><a class="btn" href="#/bstatus">متابعة الحجز</a></div>`;
+        go.style.display="none";
+      } else { st.textContent="⛔ تعذر الإرسال. حاول تاني أو راسلنا على واتساب 01111201009."; go.disabled=false; }
+    }catch(e){ st.textContent="⛔ تعذر الإرسال. اتأكد من الاتصال وحاول تاني."; go.disabled=false; }
+  };
+}
+async function privatePage(){
+  const v = JSON.parse(localStorage.getItem("visitor")||"{}");
+  pageShell("🏫 الدورات الخاصة","الدورات الخاصة",`<div class="note">اطلب دورة خاصة لمدرستك أو جهتك، والإدارة هترد عليك. مفيش أي دفع على الموقع.</div>
+  <div class="box">
+   <input id="po" placeholder="المدرسة / الجهة">
+   <input id="pn" type="number" min="1" max="500" placeholder="عدد المشاركين">
+   <input id="pt" placeholder="موضوع الدورة">
+   <input id="pp" placeholder="الوقت المقترح (مثال: الأسبوع الأول من مارس)">
+   <input id="pc" placeholder="اسم المسؤول للتواصل" value="${esc(v.name||"")}">
+   <input id="ph" type="tel" inputmode="tel" placeholder="رقم الهاتف" value="${esc(v.phone||"")}">
+   <button class="btn" type="button" id="pgo">إرسال طلب الدورة</button>
+   <div id="pst" class="muted"></div>
+  </div>`);
+  const go=document.getElementById("pgo"); if(!go) return;
+  go.onclick=async()=>{
+    const st=document.getElementById("pst"), org=document.getElementById("po").value.trim(), cnt=document.getElementById("pn").value.trim(), topic=document.getElementById("pt").value.trim(), when=document.getElementById("pp").value.trim(), nm=document.getElementById("pc").value.trim(), ph=document.getElementById("ph").value.trim();
+    if(org.length<2){ st.textContent="اكتب اسم المدرسة أو الجهة."; return; }
+    if(!topic){ st.textContent="اكتب موضوع الدورة."; return; }
+    if(!/^[0-9+ ]{10,15}$/.test(ph)){ st.textContent="اكتب رقم هاتف صحيح."; return; }
+    go.disabled=true; st.textContent="جاري الإرسال...";
+    try{
+      const resp=await fetch(CEP(),{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action:"private",org:org,count:cnt,topic:topic,preferred:when,name:nm,phone:ph,email:v.email||""})});
+      const t=(await resp.text()).trim();
+      if(t.indexOf("ok:")===0){ const ref=t.slice(3);
+        document.getElementById("pst").innerHTML=`<div class="box okbox"><b>✅ تم استلام الطلب</b><p>رقم المتابعة: <span class="ref">${esc(ref)}</span></p><p class="muted">الإدارة هتراجع الطلب وترد عليك.</p></div>`;
+        go.style.display="none";
+      } else { st.textContent="⛔ تعذر الإرسال. حاول تاني أو راسلنا على واتساب 01111201009."; go.disabled=false; }
+    }catch(e){ st.textContent="⛔ تعذر الإرسال. اتأكد من الاتصال وحاول تاني."; go.disabled=false; }
+  };
+}
+async function bstatusPage(){
+  pageShell("🔎 متابعة حجز","متابعة حجز",`<div class="box"><p>اكتب رقم الحجز (مثال: B-1A2B3C). يظهر حالة الحجز فقط.</p><input id="br" placeholder="رقم الحجز" maxlength="10" dir="ltr"><button class="btn" type="button" id="bg">عرض الحالة</button><div id="bres"></div></div>`);
+  document.getElementById("bg").onclick=async()=>{
+    const ref=document.getElementById("br").value.trim().toUpperCase(), o=document.getElementById("bres");
+    if(!/^[BP]-[0-9A-F]{6}$/.test(ref)){ o.innerHTML="<p>الرقم غير صحيح. تأكد من كتابته زي ما وصلك.</p>"; return; }
+    o.innerHTML="<p class='muted'>جاري البحث...</p>";
+    const r=await jsonp(CEP()+"?action=bstatus&ref="+encodeURIComponent(ref)+"&_="+Date.now(),"bs");
+    if(r&&r.status) o.innerHTML=`<div class="box"><b class="ref">${esc(r.ref)}</b><p>الحالة: <b>${esc(r.status)}</b></p>${r.course?`<p class="muted">${esc(r.course)}</p>`:""}</div>`;
+    else if(r==="notfound") o.innerHTML="<p>لا يوجد طلب بالرقم ده.</p>";
+    else o.innerHTML="<p>تعذر الاستعلام دلوقتي. حاول بعد شوية.</p>";
+  };
+}
+async function bookingsPage(){
+  const v = JSON.parse(localStorage.getItem("visitor")||"{}");
+  pageShell("📋 حجوزات الدورات","حجوزات الدورات",`<div id="bl" class="muted">جاري التحميل...</div>`);
+  const l=document.getElementById("bl"); if(!l) return;
+  if(!CEP()){ l.textContent="القسم لسه مش متوصل."; return; }
+  const r = await jsonp(CEP()+"?"+new URLSearchParams({action:"bookings",phone:v.phone||"",email:v.email||""}).toString(),"bk");
+  if(r==="denied"||(r&&r.denied)){ l.innerHTML=`<div class="box">⛔ القسم ده لصاحب الصلاحية فقط.</div>`; return; }
+  const rows=(r&&Array.isArray(r.items))?r.items:[];
+  if(!rows.length){ l.innerHTML=`<div class="box">لا توجد طلبات حجز لحد الآن.</div>`; return; }
+  l.innerHTML=`<div class="box"><table class="tbl"><thead><tr><th>الرقم</th><th>الاسم</th><th>الهاتف</th><th>الدورة</th><th>الحالة</th><th>إجراء</th></tr></thead><tbody>${rows.map(b=>`<tr><td dir="ltr">${esc(b.ref)}</td><td>${esc(b.name)}</td><td dir="ltr">${esc(b.phone)}</td><td>${esc(b.course||"")}</td><td>${esc(b.status||"")}</td><td><button class="btn sm" type="button" data-ref="${esc(b.ref)}" data-st="مؤكد">تأكيد</button> <button class="btn sm off" type="button" data-ref="${esc(b.ref)}" data-st="ملغي">إلغاء</button></td></tr>`).join("")}</tbody></table></div><div id="bok" class="muted"></div>`;
+  l.querySelectorAll("button[data-ref]").forEach(b=>b.onclick=async()=>{
+    const out=document.getElementById("bok"); out.textContent="جاري الحفظ...";
+    try{
+      const resp=await fetch(CEP(),{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action:"bookingStatus",ref:b.getAttribute("data-ref"),status:b.getAttribute("data-st"),phone:v.phone||"",email:v.email||""})});
+      const t=(await resp.text()).trim();
+      out.textContent = t==="ok" ? "✅ اتحدث. حدّث الصفحة تشوف الحالة." : "⛔ مش مسموح أو حصل خطأ.";
+    }catch(e){ out.textContent="⛔ تعذر الحفظ."; }
+  });
+}
 function calendarPage(){
   const ev=(S.events||[]).slice().sort((x,y)=>String(x.date).localeCompare(String(y.date)));
   pageShell("📅 التقويم","التقويم",ev.length?`<div class="box"><table class="tbl"><thead><tr><th>التاريخ</th><th>الحدث</th><th>النوع</th></tr></thead><tbody>${ev.map(e=>`<tr><td>${esc(e.date)}</td><td>${esc(e.title)}</td><td>${esc(e.kind||"")}</td></tr>`).join("")}</tbody></table></div>`
@@ -785,6 +914,11 @@ function route(){
   if(h[0]==="teachers") return teachers();
   if(h[0]==="complaint") return complaintPage(h[1]);
   if(h[0]==="track") return trackPage();
+  if(h[0]==="courses") return coursesPage();
+  if(h[0]==="book") return bookPage(h[1]);
+  if(h[0]==="private") return privatePage();
+  if(h[0]==="bstatus") return bstatusPage();
+  if(h[0]==="bookings") return bookingsPage();
   if(h[0]==="calendar") return calendarPage();
   if(h[0]==="news") return newsPage();
   if(h[0]==="library") return libraryPage();

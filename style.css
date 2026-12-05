@@ -217,3 +217,14 @@ details.box summary{cursor:pointer}
 @keyframes ntk{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media(max-width:600px){.ntk-label{padding:6px 8px;font-size:13px}.ntk-item{font-size:15px;padding:0 18px}}
 .nwmore{display:block;width:100%;margin:4px 0 10px;background:#fff;color:var(--brand);border:1px solid var(--brand);border-radius:12px;padding:12px;font-family:inherit;font-weight:700;font-size:16px;cursor:pointer}
+
+/* الدورات والحجز */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:14px 0}
+.ccard{display:flex;flex-direction:column;gap:6px}
+.cchead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.ccard p{margin:2px 0;font-size:14px}
+.tag.ok{background:#e6f6ec;color:#136c34;border-color:#bfe5cd}
+.tag.offt{background:#f2f2f4;color:#666;border-color:#ddd}
+.okbox{background:#f2fbf5;border-color:#bfe5cd}
+.btn.sm{padding:6px 12px;font-size:13px;border-radius:10px}
+@media(max-width:640px){.cgrid{grid-template-columns:1fr}}
