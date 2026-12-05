@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "note": "إعداد أدوات الأقسام اليومية. كل قسم بيحدد ملفه والفحوصات اللي تتطبق عليه.",
+  "sections": [
+    {
+      "id": "news", "name": "الأخبار", "file": "news.json", "itemsKey": "items",
+      "required": ["title", "url", "source"], "dupKey": "url", "titleKey": "title",
+      "dateField": "date", "staleDays": 45, "maxRemovalsPerRun": 5, "maxChangePct": 20
+    },
+    {
+      "id": "notes", "name": "المذكرات", "file": "notes.json", "itemsKey": "items",
+      "required": ["title", "url", "stage", "grade", "term"], "dupKey": "url", "titleKey": "title",
+      "coverageField": "stage", "minPerBucket": 1, "maxRemovalsPerRun": 10, "maxChangePct": 20
+    },
+    {
+      "id": "notes-extra", "name": "مذكرات إضافية", "file": "notes-extra.json", "root": "list",
+      "required": ["title", "url", "stage", "grade"], "dupKey": "url", "titleKey": "title",
+      "maxRemovalsPerRun": 10, "maxChangePct": 20
+    },
+    {
+      "id": "forms", "name": "النماذج والتعاميم", "file": "forms.json", "itemsKey": "items",
+      "required": ["title", "url", "cat"], "dupKey": "url", "titleKey": "title",
+      "maxRemovalsPerRun": 5, "maxChangePct": 20
+    },
+    {
+      "id": "links", "name": "روابط الطلاب", "file": "links-status.json", "itemsKey": "links",
+      "required": ["url", "kind"], "dupKey": "url", "titleKey": "title",
+      "dateField": "checked", "staleDays": 7, "maxRemovalsPerRun": 5, "maxChangePct": 20
+    },
+    {
+      "id": "courses", "name": "الدورات المجانية", "file": "free-courses.json", "itemsKey": "items",
+      "required": ["title", "url", "category"], "dupKey": "url", "titleKey": "title",
+      "dateField": "checkedAt", "staleDays": 7, "maxRemovalsPerRun": 5, "maxChangePct": 20
+    },
+    {
+      "id": "proposals", "name": "مقترحات فيديو", "file": "proposals.json", "itemsKey": "proposals",
+      "required": ["title", "url", "grade", "subject"], "dupKey": "url", "titleKey": "title",
+      "maxRemovalsPerRun": 10, "maxChangePct": 30
+    },
+    {
+      "id": "coordination", "name": "تنسيق الإداريين", "file": "coordination.json", "root": "list",
+      "required": ["school", "stage"], "dupKey": "school", "titleKey": "school",
+      "schoolField": "school", "maxRemovalsPerRun": 0, "maxChangePct": 10
+    },
+    {
+      "id": "schools", "name": "دليل المدارس", "file": "schools.json", "root": "list",
+      "required": ["id", "name", "stage"], "dupKey": "name", "titleKey": "name",
+      "maxRemovalsPerRun": 0, "maxChangePct": 5
+    }
+  ]
+}
