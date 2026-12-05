@@ -237,3 +237,9 @@ details.fq p{margin:8px 0 0;color:#555}
 .qstrip{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:18px 0 6px}
 .qstrip .tile{padding:14px 10px}
 .qstrip .ic{font-size:26px;margin-bottom:6px}
+
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:12px 0}
+.drow{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.drow select{flex:1;min-width:150px}
+.dhead{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.dcard p{margin:2px 0;font-size:14px}

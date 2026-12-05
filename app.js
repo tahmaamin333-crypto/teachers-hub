@@ -198,6 +198,7 @@ const SERVICES = [
   {n:"طالب",d:"مدرستك وبيانات التواصل",h:"#/role/student",ic:"🎓",pub:1,kw:"طالب طلاب مدرسة"},
   {n:"ولي أمر",d:"مدرسة ابنك + شكوى أو رسالة",h:"#/role/parent",ic:"👪",pub:1,kw:"ولي امر اولياء شكوى رسالة"},
   {n:"مدرسة / معلم",d:"أدوات المعلم والمدرسة ورفع الملفات",h:"#/role/school",ic:"🏫",pub:1,kw:"معلم مدرسة رفع ملفات مذكرة"},
+  {n:"دليل المدارس",d:"كل مدارس الإدارة بالمرحلة والنوعية ومدير المدرسة",h:"#/directory",ic:"🏫",pub:1,kw:"دليل مدارس مدرسة مدير تليفون مرحلة نوعية حكومي خاص تجريبي مجتمعي"},
   {n:"الدورات المتاحة",d:"دورات ومواعيد وأماكن",h:"#/courses",ic:"🎫",pub:1,kw:"دورات دورة تدريب حجز مواعيد"},
   {n:"احجز حصتك",d:"طلب حجز في دورة برقم متابعة",h:"#/book",ic:"📝",pub:1,kw:"حجز حصتك طلب دورة"},
   {n:"الدورات الخاصة",d:"اطلب دورة خاصة لمدرستك",h:"#/private",ic:"🏫",pub:1,kw:"دورة خاصة مدارس جهة"},
@@ -643,6 +644,52 @@ function courseCard(c){
    ${st==="متاح"?`<a class="btn" href="#/book/${encodeURIComponent(c.id||"")}">احجز في الدورة</a>`:""}
   </div>`;
 }
+let DIR=null;
+async function dirList(){
+  if(DIR) return DIR;
+  try{ const r=await fetch("schools-directory.json?v="+Math.floor(Date.now()/600000)); DIR=await r.json(); }catch(e){ DIR=[]; }
+  return DIR;
+}
+function waLink(p){ const d=String(p||"").replace(/\D/g,""); if(d.length!==11) return ""; return "https://wa.me/2"+d; }
+function dirCard(s){
+  const ph=String(s.phone||"");
+  const ok=ph.length===11 && ["010","011","012","015"].indexOf(ph.slice(0,3))>=0;
+  const w=ok?waLink(ph):"";
+  return `<div class="box dcard">
+   <div class="dhead"><b>${esc(s.name)}</b><span class="tag">${esc(s.stage)}</span></div>
+   <p class="muted">${esc(s.type)}</p>
+   <p>👤 ${esc(s.principal||"—")}${s.flag==="اسم"?' <span class="tag offt">اسم يحتاج مراجعة</span>':""}</p>
+   <p>📞 ${ok?`<a href="tel:${esc(ph)}">${esc(ph)}</a> · <a href="${esc(w)}" target="_blank" rel="noopener">واتساب</a>`:`<span class="tag offt">رقم يحتاج مراجعة</span>`}</p>
+  </div>`;
+}
+async function directoryPage(){
+  pageShell("🏫 دليل المدارس","دليل المدارس",`<div class="box">
+   <input id="dq" type="search" placeholder="🔎 ابحث باسم المدرسة أو المدير">
+   <div class="drow">
+    <select id="ds"><option value="">كل المراحل</option><option>ابتدائي</option><option>اعدادي</option><option>ثانوي</option><option>ثانوي فني</option><option>رياض اطفال</option><option>مجتمعي</option></select>
+    <select id="dt"><option value="">كل الأنواع</option><option>حكومي</option><option>تجريبي</option><option>خاص</option><option>رسمي</option><option>صناعي</option><option>فني تجاري</option><option>تجاري</option><option>جمعيات</option><option>حكومي لغات</option></select>
+   </div>
+   <div id="dc" class="muted"></div>
+  </div>
+  <div id="dr" class="grid dgrid"></div>`);
+  const items=await dirList();
+  const q=document.getElementById("dq"), st=document.getElementById("ds"), ty=document.getElementById("dt"), out=document.getElementById("dr"), cnt=document.getElementById("dc");
+  if(!out) return;
+  const norm=t=>String(t||"").replace(/[إأآا]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/\s+/g," ").trim();
+  const draw=()=>{
+    const k=norm(q.value), sv=st.value, tv=ty.value;
+    const hits=items.filter(s=>{
+      if(sv && s.stage!==sv) return false;
+      if(tv && s.type!==tv) return false;
+      if(!k) return true;
+      return norm(s.name).indexOf(k)>=0 || norm(s.principal).indexOf(k)>=0;
+    });
+    cnt.textContent = hits.length+" مدرسة"+(k||sv||tv?" (من "+items.length+")":"");
+    out.innerHTML = hits.length ? hits.map(dirCard).join("") : `<div class="box"><b>مفيش مدرسة بالبيانات دي</b><p class="muted">جرّب جزء من الاسم أو غيّر الفلتر.</p></div>`;
+  };
+  q.oninput=draw; st.onchange=draw; ty.onchange=draw;
+  draw();
+}
 async function coursesPage(){
   pageShell("🎫 الدورات المتاحة","الدورات المتاحة",`<div id="cl" class="muted">جاري تحميل الدورات...</div><div id="cg" class="grid cgrid"></div>
    <div class="note">الحجز طلب بيتراجع من الإدارة، ومفيش أي دفع أونلاين على الموقع.</div>
@@ -1046,6 +1093,7 @@ function route(){
   if(h[0]==="teachers") return teachers();
   if(h[0]==="complaint") return complaintPage(h[1]);
   if(h[0]==="track") return trackPage();
+  if(h[0]==="directory") return directoryPage();
   if(h[0]==="courses") return coursesPage();
   if(h[0]==="book") return bookPage(h[1]);
   if(h[0]==="private") return privatePage();
