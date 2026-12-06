@@ -327,7 +327,7 @@ async function admins(){
   <div class="box"><b>قائمة المدارس</b><p class="muted">${rows.map(r=>esc(r.school)).join(" · ")}</p></div>`
   :`<div class="box"><b>البيانات</b><p class="muted">ستُعرض هنا أعداد الفصول والعجز والزيادة لكل مدرسة فور اعتماد البيانات من برنامج تنسيق الإداريين.</p></div>`}
   </div>`;
-  wireCoord("إداري"); wireCoordSearch();
+  wireCoord("إداري"); wireCoordSearch(); staffMoveBox();
 }
 function teachers(){
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / تنسيق المعلمين</p><h2>👨‍🏫 تنسيق المعلمين</h2>
@@ -354,7 +354,8 @@ function schoolInfo(s){
     ["العنوان", s.address?esc(s.address):""]
   ].filter(r=>r[1]);
   return `<div class="box"><b>🏫 بيانات المدرسة</b><table class="tbl"><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("")}</tbody></table>
-  <p class="muted">📞 أرقام الاتصال بمدير المدرسة ومسؤول الأزمات مش منشورة في الملف العام للموقع، وبتظهر بعد تسجيل الدخول من السيرفر الآمن (لسه مش مفعّل).</p>${coords}</div>`;
+  <div id="scontact"><p class="muted">📞 أرقام الاتصال مش منشورة في الملف العام للموقع. بتظهر للموظف المتحقق من السيرفر الآمن.</p></div>${coords}</div>`;
+  setTimeout(function(){ loadSchoolContacts(s); }, 0);
 }
 function publicSchool(s, role){
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / <a href="#/role/${role==="student"?"student":"parent"}">اختيار المدرسة</a> / ${esc(s.name)}</p>
@@ -1014,6 +1015,44 @@ function staffHelpPage(){
         b.textContent="تم الإرسال"; b.disabled=true;
       } else { st.textContent="⛔ تعذر الإرسال. جرّب تاني، أو راسلنا على واتساب "+S.phone+"."; b.disabled=false; }
     }catch(e){ st.textContent="⛔ تعذر الإرسال. تأكد من الاتصال وجرّب تاني."; b.disabled=false; }
+  };
+}
+function loadSchoolContacts(s){
+  const box = document.getElementById("scontact"); if(!box) return;
+  const st = sess();
+  if(!st || !st.staff || !st.staff.token){ box.innerHTML = `<p class="muted">📞 أرقام الاتصال بتظهر للموظفين بعد التحقق من الرقم القومي.</p>`; return; }
+  box.innerHTML = `<p class="muted">جاري تحميل بيانات الاتصال...</p>`;
+  fetch(S.visitorsEndpoint,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action:"schoolInfo", school:s.name, token:st.staff.token})})
+    .then(r=>r.ok?r.json():null).then(j=>{
+      if(j && j.ok){
+        const rows=[["👤 مدير المدرسة",j.principal],["📞 واتساب المدير",j.phone],["🆘 مسؤول الأزمات",j.crisis],["📞 واتساب الأزمات",j.cphone]].filter(r=>r[1]);
+        box.innerHTML = rows.length?`<table class="tbl"><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td dir="ltr">${esc(r[1])}</td></tr>`).join("")}</tbody></table>`:`<p class="muted">مفيش بيانات اتصال مسجّلة للمدرسة دي.</p>`;
+      } else box.innerHTML = `<p class="muted">📞 بيانات الاتصال مش متاحة دلوقتي. جرّب بعد شوية.</p>`;
+    }).catch(()=>{ box.innerHTML = `<p class="muted">📞 تعذر تحميل بيانات الاتصال.</p>`; });
+}
+/* واجهة تعديل مكان الموظف — للموظف المتحقق فقط، والتعديل على مكانه هو بس */
+function staffMoveBox(){
+  const st = sess();
+  if(!isStaff() || !st.staff.token) return;
+  const host = app.querySelector(".wrap"); if(!host) return;
+  const box = document.createElement("div");
+  box.className = "box";
+  box.innerHTML = `<b>🔁 تعديل مكاني</b>
+   <p class="muted">انت مسجّل كموظف متحقق. تقدر تعدّل مدرستك انت بس، وكل تعديل بيتسجل في سجل النقل باسمك ووقته.</p>
+   <select id="mvto"><option value="">— اختر المدرسة الجديدة —</option>${schools.map(x=>`<option value="${esc(x.name)}">${esc(x.name)} — ${esc(x.stage||"")}</option>`).join("")}</select>
+   <p><button class="btn" type="button" id="mvgo">تسجيل النقل</button></p><div id="mvst" class="muted"></div>`;
+  host.appendChild(box);
+  document.getElementById("mvgo").onclick = async ()=>{
+    const to = document.getElementById("mvto").value, out = document.getElementById("mvst"), b = document.getElementById("mvgo");
+    if(!to){ out.textContent = "اختار المدرسة الجديدة."; return; }
+    b.disabled = true; out.textContent = "جاري الإرسال...";
+    try{
+      const r = await fetch(S.visitorsEndpoint,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action:"staffMove", token:st.staff.token, toSchool:to})});
+      const j = await r.json();
+      if(j && j.ok){ out.textContent = j.pending ? ("✅ "+(j.message||"تم تسجيل طلب النقل قيد الاعتماد.")) : ("✅ تم نقل مكانك من "+j.from+" إلى "+j.to+"."); }
+      else out.textContent = "⛔ "+((j&&j.message)||"تعذر تنفيذ النقل.");
+    }catch(e){ out.textContent = "⛔ تعذر الاتصال. جرّب تاني."; }
+    b.disabled = false;
   };
 }
 function mySchools(){
