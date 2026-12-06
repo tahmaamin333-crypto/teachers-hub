@@ -503,7 +503,7 @@ function dirCard(s){
   const ph = telCell(s.phone), cr = telCell(s.cphone);
   return `<div class="box dcard">
    <div class="dhead"><b>${esc(s.name)}</b><span class="tag">${esc(s.stage)}</span>${s.type?`<span class="tag">${esc(s.type)}</span>`:""}</div>
-   <p class="muted">${esc(s.type)||"—"}${s.code?` · كود المدرسة: <span dir="ltr">${esc(s.code)}</span>`:""}</p>
+   <p class="muted">${s.code?`كود المدرسة: <span dir="ltr">${esc(s.code)}</span>`:"كود المدرسة: —"}</p>
    <p>👤 مدير المدرسة: ${s.principal?esc(s.principal):"—"}</p>
    <p>📞 ${ph||"—"}</p>
    <p>🆘 مسؤول الأزمات: ${s.crisis?esc(s.crisis):"—"}${cr?" · "+cr:""}</p>
