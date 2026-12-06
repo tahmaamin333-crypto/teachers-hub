@@ -25,8 +25,23 @@ function saveSess(v){
   localStorage.setItem(SKEY, JSON.stringify(v));
   /* توافق مع بقية الصفحات اللي بتقرأ visitor (رفع الملفات، لوحة المدير) */
   localStorage.setItem("visitor", JSON.stringify({name:v.name||"",phone:v.phone||"",email:v.email||""}));
+  saveProfile(v);
 }
-function clearSess(){ localStorage.removeItem(SKEY); localStorage.removeItem("visitor"); }
+function clearSess(){ localStorage.removeItem(SKEY); localStorage.removeItem("visitor"); dropProfile(); }
+/* ── الهوية على الجهاز: التسجيل مرة واحدة بس ──
+   الجلسة بتتحفظ في localStorage وكمان في كوكي طويل العمر، فلو المتصفح مسح التخزين
+   أو قفل التطبيق، الموقع يفتكر المستخدم ويدخله على طول من غير ما يسأله يسجل تاني. */
+const PKEY = "session_profile", CK = "th_uid";
+function ckSet(v){ try{ document.cookie = CK+"="+encodeURIComponent(v)+";path=/;max-age="+(730*86400)+";SameSite=Lax"+(location.protocol==="https:"?";Secure":""); }catch(e){} }
+function ckGet(){ try{ const m=document.cookie.match(/(?:^|;\s*)th_uid=([^;]*)/); return m?decodeURIComponent(m[1]):""; }catch(e){ return ""; } }
+function ckDel(){ try{ document.cookie = CK+"=;path=/;max-age=0"; }catch(e){} }
+function saveProfile(v){ const t=JSON.stringify(v); try{ localStorage.setItem(PKEY,t); }catch(e){} ckSet(t); }
+function loadProfile(){
+  try{ const s=localStorage.getItem(PKEY); if(s) return JSON.parse(s); }catch(e){}
+  const c=ckGet(); if(c){ try{ const p=JSON.parse(c); try{ localStorage.setItem(PKEY,c); }catch(e){} return p; }catch(e){} }
+  return null;
+}
+function dropProfile(){ try{ localStorage.removeItem(PKEY); }catch(e){} ckDel(); }
 function isStaff(){ const s=sess(); return !!(s && s.role==="staff" && s.staff && s.staff.verified===true); }
 function isDirector(){ const s=sess(); return isStaff() && s.staff.level==="director"; }
 function canAccess(a){ if(!a||a==="public") return true; if(a==="staff") return isStaff(); if(a==="director") return isDirector(); return false; }
@@ -852,9 +867,12 @@ function roleGate(){
     <a class="choice" href="#/join/parent"><span class="cic">👪</span><b>ولي أمر</b><small>مدارس أولادك — تقدر تضيف أكتر من ابن</small></a>
     <a class="choice" href="#/join/staff"><span class="cic">🧾</span><b>من العاملين</b><small>إداري أو معلم أو عامل أو حارس أمن — تحقق بالرقم القومي</small></a>
    </div>
+   ${(()=>{ const p=loadProfile(); return p&&p.name?`<div class="box"><b>👋 انت سجلت قبل كده على الجهاز ده</b><p class="muted">${esc(p.name)} — ${esc(ROLE_AR[p.role]||"")}. مش محتاج تسجل تاني.</p><p><button class="btn" type="button" id="resume">دخول على طول</button></p></div>`:""; })()}
    <div class="note">بعد ما تختار وتدخل، هتشوف مدرستك (أو مدارس أولادك) والخدمات العامة. أقسام الإدارة والعاملين بتفتح للموظفين بعد التحقق من الرقم القومي فقط.</div>
    <p class="muted">الموقع الرسمي: <span dir="ltr">${esc(location.host)}</span> — متدخلش رقمك القومي في أي صفحة تانية.</p>
   </div>`;
+  const rb = document.getElementById("resume");
+  if(rb) rb.onclick = ()=>{ const p = loadProfile(); if(!p) return; saveSess(p); location.hash="#/"; route(); };
 }
 function schoolSelectHtml(id){
   const opts = schools.slice().sort((a,b)=>String(a.name).localeCompare(String(b.name),"ar"))
@@ -874,12 +892,13 @@ function addKidRow(){
 function joinForm(role){
   if(["student","parent","staff"].indexOf(role)<0) role="student";
   const isS=role==="student", isP=role==="parent", isT=role==="staff";
+  let _v={}; try{ _v=JSON.parse(localStorage.getItem("visitor")||"{}")||{}; }catch(e){}
   app.innerHTML = `<div class="hero"><div class="wrap"><h1>${ROLE_AR[role]}</h1><p>${isS?"سجّل باسمك واختار مدرستك":isP?"سجّل وحدّد مدارس أولادك":"سجّل بياناتك للتحقق"}</p></div></div>
   <div class="wrap"><div class="box reg">
    <form id="jf">
-    <label>الاسم <span class="req">*</span></label><input id="jname" required maxlength="80" autocomplete="name">
-    <label>رقم التليفون ${isT?"(اختياري، وبيساعد التحقق)":"(اختياري)"}</label><input id="jphone" type="tel" inputmode="tel" maxlength="15" autocomplete="tel">
-    <label>الجيميل (اختياري)</label><input id="jemail" type="email" maxlength="80" autocomplete="email">
+    <label>الاسم <span class="req">*</span></label><input id="jname" required maxlength="80" autocomplete="name" value="${esc(_v.name||"")}">
+    <label>رقم التليفون ${isT?"(اختياري، وبيساعد التحقق)":"(اختياري)"}</label><input id="jphone" type="tel" inputmode="tel" maxlength="15" autocomplete="tel" value="${esc(_v.phone||"")}">
+    <label>الجيميل (اختياري)</label><input id="jemail" type="email" maxlength="80" autocomplete="email" value="${esc(_v.email||"")}">
     ${isS?`<label>مدرستك <span class="req">*</span></label>${schoolSelectHtml("jschool")}`:""}
     ${isP?`<label>أولادك ومدارسهم <span class="req">*</span></label><div id="kids"></div><p><button class="btn sm" type="button" id="addkid">+ إضافة ابن تاني</button></p>`:""}
     ${isT?`<label>الرقم القومي (١٤ رقم)</label><input id="jnid" inputmode="numeric" maxlength="14" dir="ltr" placeholder="14 رقم">
@@ -921,7 +940,7 @@ function schoolName(id){ const s=schools.find(x=>String(x.id)===String(id)); ret
 function postRegister(v){
   if(!S.visitorsEndpoint) return;
   try{ fetch(S.visitorsEndpoint,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},
-    body:JSON.stringify(Object.assign({action:"register", ts:new Date().toISOString()}, v))}); }catch(e){}
+    body:JSON.stringify(Object.assign({action:"register", ts:new Date().toISOString()}, v))}).catch(()=>{}); }catch(e){}
 }
 function submitJoin(role){
   const name = document.getElementById("jname").value.trim();
@@ -1091,8 +1110,12 @@ function route(){
   const s = sess();
   const h = location.hash.replace(/^#\/?/,"").split("/");
   document.body.classList.toggle("regpage", !s);
-  /* شاشات التسجيل مفتوحة قبل الدخول */
-  if(h[0]==="join") return joinForm(h[1]||"student");
+  /* شاشات التسجيل مفتوحة قبل الدخول — واللي مسجل قبل كده مش بيتطلب منه يسجل تاني */
+  if(h[0]==="join"){
+    const unverifiedStaff = !!(s && s.role==="staff" && !(s.staff && s.staff.verified===true));
+    if(s && !(unverifiedStaff && h[1]==="staff")){ location.replace("#/"); return; }
+    return joinForm(h[1]||"student");
+  }
   if(h[0]==="staffhelp") return staffHelpPage();
   if(!s) return roleGate();
   window.scrollTo(0,0);
@@ -1133,7 +1156,23 @@ function route(){
 }
 document.getElementById("wa").href=S.whatsapp; document.getElementById("ph").textContent=S.phone;
 document.getElementById("own").textContent=S.owner; document.getElementById("nm").textContent=S.name;
-document.title=S.name; window.onhashchange=route; route(); loadTicker();
+document.title=S.name;
+/* استرجاع صامت: الجهاز اللي سجل قبل كده بيدخل على طول، ومفيش طلب تسجيل تاني */
+(function restoreSession(){
+  if(sess()) return;
+  const p = loadProfile();
+  if(!p || !p.role) return;
+  if(p.role==="staff" && !(p.staff && p.staff.verified===true && p.staff.token)){
+    /* الاسم والصفة محفوظين، لكن صلاحيات الموظف محتاجة توكن ساري من السيرفر */
+    try{ localStorage.setItem(SKEY, JSON.stringify(Object.assign({}, p, {staff:{verified:false, pending:true, at:(p.staff&&p.staff.at)||""}}))); }catch(e){}
+    return;
+  }
+  try{
+    localStorage.setItem(SKEY, JSON.stringify(p));
+    localStorage.setItem("visitor", JSON.stringify({name:p.name||"",phone:p.phone||"",email:p.email||""}));
+  }catch(e){}
+})();
+window.onhashchange=route; route(); loadTicker();
 const _S = sess();
 if(_S){ const b=document.getElementById("who"); if(b){ b.innerHTML = `<span>${esc(_S.name||"")} · ${ROLE_AR[_S.role]||""}</span> <a href="#" id="lo">خروج</a>`; document.getElementById("lo").onclick=e=>{e.preventDefault(); clearSess(); location.hash="#/"; b.innerHTML=""; route();}; } }
 })();
