@@ -1,6 +1,6 @@
 (async function(){
 const S = window.SITE, app = document.getElementById("app");
-const schools = await (await fetch("schools.json?v=1")).json();
+const schools = await (await fetch("schools.json?v="+Math.floor(Date.now()/600000),{cache:"default"})).json();
 const F = k => S.forms[k];
 const btn = (k, label, cls="") => F(k)
   ? `<a class="btn ${cls}" href="${F(k)}" target="_blank" rel="noopener">${label}</a>`
