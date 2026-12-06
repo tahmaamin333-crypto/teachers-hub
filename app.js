@@ -353,9 +353,9 @@ function schoolInfo(s){
     ["كود المدرسة", s.code?`<span dir="ltr">${esc(s.code)}</span>`:""],
     ["العنوان", s.address?esc(s.address):""]
   ].filter(r=>r[1]);
+  setTimeout(function(){ loadSchoolContacts(s); }, 0);
   return `<div class="box"><b>🏫 بيانات المدرسة</b><table class="tbl"><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("")}</tbody></table>
   <div id="scontact"><p class="muted">📞 أرقام الاتصال مش منشورة في الملف العام للموقع. بتظهر للموظف المتحقق من السيرفر الآمن.</p></div>${coords}</div>`;
-  setTimeout(function(){ loadSchoolContacts(s); }, 0);
 }
 function publicSchool(s, role){
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / <a href="#/role/${role==="student"?"student":"parent"}">اختيار المدرسة</a> / ${esc(s.name)}</p>
