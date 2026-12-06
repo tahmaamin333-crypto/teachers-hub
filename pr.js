@@ -13,8 +13,8 @@
   function ensureCss(){ if(!document.getElementById("prcss")){ const st=document.createElement("style"); st.id="prcss"; st.textContent=CSS; document.head.appendChild(st); } }
   function ticker(){
     const tk = document.getElementById("tk"); if(!tk) return;
-    if(tk.innerHTML.indexOf(posts[0].url) >= 0) return;
-    const items = posts.map(p => `<span><b>📢 ${esc(p.source || "العلاقات العامة")}:</b> <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></span>`).join("");
+    if(tk.querySelector(".prtk")) return;
+    const items = posts.map(p => `<span class="prtk"><b>📢 ${esc(p.source || "العلاقات العامة")}:</b> <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></span>`).join("");
     tk.innerHTML = items + items;
     tk.style.animationDuration = Math.max(30, posts.length * 12) + "s";
   }
