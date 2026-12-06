@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-05T20:00:20.962Z",
+ "generatedAt": "2026-12-06T04:11:20.840Z",
  "total": 261,
  "okCount": 258,
  "brokenCount": 3,
  "videoCount": 258,
- "needsAlternativeCount": 0,
+ "needsAlternativeCount": 3,
  "links": [
   {
    "url": "https://www.youtube.com/playlist?list=PLGaxreYbblB4",
@@ -15,7 +15,7 @@
    "thumb": "https://i.ytimg.com/vi/1I540Z2vPpo/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T20:00:06.936Z",
+   "checked": "2026-12-06T04:11:06.843Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -28,7 +28,7 @@
    "thumb": "https://i.ytimg.com/vi/QKwo3tpeGe8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:07.077Z",
+   "checked": "2026-12-06T04:11:06.922Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -41,7 +41,7 @@
    "thumb": "https://i.ytimg.com/vi/grhvVo3Bje0/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:07.017Z",
+   "checked": "2026-12-06T04:11:06.833Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -54,7 +54,7 @@
    "thumb": "https://i.ytimg.com/vi/c5szsxMRgLc/hqdefault.jpg",
    "items": 6,
    "note": "",
-   "checked": "2026-12-05T20:00:06.850Z",
+   "checked": "2026-12-06T04:11:06.924Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -64,10 +64,10 @@
    "ok": true,
    "code": 200,
    "title": "محاضرات شرح منهج اللغة العربية بالكامل لتالتة إعدادي 2027 | مع القيصر محمد طارق",
-   "thumb": "https://i.ytimg.com/vi/5QmaTX9s1rw/hqdefault.jpg",
-   "items": 9,
+   "thumb": "https://i.ytimg.com/vi/Pz2xI5mdOmk/hqdefault.jpg",
+   "items": 10,
    "note": "",
-   "checked": "2026-12-05T20:00:07.145Z",
+   "checked": "2026-12-06T04:11:07.139Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -80,7 +80,7 @@
    "thumb": "https://i.ytimg.com/vi/qZWEd2yLtLM/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:06.795Z",
+   "checked": "2026-12-06T04:11:06.660Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -93,7 +93,7 @@
    "thumb": "https://i.ytimg.com/vi/f99_DoSqpxY/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:07.188Z",
+   "checked": "2026-12-06T04:11:07.210Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -106,7 +106,7 @@
    "thumb": "https://i.ytimg.com/vi/VEKuagsxuA4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:07.201Z",
+   "checked": "2026-12-06T04:11:07.194Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -119,7 +119,7 @@
    "thumb": "https://i.ytimg.com/vi/ZLN3ng8ChVI/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:07.195Z",
+   "checked": "2026-12-06T04:11:07.204Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -132,7 +132,7 @@
    "thumb": "https://i.ytimg.com/vi/XdoSH7EwQMU/hqdefault.jpg",
    "items": 6,
    "note": "",
-   "checked": "2026-12-05T20:00:07.276Z",
+   "checked": "2026-12-06T04:11:07.334Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -145,7 +145,7 @@
    "thumb": "https://i.ytimg.com/vi/6_CU-QecWtM/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:07.562Z",
+   "checked": "2026-12-06T04:11:07.394Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -158,7 +158,7 @@
    "thumb": "https://i.ytimg.com/vi/3D11YDKVxrg/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:07.351Z",
+   "checked": "2026-12-06T04:11:07.605Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -171,7 +171,7 @@
    "thumb": "https://i.ytimg.com/vi/CRNUt_xIZ6I/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T20:00:07.864Z",
+   "checked": "2026-12-06T04:11:07.918Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -184,7 +184,7 @@
    "thumb": "https://i.ytimg.com/vi/f4-ga703Ask/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:07.622Z",
+   "checked": "2026-12-06T04:11:07.678Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -197,7 +197,7 @@
    "thumb": "https://i.ytimg.com/vi/YjMyRHDGEIo/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:07.623Z",
+   "checked": "2026-12-06T04:11:07.681Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -210,7 +210,7 @@
    "thumb": "https://i.ytimg.com/vi/yYOVtf0anMM/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:07.868Z",
+   "checked": "2026-12-06T04:11:07.950Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -223,7 +223,7 @@
    "thumb": "https://i.ytimg.com/vi/bwPlkcUs5NI/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T20:00:07.894Z",
+   "checked": "2026-12-06T04:11:07.822Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -236,7 +236,7 @@
    "thumb": "https://i.ytimg.com/vi/fQp7NgTHdy0/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T20:00:07.764Z",
+   "checked": "2026-12-06T04:11:07.768Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -249,7 +249,7 @@
    "thumb": "https://i.ytimg.com/vi/YRsic3YuBX4/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:08.069Z",
+   "checked": "2026-12-06T04:11:08.260Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -262,7 +262,7 @@
    "thumb": "https://i.ytimg.com/vi/9BVWgN1dMDs/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:07.936Z",
+   "checked": "2026-12-06T04:11:08.012Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -275,7 +275,7 @@
    "thumb": "https://i.ytimg.com/vi/ZLrgzBFP_2Y/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:07.949Z",
+   "checked": "2026-12-06T04:11:08.012Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -288,7 +288,7 @@
    "thumb": "https://i.ytimg.com/vi/MNCYgZVvoOI/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:08.148Z",
+   "checked": "2026-12-06T04:11:08.181Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -301,7 +301,7 @@
    "thumb": "https://i.ytimg.com/vi/LghMRGgPitE/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:08.071Z",
+   "checked": "2026-12-06T04:11:08.018Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -314,7 +314,7 @@
    "thumb": "https://i.ytimg.com/vi/rxouDOv4ia8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:08.121Z",
+   "checked": "2026-12-06T04:11:08.187Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -327,7 +327,7 @@
    "thumb": "https://i.ytimg.com/vi/OhivJJcsB6Q/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:08.213Z",
+   "checked": "2026-12-06T04:11:08.315Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -340,7 +340,7 @@
    "thumb": "https://i.ytimg.com/vi/_ap5fdlZAl8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:08.313Z",
+   "checked": "2026-12-06T04:11:08.451Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -353,7 +353,7 @@
    "thumb": "https://i.ytimg.com/vi/Tg3tkE8Swsc/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:08.215Z",
+   "checked": "2026-12-06T04:11:08.316Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -366,7 +366,7 @@
    "thumb": "https://i.ytimg.com/vi/a3guoQcwDDQ/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T20:00:08.329Z",
+   "checked": "2026-12-06T04:11:08.424Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -379,7 +379,7 @@
    "thumb": "https://i.ytimg.com/vi/i8p5r0TmI1w/hqdefault.jpg",
    "items": 3,
    "note": "",
-   "checked": "2026-12-05T20:00:08.259Z",
+   "checked": "2026-12-06T04:11:08.423Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -392,7 +392,7 @@
    "thumb": "https://i.ytimg.com/vi/_xNOWH0znTM/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:08.221Z",
+   "checked": "2026-12-06T04:11:08.326Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -405,7 +405,7 @@
    "thumb": "https://i.ytimg.com/vi/wgvMMY8fqOk/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:08.392Z",
+   "checked": "2026-12-06T04:11:08.514Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -418,7 +418,7 @@
    "thumb": "https://i.ytimg.com/vi/IBHBLwogja8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:08.457Z",
+   "checked": "2026-12-06T04:11:08.716Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -431,7 +431,7 @@
    "thumb": "https://i.ytimg.com/vi/ZjiLPA0K0zo/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:08.377Z",
+   "checked": "2026-12-06T04:11:08.513Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -444,7 +444,7 @@
    "thumb": "https://i.ytimg.com/vi/PbjX9annljY/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:08.647Z",
+   "checked": "2026-12-06T04:11:08.714Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -457,7 +457,7 @@
    "thumb": "https://i.ytimg.com/vi/KqMi-hIA1aQ/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:08.573Z",
+   "checked": "2026-12-06T04:11:08.703Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -470,7 +470,7 @@
    "thumb": "https://i.ytimg.com/vi/7UDkEWIPbm4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:08.388Z",
+   "checked": "2026-12-06T04:11:08.513Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -483,7 +483,7 @@
    "thumb": "https://i.ytimg.com/vi/7YIDeU18_B0/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:08.708Z",
+   "checked": "2026-12-06T04:11:08.778Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -496,7 +496,7 @@
    "thumb": "https://i.ytimg.com/vi/9N-TX2z-VlI/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T20:00:08.809Z",
+   "checked": "2026-12-06T04:11:09.014Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -509,7 +509,7 @@
    "thumb": "https://i.ytimg.com/vi/PTd9SmfRMhs/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:08.937Z",
+   "checked": "2026-12-06T04:11:09.049Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -522,7 +522,7 @@
    "thumb": "https://i.ytimg.com/vi/mZ3ADYTZUbQ/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:08.882Z",
+   "checked": "2026-12-06T04:11:08.929Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -535,7 +535,7 @@
    "thumb": "https://i.ytimg.com/vi/GP8RVzJ1aN8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:08.815Z",
+   "checked": "2026-12-06T04:11:09.003Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -548,7 +548,7 @@
    "thumb": "https://i.ytimg.com/vi/J_WBAxdxIWo/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:08.695Z",
+   "checked": "2026-12-06T04:11:08.782Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -561,7 +561,7 @@
    "thumb": "https://i.ytimg.com/vi/KiYd7uHjuRA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:08.977Z",
+   "checked": "2026-12-06T04:11:09.114Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -574,7 +574,7 @@
    "thumb": "https://i.ytimg.com/vi/LxGqZDO05VU/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:08.969Z",
+   "checked": "2026-12-06T04:11:09.119Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -587,7 +587,7 @@
    "thumb": "https://i.ytimg.com/vi/ukzScah1egw/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:08.981Z",
+   "checked": "2026-12-06T04:11:09.109Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -600,7 +600,7 @@
    "thumb": "https://i.ytimg.com/vi/sZdYScQjqAw/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:09.188Z",
+   "checked": "2026-12-06T04:11:09.370Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -613,7 +613,7 @@
    "thumb": "https://i.ytimg.com/vi/znu8ctsod4E/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:09.245Z",
+   "checked": "2026-12-06T04:11:09.363Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -626,7 +626,7 @@
    "thumb": "https://i.ytimg.com/vi/EuqtFQLqhdQ/hqdefault.jpg",
    "items": 5,
    "note": "",
-   "checked": "2026-12-05T20:00:09.152Z",
+   "checked": "2026-12-06T04:11:09.322Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -639,7 +639,7 @@
    "thumb": "https://i.ytimg.com/vi/JUjJyJTP9Gg/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T20:00:09.582Z",
+   "checked": "2026-12-06T04:11:09.643Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -652,7 +652,7 @@
    "thumb": "https://i.ytimg.com/vi/FqAORZ89Uks/hqdefault.jpg",
    "items": 2,
    "note": "",
-   "checked": "2026-12-05T20:00:09.343Z",
+   "checked": "2026-12-06T04:11:09.542Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -665,7 +665,7 @@
    "thumb": "https://i.ytimg.com/vi/h442KkLBHZ0/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:09.608Z",
+   "checked": "2026-12-06T04:11:09.580Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -678,7 +678,7 @@
    "thumb": "https://i.ytimg.com/vi/zuNXVVd6utw/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T20:00:09.400Z",
+   "checked": "2026-12-06T04:11:09.559Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -691,7 +691,7 @@
    "thumb": "https://i.ytimg.com/vi/sW2Z6eEXIbc/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:09.384Z",
+   "checked": "2026-12-06T04:11:09.428Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -704,7 +704,7 @@
    "thumb": "https://i.ytimg.com/vi/EYPSFlwXr3M/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:09.304Z",
+   "checked": "2026-12-06T04:11:09.430Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -717,7 +717,7 @@
    "thumb": "https://i.ytimg.com/vi/6wmq4Pf3lmw/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:09.679Z",
+   "checked": "2026-12-06T04:11:09.702Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -730,7 +730,7 @@
    "thumb": "https://i.ytimg.com/vi/Q-_OkpE6SaA/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T20:00:09.810Z",
+   "checked": "2026-12-06T04:11:09.948Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -743,7 +743,7 @@
    "thumb": "https://i.ytimg.com/vi/AZixCYGl1zA/hqdefault.jpg",
    "items": 13,
    "note": "",
-   "checked": "2026-12-05T20:00:09.874Z",
+   "checked": "2026-12-06T04:11:09.841Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -756,7 +756,7 @@
    "thumb": "https://i.ytimg.com/vi/nMWHJkzJhu4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:09.672Z",
+   "checked": "2026-12-06T04:11:09.701Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -769,7 +769,7 @@
    "thumb": "https://i.ytimg.com/vi/zSAdRGM2FpM/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:09.760Z",
+   "checked": "2026-12-06T04:11:09.922Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -782,7 +782,7 @@
    "thumb": "https://i.ytimg.com/vi/9JgnFfnEZFo/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:09.731Z",
+   "checked": "2026-12-06T04:11:10.033Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -795,7 +795,7 @@
    "thumb": "https://i.ytimg.com/vi/hqduJ_bCC4U/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:09.916Z",
+   "checked": "2026-12-06T04:11:10.100Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -808,7 +808,7 @@
    "thumb": "https://i.ytimg.com/vi/RUT2U6pRMjk/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:09.929Z",
+   "checked": "2026-12-06T04:11:10.096Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -821,7 +821,7 @@
    "thumb": "https://i.ytimg.com/vi/vqKEGwHfB7w/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:10.069Z",
+   "checked": "2026-12-06T04:11:10.423Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -834,7 +834,7 @@
    "thumb": "https://i.ytimg.com/vi/jSRGUSqIUuk/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:09.928Z",
+   "checked": "2026-12-06T04:11:10.101Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -847,7 +847,7 @@
    "thumb": "https://i.ytimg.com/vi/kv1rqf0VLt4/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:10.244Z",
+   "checked": "2026-12-06T04:11:10.264Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -860,7 +860,7 @@
    "thumb": "https://i.ytimg.com/vi/jUBALwy7L0U/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:10.021Z",
+   "checked": "2026-12-06T04:11:10.378Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -873,7 +873,7 @@
    "thumb": "https://i.ytimg.com/vi/omeIbwKSY6s/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:10.300Z",
+   "checked": "2026-12-06T04:11:10.484Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -886,7 +886,7 @@
    "thumb": "https://i.ytimg.com/vi/EpbKwuF7zy0/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:10.290Z",
+   "checked": "2026-12-06T04:11:10.478Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -899,7 +899,7 @@
    "thumb": "https://i.ytimg.com/vi/9JPc-3y6nlA/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:10.516Z",
+   "checked": "2026-12-06T04:11:10.676Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -912,7 +912,7 @@
    "thumb": "https://i.ytimg.com/vi/R323OXQny_4/hqdefault.jpg",
    "items": 9,
    "note": "",
-   "checked": "2026-12-05T20:00:10.392Z",
+   "checked": "2026-12-06T04:11:10.640Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -925,7 +925,7 @@
    "thumb": "https://i.ytimg.com/vi/zZ16qU6V4EE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:10.516Z",
+   "checked": "2026-12-06T04:11:10.606Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -938,7 +938,7 @@
    "thumb": "https://i.ytimg.com/vi/sAZ8QC9aiBw/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T20:00:10.376Z",
+   "checked": "2026-12-06T04:11:10.790Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -951,9 +951,10 @@
    "thumb": "",
    "items": 0,
    "note": "not-found",
-   "checked": "2026-12-05T20:00:10.580Z",
-   "failStreak": 2,
-   "status": "مكسور"
+   "checked": "2026-12-06T04:11:10.868Z",
+   "failStreak": 3,
+   "status": "محتاج بديل",
+   "needsAlternative": true
   },
   {
    "url": "https://www.youtube.com/playlist?list=PLBN9AJj7nyCY",
@@ -964,9 +965,10 @@
    "thumb": "",
    "items": 0,
    "note": "not-found",
-   "checked": "2026-12-05T20:00:10.574Z",
-   "failStreak": 2,
-   "status": "مكسور"
+   "checked": "2026-12-06T04:11:10.861Z",
+   "failStreak": 3,
+   "status": "محتاج بديل",
+   "needsAlternative": true
   },
   {
    "url": "https://www.youtube.com/playlist?list=PL75p_25_USnGdMqfIQEbhZxYAiMdx6WuH",
@@ -977,7 +979,7 @@
    "thumb": "https://i.ytimg.com/vi/KIrDe6TSBHc/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T20:00:10.708Z",
+   "checked": "2026-12-06T04:11:11.062Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -990,7 +992,7 @@
    "thumb": "https://i.ytimg.com/vi/QuzIwTH_o2o/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:10.735Z",
+   "checked": "2026-12-06T04:11:10.975Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1003,7 +1005,7 @@
    "thumb": "https://i.ytimg.com/vi/iXhexJf_r_Y/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:10.978Z",
+   "checked": "2026-12-06T04:11:10.965Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1016,7 +1018,7 @@
    "thumb": "https://i.ytimg.com/vi/rGT-wS9BmiI/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:10.818Z",
+   "checked": "2026-12-06T04:11:11.156Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1029,7 +1031,7 @@
    "thumb": "https://i.ytimg.com/vi/zLu4dA-2XTg/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:11.325Z",
+   "checked": "2026-12-06T04:11:11.421Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1042,7 +1044,7 @@
    "thumb": "https://i.ytimg.com/vi/ukbIb1zu2bQ/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T20:00:11.096Z",
+   "checked": "2026-12-06T04:11:11.307Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1055,7 +1057,7 @@
    "thumb": "https://i.ytimg.com/vi/MmZVupeZUOw/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:11.106Z",
+   "checked": "2026-12-06T04:11:11.529Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1068,7 +1070,7 @@
    "thumb": "https://i.ytimg.com/vi/4Y1IPD8Shrk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:11.177Z",
+   "checked": "2026-12-06T04:11:11.543Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1081,7 +1083,7 @@
    "thumb": "https://i.ytimg.com/vi/CfmyJVFKacA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:11.032Z",
+   "checked": "2026-12-06T04:11:11.227Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1094,7 +1096,7 @@
    "thumb": "https://i.ytimg.com/vi/o5YDhHcB7VU/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:11.024Z",
+   "checked": "2026-12-06T04:11:11.212Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1107,7 +1109,7 @@
    "thumb": "https://i.ytimg.com/vi/wpcvO_QBJzw/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:11.496Z",
+   "checked": "2026-12-06T04:11:11.776Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1120,7 +1122,7 @@
    "thumb": "https://i.ytimg.com/vi/3nPsSnqkIF0/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:11.531Z",
+   "checked": "2026-12-06T04:11:11.718Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1133,7 +1135,7 @@
    "thumb": "https://i.ytimg.com/vi/ARyo5cwoELQ/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:11.387Z",
+   "checked": "2026-12-06T04:11:11.600Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1146,7 +1148,7 @@
    "thumb": "https://i.ytimg.com/vi/8JKK1O7egqI/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:11.369Z",
+   "checked": "2026-12-06T04:11:11.608Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1159,7 +1161,7 @@
    "thumb": "https://i.ytimg.com/vi/3s3aWCK5qLs/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T20:00:11.471Z",
+   "checked": "2026-12-06T04:11:11.782Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1172,7 +1174,7 @@
    "thumb": "https://i.ytimg.com/vi/1kc2t0mJ0xY/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:11.383Z",
+   "checked": "2026-12-06T04:11:11.607Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1185,7 +1187,7 @@
    "thumb": "https://i.ytimg.com/vi/i1cPLwwMH7I/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:11.821Z",
+   "checked": "2026-12-06T04:11:11.941Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1198,7 +1200,7 @@
    "thumb": "https://i.ytimg.com/vi/QNM8EhrZOV0/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:11.735Z",
+   "checked": "2026-12-06T04:11:12.104Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1211,7 +1213,7 @@
    "thumb": "https://i.ytimg.com/vi/BHBaTBaBOTg/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:11.757Z",
+   "checked": "2026-12-06T04:11:11.982Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1224,7 +1226,7 @@
    "thumb": "https://i.ytimg.com/vi/zLu4dA-2XTg/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T20:00:11.727Z",
+   "checked": "2026-12-06T04:11:12.009Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1237,7 +1239,7 @@
    "thumb": "https://i.ytimg.com/vi/Na-rCSkGGIM/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:11.711Z",
+   "checked": "2026-12-06T04:11:12.015Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1250,7 +1252,7 @@
    "thumb": "https://i.ytimg.com/vi/R2eH-omOyqE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:11.722Z",
+   "checked": "2026-12-06T04:11:11.981Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1263,7 +1265,7 @@
    "thumb": "https://i.ytimg.com/vi/-X6TzdQ4gTU/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T20:00:11.919Z",
+   "checked": "2026-12-06T04:11:12.356Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1276,7 +1278,7 @@
    "thumb": "https://i.ytimg.com/vi/0oBGWU0snW8/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:11.863Z",
+   "checked": "2026-12-06T04:11:12.163Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1289,7 +1291,7 @@
    "thumb": "https://i.ytimg.com/vi/RSrMviFnXn4/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:12.070Z",
+   "checked": "2026-12-06T04:11:12.267Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1302,7 +1304,7 @@
    "thumb": "https://i.ytimg.com/vi/jygKq_UgWQs/hqdefault.jpg",
    "items": 13,
    "note": "",
-   "checked": "2026-12-05T20:00:12.166Z",
+   "checked": "2026-12-06T04:11:12.295Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1315,7 +1317,7 @@
    "thumb": "https://i.ytimg.com/vi/U5t2YYFtIzQ/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:11.875Z",
+   "checked": "2026-12-06T04:11:12.171Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1328,7 +1330,7 @@
    "thumb": "https://i.ytimg.com/vi/VKd1j5-c1Q4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:11.874Z",
+   "checked": "2026-12-06T04:11:12.168Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1341,7 +1343,7 @@
    "thumb": "https://i.ytimg.com/vi/fYW2ekiUwOE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:12.394Z",
+   "checked": "2026-12-06T04:11:12.673Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1354,9 +1356,10 @@
    "thumb": "",
    "items": 0,
    "note": "empty-playlist",
-   "checked": "2026-12-05T20:00:12.328Z",
-   "failStreak": 2,
-   "status": "مكسور"
+   "checked": "2026-12-06T04:11:12.610Z",
+   "failStreak": 3,
+   "status": "محتاج بديل",
+   "needsAlternative": true
   },
   {
    "url": "https://www.youtube.com/playlist?list=PL3DPpwERai4AxjABBb9Z_HzsKhOfybB5b",
@@ -1367,7 +1370,7 @@
    "thumb": "https://i.ytimg.com/vi/CSt_WRAoKAE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:12.333Z",
+   "checked": "2026-12-06T04:11:12.594Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1380,7 +1383,7 @@
    "thumb": "https://i.ytimg.com/vi/7o2iyHwDUe8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:12.488Z",
+   "checked": "2026-12-06T04:11:12.583Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1393,7 +1396,7 @@
    "thumb": "https://i.ytimg.com/vi/OZHtNDdVFoc/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:12.309Z",
+   "checked": "2026-12-06T04:11:12.586Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1406,7 +1409,7 @@
    "thumb": "https://i.ytimg.com/vi/t9-DuSm6p5c/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:12.477Z",
+   "checked": "2026-12-06T04:11:12.581Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1419,7 +1422,7 @@
    "thumb": "https://i.ytimg.com/vi/-0bfLzap5wk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:12.724Z",
+   "checked": "2026-12-06T04:11:12.870Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1432,7 +1435,7 @@
    "thumb": "https://i.ytimg.com/vi/87f_M0B0xdc/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:12.624Z",
+   "checked": "2026-12-06T04:11:12.882Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1445,7 +1448,7 @@
    "thumb": "https://i.ytimg.com/vi/0CbkhTWSzlI/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:12.718Z",
+   "checked": "2026-12-06T04:11:12.846Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1458,7 +1461,7 @@
    "thumb": "https://i.ytimg.com/vi/6awyBkEtP44/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:12.628Z",
+   "checked": "2026-12-06T04:11:13.039Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1471,7 +1474,7 @@
    "thumb": "https://i.ytimg.com/vi/y7kbhU30uNU/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:12.542Z",
+   "checked": "2026-12-06T04:11:12.732Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1484,7 +1487,7 @@
    "thumb": "https://i.ytimg.com/vi/iR3oBuwvCHQ/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:12.628Z",
+   "checked": "2026-12-06T04:11:12.915Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1497,7 +1500,7 @@
    "thumb": "https://i.ytimg.com/vi/048d3M2-O5o/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T20:00:12.884Z",
+   "checked": "2026-12-06T04:11:13.180Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1510,7 +1513,7 @@
    "thumb": "https://i.ytimg.com/vi/1PSa2jEgS7k/hqdefault.jpg",
    "items": 6,
    "note": "",
-   "checked": "2026-12-05T20:00:12.827Z",
+   "checked": "2026-12-06T04:11:13.211Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1523,7 +1526,7 @@
    "thumb": "https://i.ytimg.com/vi/5cXA5LYfiDU/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:13.018Z",
+   "checked": "2026-12-06T04:11:13.268Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1536,7 +1539,7 @@
    "thumb": "https://i.ytimg.com/vi/SgK8YDQdkaU/hqdefault.jpg",
    "items": 9,
    "note": "",
-   "checked": "2026-12-05T20:00:12.891Z",
+   "checked": "2026-12-06T04:11:13.183Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1549,7 +1552,7 @@
    "thumb": "https://i.ytimg.com/vi/7PzZh_xqusE/hqdefault.jpg",
    "items": 6,
    "note": "",
-   "checked": "2026-12-05T20:00:12.934Z",
+   "checked": "2026-12-06T04:11:13.166Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1562,7 +1565,7 @@
    "thumb": "https://i.ytimg.com/vi/w0fX7Q6cuEg/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T20:00:12.858Z",
+   "checked": "2026-12-06T04:11:13.317Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1575,7 +1578,7 @@
    "thumb": "https://i.ytimg.com/vi/8X02pmkxzos/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T20:00:13.137Z",
+   "checked": "2026-12-06T04:11:13.632Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1588,7 +1591,7 @@
    "thumb": "https://i.ytimg.com/vi/NoqB7Qybx_g/hqdefault.jpg",
    "items": 9,
    "note": "",
-   "checked": "2026-12-05T20:00:13.254Z",
+   "checked": "2026-12-06T04:11:13.683Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1601,7 +1604,7 @@
    "thumb": "https://i.ytimg.com/vi/cVJVjQeSN0U/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:13.083Z",
+   "checked": "2026-12-06T04:11:13.379Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1614,7 +1617,7 @@
    "thumb": "https://i.ytimg.com/vi/qZ_nak8uSZE/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:13.084Z",
+   "checked": "2026-12-06T04:11:13.381Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1627,7 +1630,7 @@
    "thumb": "https://i.ytimg.com/vi/9aVZI14FI3s/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T20:00:13.146Z",
+   "checked": "2026-12-06T04:11:13.579Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1640,7 +1643,7 @@
    "thumb": "https://i.ytimg.com/vi/PGH0CVHPkRo/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:13.085Z",
+   "checked": "2026-12-06T04:11:13.382Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1653,7 +1656,7 @@
    "thumb": "https://i.ytimg.com/vi/BSJzpaLSRfI/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:13.394Z",
+   "checked": "2026-12-06T04:11:13.910Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1666,7 +1669,7 @@
    "thumb": "https://i.ytimg.com/vi/cSapjicYZsU/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T20:00:13.424Z",
+   "checked": "2026-12-06T04:11:13.816Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1679,7 +1682,7 @@
    "thumb": "https://i.ytimg.com/vi/54g2VBQF5eU/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:13.396Z",
+   "checked": "2026-12-06T04:11:13.903Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1692,7 +1695,7 @@
    "thumb": "https://i.ytimg.com/vi/esWx7CIdfLg/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:13.579Z",
+   "checked": "2026-12-06T04:11:13.915Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1705,7 +1708,7 @@
    "thumb": "https://i.ytimg.com/vi/XbqOUqjlRoI/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:13.489Z",
+   "checked": "2026-12-06T04:11:13.853Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1718,7 +1721,7 @@
    "thumb": "https://i.ytimg.com/vi/aUYsy8ZMCCE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:13.579Z",
+   "checked": "2026-12-06T04:11:14.042Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1731,7 +1734,7 @@
    "thumb": "https://i.ytimg.com/vi/lqnxb6UDIPk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:13.739Z",
+   "checked": "2026-12-06T04:11:14.215Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1744,7 +1747,7 @@
    "thumb": "https://i.ytimg.com/vi/mo9qCQMvfqs/hqdefault.jpg",
    "items": 5,
    "note": "",
-   "checked": "2026-12-05T20:00:13.678Z",
+   "checked": "2026-12-06T04:11:14.279Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1757,7 +1760,7 @@
    "thumb": "https://i.ytimg.com/vi/Te8NJ5yyzNI/hqdefault.jpg",
    "items": 13,
    "note": "",
-   "checked": "2026-12-05T20:00:13.870Z",
+   "checked": "2026-12-06T04:11:14.369Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1770,7 +1773,7 @@
    "thumb": "https://i.ytimg.com/vi/rOIiReDyZIE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:13.766Z",
+   "checked": "2026-12-06T04:11:14.245Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1783,7 +1786,7 @@
    "thumb": "https://i.ytimg.com/vi/9wNPis_JmCQ/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:13.740Z",
+   "checked": "2026-12-06T04:11:14.271Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1796,7 +1799,7 @@
    "thumb": "https://i.ytimg.com/vi/WpEc0L_CDuY/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:13.639Z",
+   "checked": "2026-12-06T04:11:14.107Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1809,7 +1812,7 @@
    "thumb": "https://i.ytimg.com/vi/7xL2Gv3QCfI/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T20:00:14.047Z",
+   "checked": "2026-12-06T04:11:14.715Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1822,7 +1825,7 @@
    "thumb": "https://i.ytimg.com/vi/xRvbjLzoc1o/hqdefault.jpg",
    "items": 9,
    "note": "",
-   "checked": "2026-12-05T20:00:14.040Z",
+   "checked": "2026-12-06T04:11:14.520Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1835,7 +1838,7 @@
    "thumb": "https://i.ytimg.com/vi/F4vjqDJ5yw4/hqdefault.jpg",
    "items": 6,
    "note": "",
-   "checked": "2026-12-05T20:00:13.976Z",
+   "checked": "2026-12-06T04:11:14.553Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1848,7 +1851,7 @@
    "thumb": "https://i.ytimg.com/vi/UGiUE-VfLrU/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T20:00:14.046Z",
+   "checked": "2026-12-06T04:11:14.577Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1861,7 +1864,7 @@
    "thumb": "https://i.ytimg.com/vi/p-XmFT1blkU/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T20:00:14.125Z",
+   "checked": "2026-12-06T04:11:14.561Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1874,7 +1877,7 @@
    "thumb": "https://i.ytimg.com/vi/yh2Kvkjad2k/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:14.019Z",
+   "checked": "2026-12-06T04:11:14.561Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1887,7 +1890,7 @@
    "thumb": "https://i.ytimg.com/vi/j3zgSVB--hY/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T20:00:14.339Z",
+   "checked": "2026-12-06T04:11:15.054Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1900,7 +1903,7 @@
    "thumb": "https://i.ytimg.com/vi/B-6rnsHqADA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:14.173Z",
+   "checked": "2026-12-06T04:11:14.779Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1913,7 +1916,7 @@
    "thumb": "https://i.ytimg.com/vi/Zz79bHVGr6w/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:14.270Z",
+   "checked": "2026-12-06T04:11:14.959Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1926,7 +1929,7 @@
    "thumb": "https://i.ytimg.com/vi/YQA9ix1yNUs/hqdefault.jpg",
    "items": 9,
    "note": "",
-   "checked": "2026-12-05T20:00:14.261Z",
+   "checked": "2026-12-06T04:11:15.037Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1939,7 +1942,7 @@
    "thumb": "https://i.ytimg.com/vi/Js70YXwH2wE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:14.377Z",
+   "checked": "2026-12-06T04:11:14.917Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1952,7 +1955,7 @@
    "thumb": "https://i.ytimg.com/vi/3pnnoEq_PNQ/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:14.370Z",
+   "checked": "2026-12-06T04:11:14.964Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1965,7 +1968,7 @@
    "thumb": "https://i.ytimg.com/vi/R98hG5P-B_0/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:14.429Z",
+   "checked": "2026-12-06T04:11:15.112Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1978,7 +1981,7 @@
    "thumb": "https://i.ytimg.com/vi/wQbbkEq8nZA/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:14.547Z",
+   "checked": "2026-12-06T04:11:15.229Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -1991,7 +1994,7 @@
    "thumb": "https://i.ytimg.com/vi/vRegR8siKxo/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:14.560Z",
+   "checked": "2026-12-06T04:11:15.301Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2004,7 +2007,7 @@
    "thumb": "https://i.ytimg.com/vi/yU5cV9gr8YA/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:14.551Z",
+   "checked": "2026-12-06T04:11:15.229Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2017,7 +2020,7 @@
    "thumb": "https://i.ytimg.com/vi/_H2IypxyVbU/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T20:00:14.589Z",
+   "checked": "2026-12-06T04:11:15.267Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2030,7 +2033,7 @@
    "thumb": "https://i.ytimg.com/vi/ifr-vCoLugI/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:14.556Z",
+   "checked": "2026-12-06T04:11:15.329Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2043,7 +2046,7 @@
    "thumb": "https://i.ytimg.com/vi/1COsS1TH7tk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:14.789Z",
+   "checked": "2026-12-06T04:11:15.545Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2056,7 +2059,7 @@
    "thumb": "https://i.ytimg.com/vi/tF9l5xGJa1U/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:14.769Z",
+   "checked": "2026-12-06T04:11:15.567Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2069,7 +2072,7 @@
    "thumb": "https://i.ytimg.com/vi/KvYmJ_pCbVU/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:14.813Z",
+   "checked": "2026-12-06T04:11:15.549Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2082,7 +2085,7 @@
    "thumb": "https://i.ytimg.com/vi/VtpO43VEJ60/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T20:00:14.900Z",
+   "checked": "2026-12-06T04:11:15.493Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2095,7 +2098,7 @@
    "thumb": "https://i.ytimg.com/vi/-hmPiqQ-wfk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:14.893Z",
+   "checked": "2026-12-06T04:11:15.648Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2108,7 +2111,7 @@
    "thumb": "https://i.ytimg.com/vi/mxl303DR0G8/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:14.647Z",
+   "checked": "2026-12-06T04:11:15.400Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2121,7 +2124,7 @@
    "thumb": "https://i.ytimg.com/vi/ScQHM4UnymA/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.084Z",
+   "checked": "2026-12-06T04:11:16.066Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2134,7 +2137,7 @@
    "thumb": "https://i.ytimg.com/vi/6X3FPI2FzEg/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.056Z",
+   "checked": "2026-12-06T04:11:15.866Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2147,7 +2150,7 @@
    "thumb": "https://i.ytimg.com/vi/Vh1GJldSBbA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:14.964Z",
+   "checked": "2026-12-06T04:11:15.713Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2160,7 +2163,7 @@
    "thumb": "https://i.ytimg.com/vi/lRD56OitG1I/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.073Z",
+   "checked": "2026-12-06T04:11:15.886Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2173,7 +2176,7 @@
    "thumb": "https://i.ytimg.com/vi/s-1fgzbLZR4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:14.960Z",
+   "checked": "2026-12-06T04:11:15.713Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2186,7 +2189,7 @@
    "thumb": "https://i.ytimg.com/vi/XLrVOp4Cdjw/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T20:00:15.032Z",
+   "checked": "2026-12-06T04:11:15.947Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2199,7 +2202,7 @@
    "thumb": "https://i.ytimg.com/vi/Q2qLkmvCRrs/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.248Z",
+   "checked": "2026-12-06T04:11:16.267Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2212,7 +2215,7 @@
    "thumb": "https://i.ytimg.com/vi/yFsmfm3Qu0I/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:15.138Z",
+   "checked": "2026-12-06T04:11:16.132Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2225,7 +2228,7 @@
    "thumb": "https://i.ytimg.com/vi/VZ8NTx90hUU/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T20:00:15.282Z",
+   "checked": "2026-12-06T04:11:16.253Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2238,7 +2241,7 @@
    "thumb": "https://i.ytimg.com/vi/fnjsZ_d1OKQ/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:15.125Z",
+   "checked": "2026-12-06T04:11:16.123Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2251,7 +2254,7 @@
    "thumb": "https://i.ytimg.com/vi/1z2VJT9RcYU/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.228Z",
+   "checked": "2026-12-06T04:11:16.320Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2264,7 +2267,7 @@
    "thumb": "https://i.ytimg.com/vi/j0e_Y_vbE3Q/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.265Z",
+   "checked": "2026-12-06T04:11:16.427Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2277,7 +2280,7 @@
    "thumb": "https://i.ytimg.com/vi/Y3PoXfE711c/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:15.342Z",
+   "checked": "2026-12-06T04:11:16.488Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2290,7 +2293,7 @@
    "thumb": "https://i.ytimg.com/vi/XvW4kdP8H0c/hqdefault.jpg",
    "items": 13,
    "note": "",
-   "checked": "2026-12-05T20:00:15.460Z",
+   "checked": "2026-12-06T04:11:16.640Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2303,7 +2306,7 @@
    "thumb": "https://i.ytimg.com/vi/MU35UEtrd7Q/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.450Z",
+   "checked": "2026-12-06T04:11:16.661Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2316,7 +2319,7 @@
    "thumb": "https://i.ytimg.com/vi/ZZz-OArJK0I/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.475Z",
+   "checked": "2026-12-06T04:11:16.648Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2329,7 +2332,7 @@
    "thumb": "https://i.ytimg.com/vi/Nt7ot2chTe0/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.487Z",
+   "checked": "2026-12-06T04:11:16.613Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2342,7 +2345,7 @@
    "thumb": "https://i.ytimg.com/vi/Q1xuT1-HY50/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T20:00:15.492Z",
+   "checked": "2026-12-06T04:11:16.605Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2355,7 +2358,7 @@
    "thumb": "https://i.ytimg.com/vi/u0nUeuAHd20/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.680Z",
+   "checked": "2026-12-06T04:11:16.934Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2368,7 +2371,7 @@
    "thumb": "https://i.ytimg.com/vi/YYP3R0fH1Wg/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T20:00:15.646Z",
+   "checked": "2026-12-06T04:11:16.954Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2381,7 +2384,7 @@
    "thumb": "https://i.ytimg.com/vi/JmQidfzXLZM/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T20:00:15.702Z",
+   "checked": "2026-12-06T04:11:16.883Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2394,7 +2397,7 @@
    "thumb": "https://i.ytimg.com/vi/dgbp3cRHay4/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T20:00:15.641Z",
+   "checked": "2026-12-06T04:11:16.850Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2407,7 +2410,7 @@
    "thumb": "https://i.ytimg.com/vi/k1TqrMLeYhs/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.681Z",
+   "checked": "2026-12-06T04:11:16.896Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2420,7 +2423,7 @@
    "thumb": "https://i.ytimg.com/vi/I8iI5l-Nl8I/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.681Z",
+   "checked": "2026-12-06T04:11:16.918Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2433,7 +2436,7 @@
    "thumb": "https://i.ytimg.com/vi/GhoACbemWdo/hqdefault.jpg",
    "items": 7,
    "note": "",
-   "checked": "2026-12-05T20:00:15.943Z",
+   "checked": "2026-12-06T04:11:17.141Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2446,7 +2449,7 @@
    "thumb": "https://i.ytimg.com/vi/noIHIdCE0Yc/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:15.906Z",
+   "checked": "2026-12-06T04:11:17.182Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2459,7 +2462,7 @@
    "thumb": "https://i.ytimg.com/vi/IYZ0cGin5zI/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T20:00:15.846Z",
+   "checked": "2026-12-06T04:11:17.184Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2472,7 +2475,7 @@
    "thumb": "https://i.ytimg.com/vi/v3RmCly5Pdg/hqdefault.jpg",
    "items": 6,
    "note": "",
-   "checked": "2026-12-05T20:00:15.923Z",
+   "checked": "2026-12-06T04:11:17.098Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2485,7 +2488,7 @@
    "thumb": "https://i.ytimg.com/vi/PqUb01XDgEU/hqdefault.jpg",
    "items": 9,
    "note": "",
-   "checked": "2026-12-05T20:00:16.085Z",
+   "checked": "2026-12-06T04:11:17.107Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2498,7 +2501,7 @@
    "thumb": "https://i.ytimg.com/vi/Er_xAPCmwUk/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T20:00:15.912Z",
+   "checked": "2026-12-06T04:11:17.169Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2511,7 +2514,7 @@
    "thumb": "https://i.ytimg.com/vi/PJy5n_2lFAY/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:16.173Z",
+   "checked": "2026-12-06T04:11:17.247Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2524,7 +2527,7 @@
    "thumb": "https://i.ytimg.com/vi/e8-nFmzl7Cs/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:16.271Z",
+   "checked": "2026-12-06T04:11:17.402Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2537,7 +2540,7 @@
    "thumb": "https://i.ytimg.com/vi/iDUPmu5Jdb4/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:16.366Z",
+   "checked": "2026-12-06T04:11:17.386Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2550,7 +2553,7 @@
    "thumb": "https://i.ytimg.com/vi/6Julap_gH6w/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T20:00:16.236Z",
+   "checked": "2026-12-06T04:11:17.477Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2563,7 +2566,7 @@
    "thumb": "https://i.ytimg.com/vi/3exAIe1eO0s/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:16.436Z",
+   "checked": "2026-12-06T04:11:17.389Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2576,7 +2579,7 @@
    "thumb": "https://i.ytimg.com/vi/3yKTsMOHtW4/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:16.339Z",
+   "checked": "2026-12-06T04:11:17.533Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2589,7 +2592,7 @@
    "thumb": "https://i.ytimg.com/vi/aTYWoohyo6U/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:16.627Z",
+   "checked": "2026-12-06T04:11:17.744Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2602,7 +2605,7 @@
    "thumb": "https://i.ytimg.com/vi/3b4joE4laOk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:16.619Z",
+   "checked": "2026-12-06T04:11:17.740Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2615,7 +2618,7 @@
    "thumb": "https://i.ytimg.com/vi/8xeogYs6aH4/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T20:00:16.643Z",
+   "checked": "2026-12-06T04:11:17.817Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2628,7 +2631,7 @@
    "thumb": "https://i.ytimg.com/vi/QV_pq727Ijc/hqdefault.jpg",
    "items": 13,
    "note": "",
-   "checked": "2026-12-05T20:00:16.599Z",
+   "checked": "2026-12-06T04:11:17.730Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2641,7 +2644,7 @@
    "thumb": "https://i.ytimg.com/vi/7lRjm7uqB5M/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T20:00:16.809Z",
+   "checked": "2026-12-06T04:11:17.789Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2654,7 +2657,7 @@
    "thumb": "https://i.ytimg.com/vi/VqYZQQsbWco/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:16.524Z",
+   "checked": "2026-12-06T04:11:17.594Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2667,7 +2670,7 @@
    "thumb": "https://i.ytimg.com/vi/drfGr30QG94/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T20:00:16.939Z",
+   "checked": "2026-12-06T04:11:18.028Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2680,7 +2683,7 @@
    "thumb": "https://i.ytimg.com/vi/GTN2jIZQQgw/hqdefault.jpg",
    "items": 1,
    "note": "",
-   "checked": "2026-12-05T20:00:16.971Z",
+   "checked": "2026-12-06T04:11:18.179Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2693,7 +2696,7 @@
    "thumb": "https://i.ytimg.com/vi/VoEbPvb_-h4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:16.896Z",
+   "checked": "2026-12-06T04:11:17.875Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2706,7 +2709,7 @@
    "thumb": "https://i.ytimg.com/vi/43SSB6OaIAI/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:16.862Z",
+   "checked": "2026-12-06T04:11:17.880Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2719,7 +2722,7 @@
    "thumb": "https://i.ytimg.com/vi/T83SNX4dQzY/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:16.929Z",
+   "checked": "2026-12-06T04:11:17.879Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2732,7 +2735,7 @@
    "thumb": "https://i.ytimg.com/vi/JX3vldSrndk/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:16.866Z",
+   "checked": "2026-12-06T04:11:17.879Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2745,7 +2748,7 @@
    "thumb": "https://i.ytimg.com/vi/FTYC9DDuYXA/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:17.132Z",
+   "checked": "2026-12-06T04:11:18.492Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2758,7 +2761,7 @@
    "thumb": "https://i.ytimg.com/vi/xXoYK6NA59k/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.003Z",
+   "checked": "2026-12-06T04:11:18.248Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2771,7 +2774,7 @@
    "thumb": "https://i.ytimg.com/vi/m1f6c62RaLA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.038Z",
+   "checked": "2026-12-06T04:11:18.242Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2784,7 +2787,7 @@
    "thumb": "https://i.ytimg.com/vi/sGSbdi_7VhA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.026Z",
+   "checked": "2026-12-06T04:11:18.241Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2797,7 +2800,7 @@
    "thumb": "https://i.ytimg.com/vi/ebt54Smzb8c/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T20:00:17.211Z",
+   "checked": "2026-12-06T04:11:18.412Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2810,7 +2813,7 @@
    "thumb": "https://i.ytimg.com/vi/b-DMJSNCOjg/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.020Z",
+   "checked": "2026-12-06T04:11:18.245Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2823,7 +2826,7 @@
    "thumb": "https://i.ytimg.com/vi/__tSWhHQ7So/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.265Z",
+   "checked": "2026-12-06T04:11:18.560Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2836,7 +2839,7 @@
    "thumb": "https://i.ytimg.com/vi/1FGlXMJrLCo/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T20:00:17.371Z",
+   "checked": "2026-12-06T04:11:18.779Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2849,7 +2852,7 @@
    "thumb": "https://i.ytimg.com/vi/F6740Tnhk5A/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.261Z",
+   "checked": "2026-12-06T04:11:18.553Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2862,7 +2865,7 @@
    "thumb": "https://i.ytimg.com/vi/4YLp5T--bTM/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.288Z",
+   "checked": "2026-12-06T04:11:18.553Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2875,7 +2878,7 @@
    "thumb": "https://i.ytimg.com/vi/uBVa6OzNv5w/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.293Z",
+   "checked": "2026-12-06T04:11:18.539Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2888,7 +2891,7 @@
    "thumb": "https://i.ytimg.com/vi/FG8WWNjkhio/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.373Z",
+   "checked": "2026-12-06T04:11:18.560Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2901,7 +2904,7 @@
    "thumb": "https://i.ytimg.com/vi/DHiupjN9DwM/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.444Z",
+   "checked": "2026-12-06T04:11:18.836Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2914,7 +2917,7 @@
    "thumb": "https://i.ytimg.com/vi/UOpRAP1J324/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.419Z",
+   "checked": "2026-12-06T04:11:18.855Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2927,7 +2930,7 @@
    "thumb": "https://i.ytimg.com/vi/dOYNS1HlkTw/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.462Z",
+   "checked": "2026-12-06T04:11:18.838Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2940,7 +2943,7 @@
    "thumb": "https://i.ytimg.com/vi/lezqFX1RKBE/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:17.584Z",
+   "checked": "2026-12-06T04:11:18.935Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2953,7 +2956,7 @@
    "thumb": "https://i.ytimg.com/vi/-NgnMA8g3Q4/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.432Z",
+   "checked": "2026-12-06T04:11:18.848Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2966,7 +2969,7 @@
    "thumb": "https://i.ytimg.com/vi/Bzw2ZyyDYYI/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T20:00:17.667Z",
+   "checked": "2026-12-06T04:11:18.952Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2979,7 +2982,7 @@
    "thumb": "https://i.ytimg.com/vi/0IfplMZ_vVE/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T20:00:17.855Z",
+   "checked": "2026-12-06T04:11:19.169Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -2992,7 +2995,7 @@
    "thumb": "https://i.ytimg.com/vi/85izfK4CiP8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:17.902Z",
+   "checked": "2026-12-06T04:11:19.221Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3005,7 +3008,7 @@
    "thumb": "https://i.ytimg.com/vi/HJxeop-aZ_o/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.732Z",
+   "checked": "2026-12-06T04:11:19.003Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3018,7 +3021,7 @@
    "thumb": "https://i.ytimg.com/vi/UTgNHgQ0Ddw/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.723Z",
+   "checked": "2026-12-06T04:11:19.014Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3031,7 +3034,7 @@
    "thumb": "https://i.ytimg.com/vi/cVb4FY1QQng/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:17.770Z",
+   "checked": "2026-12-06T04:11:19.013Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3044,7 +3047,7 @@
    "thumb": "https://i.ytimg.com/vi/yykpfKe8RWY/hqdefault.jpg",
    "items": 14,
    "note": "",
-   "checked": "2026-12-05T20:00:17.887Z",
+   "checked": "2026-12-06T04:11:19.365Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3057,7 +3060,7 @@
    "thumb": "https://i.ytimg.com/vi/vyXahlrPi7Y/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:18.110Z",
+   "checked": "2026-12-06T04:11:19.656Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3070,7 +3073,7 @@
    "thumb": "https://i.ytimg.com/vi/NveIeeYCjco/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:18.077Z",
+   "checked": "2026-12-06T04:11:19.624Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3083,7 +3086,7 @@
    "thumb": "https://i.ytimg.com/vi/u0OqTgxSLoU/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:18.065Z",
+   "checked": "2026-12-06T04:11:19.671Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3096,7 +3099,7 @@
    "thumb": "https://i.ytimg.com/vi/xuk1v7Tn-6A/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:18.079Z",
+   "checked": "2026-12-06T04:11:19.574Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3109,7 +3112,7 @@
    "thumb": "https://i.ytimg.com/vi/WnbUEPbB97U/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:18.096Z",
+   "checked": "2026-12-06T04:11:19.576Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3122,7 +3125,7 @@
    "thumb": "https://i.ytimg.com/vi/lAYukXb1QI4/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:18.086Z",
+   "checked": "2026-12-06T04:11:19.574Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3135,7 +3138,7 @@
    "thumb": "https://i.ytimg.com/vi/DcZUiJfGevw/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T20:00:18.235Z",
+   "checked": "2026-12-06T04:11:19.898Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3148,7 +3151,7 @@
    "thumb": "https://i.ytimg.com/vi/7gEgMu4bgI4/hqdefault.jpg",
    "items": 10,
    "note": "",
-   "checked": "2026-12-05T20:00:18.241Z",
+   "checked": "2026-12-06T04:11:19.944Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3161,7 +3164,7 @@
    "thumb": "https://i.ytimg.com/vi/9oPqGKvIkkQ/hqdefault.jpg",
    "items": 13,
    "note": "",
-   "checked": "2026-12-05T20:00:18.265Z",
+   "checked": "2026-12-06T04:11:19.869Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3174,7 +3177,7 @@
    "thumb": "https://i.ytimg.com/vi/0K7t78IM3Nk/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:18.353Z",
+   "checked": "2026-12-06T04:11:19.921Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3187,7 +3190,7 @@
    "thumb": "https://i.ytimg.com/vi/OuJ7Hm2sOws/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:18.150Z",
+   "checked": "2026-12-06T04:11:19.711Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3200,7 +3203,7 @@
    "thumb": "https://i.ytimg.com/vi/0PrgZ5YwVHA/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:18.177Z",
+   "checked": "2026-12-06T04:11:19.734Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3213,7 +3216,7 @@
    "thumb": "https://i.ytimg.com/vi/3qINdWOLE_Q/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:18.495Z",
+   "checked": "2026-12-06T04:11:20.202Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3226,7 +3229,7 @@
    "thumb": "https://i.ytimg.com/vi/wIry_5pzyog/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:18.602Z",
+   "checked": "2026-12-06T04:11:20.209Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3239,7 +3242,7 @@
    "thumb": "https://i.ytimg.com/vi/uaBV5SNPd00/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:18.421Z",
+   "checked": "2026-12-06T04:11:19.999Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3252,7 +3255,7 @@
    "thumb": "https://i.ytimg.com/vi/yucNYUy0LK8/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:18.415Z",
+   "checked": "2026-12-06T04:11:19.999Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3265,7 +3268,7 @@
    "thumb": "https://i.ytimg.com/vi/PhpLkkOllEw/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:18.534Z",
+   "checked": "2026-12-06T04:11:20.214Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3278,7 +3281,7 @@
    "thumb": "https://i.ytimg.com/vi/R_fe6QlfESY/hqdefault.jpg",
    "items": 4,
    "note": "",
-   "checked": "2026-12-05T20:00:18.465Z",
+   "checked": "2026-12-06T04:11:20.095Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3291,7 +3294,7 @@
    "thumb": "https://i.ytimg.com/vi/lZXxBOD8yuY/hqdefault.jpg",
    "items": 0,
    "note": "",
-   "checked": "2026-12-05T20:00:18.651Z",
+   "checked": "2026-12-06T04:11:20.276Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3304,7 +3307,7 @@
    "thumb": "https://i.ytimg.com/vi/yRQosKaUDHA/hqdefault.jpg",
    "items": 8,
    "note": "",
-   "checked": "2026-12-05T20:00:18.758Z",
+   "checked": "2026-12-06T04:11:20.446Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3317,7 +3320,7 @@
    "thumb": "https://i.ytimg.com/vi/Ylo6x8OHqSc/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:20.246Z",
+   "checked": "2026-12-06T04:11:20.396Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3330,7 +3333,7 @@
    "thumb": "https://i.ytimg.com/vi/MAxDkUdzZg8/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:18.802Z",
+   "checked": "2026-12-06T04:11:20.574Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3343,7 +3346,7 @@
    "thumb": "https://i.ytimg.com/vi/UNDodSKIbIk/hqdefault.jpg",
    "items": 11,
    "note": "",
-   "checked": "2026-12-05T20:00:18.930Z",
+   "checked": "2026-12-06T04:11:20.549Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3356,7 +3359,7 @@
    "thumb": "https://i.ytimg.com/vi/6O0OmctNh7w/hqdefault.jpg",
    "items": 12,
    "note": "",
-   "checked": "2026-12-05T20:00:18.769Z",
+   "checked": "2026-12-06T04:11:20.446Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3369,7 +3372,7 @@
    "thumb": "https://i.ytimg.com/vi/r0OB_UxLS9k/hqdefault.jpg",
    "items": 5,
    "note": "",
-   "checked": "2026-12-05T20:00:20.379Z",
+   "checked": "2026-12-06T04:11:20.756Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3382,7 +3385,7 @@
    "thumb": "https://i.ytimg.com/vi/Tpl5IE9wgrM/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:20.544Z",
+   "checked": "2026-12-06T04:11:20.838Z",
    "failStreak": 0,
    "status": "شغال"
   },
@@ -3392,10 +3395,10 @@
    "ok": true,
    "code": 200,
    "title": "ملخص دروس الجغرافيا للسنة الاولى 1 ثانوي الفصل الاول 2026 علمي اداب",
-   "thumb": "https://i.ytimg.com/vi/z-47MO8FE5A/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/nP3b7zI6sl0/hqdefault.jpg",
    "items": 15,
    "note": "",
-   "checked": "2026-12-05T20:00:20.961Z",
+   "checked": "2026-12-06T04:11:20.789Z",
    "failStreak": 0,
    "status": "شغال"
   }
