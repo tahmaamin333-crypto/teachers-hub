@@ -338,23 +338,25 @@ function schoolInfo(s){
   const coords = (s.lon&&s.lat)
     ? `خط العرض (Y): <span dir="ltr">${s.lat}</span> · خط الطول (X): <span dir="ltr">${s.lon}</span><br><a href="${mapUrl(s)}" target="_blank" rel="noopener">📍 افتح الموقع على الخريطة</a>`
     : "";
+  const sameBoth = !!(s.principal && s.crisis && nrm(s.principal)===nrm(s.crisis) && s.phone && s.phone===s.cphone);
   const rows=[
     ["العنوان", s.address?esc(s.address):""],
     ["القرية / المنطقة", s.village?esc(s.village):""],
     ["المرحلة", s.stage?esc(s.stage):""],
     ["النوعية", s.type?esc(s.type):""],
     ["كود المدرسة", s.code?`<span dir="ltr">${esc(s.code)}</span>`:""],
-    ["مدير المدرسة", s.principal?esc(s.principal):""],
-    ["تليفون المدير (واتساب)", telCell(s.phone)],
-    ["مسؤول الأزمات", s.crisis?esc(s.crisis):""],
-    ["تليفون مسؤول الأزمات (واتساب)", telCell(s.cphone)],
+    ["👤 مدير المدرسة — الاسم", s.principal?esc(s.principal):""],
+    ["📞 مدير المدرسة — واتساب", telCell(s.phone)],
+    ["🆘 مسؤول الأزمات — الاسم", s.crisis?esc(s.crisis):""],
+    ["📞 مسؤول الأزمات — واتساب", telCell(s.cphone)],
     ["الإحداثيات", coords]
   ];
-  return `<div class="box"><b>🏫 بيانات المدرسة</b><table class="tbl"><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]||"<span class='muted'>تُضاف قريبا</span>"}</td></tr>`).join("")}</tbody></table></div>`;
+  const note = sameBoth ? `<p class="muted" style="margin-top:8px">ℹ️ في شيت المدارس نفس الاسم ونفس الرقم مكتوبين في خانتَي المدير ومسؤول الأزمات للمدرسة دي، عشان كده الخانتين متطابقتين.</p>` : "";
+  return `<div class="box"><b>🏫 بيانات المدرسة</b><table class="tbl"><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]||"<span class='muted'>تُضاف قريبا</span>"}</td></tr>`).join("")}</tbody></table>${note}</div>`;
 }
 function publicSchool(s, role){
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / <a href="#/role/${role==="student"?"student":"parent"}">اختيار المدرسة</a> / ${esc(s.name)}</p>
-  <h2>${esc(s.name)}</h2>${schoolInfo(s)}
+  <h2>${esc(s.name)}${s.type?` <span class="tag">${esc(s.type)}</span>`:""}</h2>${schoolInfo(s)}
   ${(s.lon&&s.lat)?`<div class="box"><b>🗺️ موقع المدرسة على الخريطة</b><iframe title="خريطة موقع المدرسة" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=${s.lon-0.004}%2C${s.lat-0.003}%2C${s.lon+0.004}%2C${s.lat+0.003}&amp;layer=mapnik&amp;marker=${s.lat}%2C${s.lon}" style="width:100%;height:320px;border:0;border-radius:12px;margin-top:8px"></iframe></div>`:""}
   <div class="grid">
    ${role==="parent"?`<a class="tile" href="#/complaint/${s.id}"><div class="ic">✉️</div><b>رسالة أو شكوى</b><small>تحصل على رقم متابعة</small></a>`:""}
@@ -372,7 +374,7 @@ function school(id, role){
     return publicSchool(s,"student");
   }
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / <a href="#/role/${role}">اختيار المدرسة</a> / ${s.name}</p>
-  <h2>${s.name}</h2><span class="tag">أدوات المدرسة والمعلمين</span> ${schoolInfo(s)}
+  <h2>${s.name}${s.type?` <span class="tag">${esc(s.type)}</span>`:""}</h2><span class="tag">أدوات المدرسة والمعلمين</span> ${schoolInfo(s)}
   <div class="grid" style="margin-top:16px">
    <div class="box"><b>📋 زيارات المتابعة</b><p>سجل زيارات المتابعة لهذه المدرسة.</p>${btn("visit_log","تسجيل زيارة")}</div>
    <div class="box"><b>💼 التوجيه المالي</b><p>زيارات وملاحظات التوجيه المالي.</p>${btn("finance_visit","تسجيل زيارة")}</div>
@@ -500,9 +502,9 @@ function waLink(p){ const d=String(p||"").replace(/\D/g,""); if(d.length!==11) r
 function dirCard(s){
   const ph = telCell(s.phone), cr = telCell(s.cphone);
   return `<div class="box dcard">
-   <div class="dhead"><b>${esc(s.name)}</b><span class="tag">${esc(s.stage)}</span></div>
+   <div class="dhead"><b>${esc(s.name)}</b><span class="tag">${esc(s.stage)}</span>${s.type?`<span class="tag">${esc(s.type)}</span>`:""}</div>
    <p class="muted">${esc(s.type)||"—"}${s.code?` · كود المدرسة: <span dir="ltr">${esc(s.code)}</span>`:""}</p>
-   <p>👤 المدير: ${s.principal?esc(s.principal):"—"}</p>
+   <p>👤 مدير المدرسة: ${s.principal?esc(s.principal):"—"}</p>
    <p>📞 ${ph||"—"}</p>
    <p>🆘 مسؤول الأزمات: ${s.crisis?esc(s.crisis):"—"}${cr?" · "+cr:""}</p>
    <p>${mapUrl(s)?`📍 <a href="${mapUrl(s)}" target="_blank" rel="noopener">الموقع على الخريطة</a>`:"<span class='muted'>الإحداثيات غير متاحة</span>"}</p>
