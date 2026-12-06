@@ -5,6 +5,10 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -24,5 +28,15 @@ jobs:
             echo "مفيش تغيير في حالة الروابط"
           else
             git commit -m "فحص روابط الطلاب اليومي"
-            git push
+            if [ "$(git rev-parse --abbrev-ref HEAD)" = "HEAD" ]; then
+              echo "تشغيل تجريبي على برانش: ماتمش الرفع"
+            else
+              ok=0
+              for i in 1 2 3; do
+                git pull --rebase --autostash origin main || { git rebase --abort 2>/dev/null || true; }
+                if git push; then ok=1; break; fi
+                sleep 5
+              done
+              [ "$ok" = "1" ] || { echo "فشل الرفع بعد 3 محاولات"; exit 1; }
+            fi
           fi
