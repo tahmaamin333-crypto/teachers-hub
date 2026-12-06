@@ -7,6 +7,10 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -29,7 +33,8 @@ jobs:
             git config user.email "actions@users.noreply.github.com"
             git add free-courses.json
             git commit -m "chore: تحديث الدورات المجانية"
-            git push
+            git pull --rebase --autostash origin main || true
+            git push || (sleep 5 && git pull --rebase --autostash origin main && git push)
           else
             echo "no change"
           fi
