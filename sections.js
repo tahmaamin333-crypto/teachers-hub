@@ -45,7 +45,7 @@ window.SECTIONS = [
    وقتها التحقق بيتم في مكان مقفول (Apps Script) وبيرجّع نعم/لا بس. */
 window.AUTH = {
   staffVerify: {
-    enabled: false,          // ← تتغيّر لـ true بعد تجهيز شيت العاملين + تفعيل verifyStaff
+    enabled: true,          // ← تتغيّر لـ true بعد تجهيز شيت العاملين + تفعيل verifyStaff
     action: "verifyStaff",
     minIdLength: 14
   }
