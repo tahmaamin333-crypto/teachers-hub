@@ -325,13 +325,37 @@ function teachers(){
   ${coordForm("معلم")}</div>`;
   wireCoord("معلم"); wireCoordSearch();
 }
+function telCell(p){
+  const d=String(p||"").replace(/\D/g,"");
+  if(!(d.length===11 && ["010","011","012","015"].indexOf(d.slice(0,3))>=0)) return "";
+  return `<a href="tel:${d}" dir="ltr">${d}</a> · <a href="https://wa.me/2${d}" target="_blank" rel="noopener">واتساب</a>`;
+}
+function mapUrl(s){
+  if(!s.lon||!s.lat) return "";
+  return `https://www.openstreetmap.org/?mlat=${s.lat}&mlon=${s.lon}#map=17/${s.lat}/${s.lon}`;
+}
 function schoolInfo(s){
-  const rows=[["العنوان",s.address],["مدير المدرسة",s.principal],["هاتف المدرسة",s.phone],["القرية / المنطقة",s.village],["المرحلة",s.stage]];
-  return `<div class="box"><b>🏫 بيانات المدرسة</b><table class="tbl"><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]?esc(r[1]):"<span class='muted'>تُضاف قريبا</span>"}</td></tr>`).join("")}</tbody></table></div>`;
+  const coords = (s.lon&&s.lat)
+    ? `خط العرض (Y): <span dir="ltr">${s.lat}</span> · خط الطول (X): <span dir="ltr">${s.lon}</span><br><a href="${mapUrl(s)}" target="_blank" rel="noopener">📍 افتح الموقع على الخريطة</a>`
+    : "";
+  const rows=[
+    ["العنوان", s.address?esc(s.address):""],
+    ["القرية / المنطقة", s.village?esc(s.village):""],
+    ["المرحلة", s.stage?esc(s.stage):""],
+    ["النوعية", s.type?esc(s.type):""],
+    ["كود المدرسة", s.code?`<span dir="ltr">${esc(s.code)}</span>`:""],
+    ["مدير المدرسة", s.principal?esc(s.principal):""],
+    ["تليفون المدير (واتساب)", telCell(s.phone)],
+    ["مسؤول الأزمات", s.crisis?esc(s.crisis):""],
+    ["تليفون مسؤول الأزمات (واتساب)", telCell(s.cphone)],
+    ["الإحداثيات", coords]
+  ];
+  return `<div class="box"><b>🏫 بيانات المدرسة</b><table class="tbl"><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]||"<span class='muted'>تُضاف قريبا</span>"}</td></tr>`).join("")}</tbody></table></div>`;
 }
 function publicSchool(s, role){
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / <a href="#/role/${role==="student"?"student":"parent"}">اختيار المدرسة</a> / ${esc(s.name)}</p>
   <h2>${esc(s.name)}</h2>${schoolInfo(s)}
+  ${(s.lon&&s.lat)?`<div class="box"><b>🗺️ موقع المدرسة على الخريطة</b><iframe title="خريطة موقع المدرسة" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=${s.lon-0.004}%2C${s.lat-0.003}%2C${s.lon+0.004}%2C${s.lat+0.003}&amp;layer=mapnik&amp;marker=${s.lat}%2C${s.lon}" style="width:100%;height:320px;border:0;border-radius:12px;margin-top:8px"></iframe></div>`:""}
   <div class="grid">
    ${role==="parent"?`<a class="tile" href="#/complaint/${s.id}"><div class="ic">✉️</div><b>رسالة أو شكوى</b><small>تحصل على رقم متابعة</small></a>`:""}
    <a class="tile" href="#/track"><div class="ic">🔎</div><b>متابعة شكوى</b><small>برقم المتابعة</small></a>
@@ -469,30 +493,29 @@ async function freePage(){
 let DIR=null;
 async function dirList(){
   if(DIR) return DIR;
-  try{
-    const r = await fetch("schools-directory.json?v="+Math.floor(Date.now()/600000),{cache:"default"});
-    DIR = await r.json();
-  }catch(e){ DIR = []; }
+  DIR = schools;   /* schools.json هو المصدر الوحيد لبيانات المدارس */
   return DIR;
 }
 function waLink(p){ const d=String(p||"").replace(/\D/g,""); if(d.length!==11) return ""; return "https://wa.me/2"+d; }
 function dirCard(s){
-  const ph = String(s.phone||"");
-  const ok = ph.length===11 && ["010","011","012","015"].indexOf(ph.slice(0,3))>=0;
-  const w = ok ? waLink(ph) : "";
+  const ph = telCell(s.phone), cr = telCell(s.cphone);
   return `<div class="box dcard">
    <div class="dhead"><b>${esc(s.name)}</b><span class="tag">${esc(s.stage)}</span></div>
-   <p class="muted">${esc(s.type)}</p>
-   <p>👤 ${esc(s.principal||"—")}</p>
-   <p>📞 ${ok?`<a href="tel:${esc(ph)}">${esc(ph)}</a> · <a href="${esc(w)}" target="_blank" rel="noopener">واتساب</a>`:"—"}</p>
+   <p class="muted">${esc(s.type)||"—"}${s.code?` · كود المدرسة: <span dir="ltr">${esc(s.code)}</span>`:""}</p>
+   <p>👤 المدير: ${s.principal?esc(s.principal):"—"}</p>
+   <p>📞 ${ph||"—"}</p>
+   <p>🆘 مسؤول الأزمات: ${s.crisis?esc(s.crisis):"—"}${cr?" · "+cr:""}</p>
+   <p>${mapUrl(s)?`📍 <a href="${mapUrl(s)}" target="_blank" rel="noopener">الموقع على الخريطة</a>`:"<span class='muted'>الإحداثيات غير متاحة</span>"}</p>
   </div>`;
 }
 async function directoryPage(){
+  const STAGES=[...new Set(schools.map(s=>s.stage).filter(Boolean))];
+  const TYPES=[...new Set(schools.map(s=>s.type).filter(Boolean))];
   pageShell("🏫 دليل المدارس","دليل المدارس",`<div class="box">
-   <input id="dq" type="search" placeholder="🔎 ابحث باسم المدرسة أو المدير">
+   <input id="dq" type="search" placeholder="🔎 ابحث باسم المدرسة أو المدير أو الكود">
    <div class="drow">
-    <select id="ds"><option value="">كل المراحل</option><option>ابتدائي</option><option>اعدادي</option><option>ثانوي</option><option>ثانوي فني</option><option>رياض اطفال</option><option>مجتمعي</option></select>
-    <select id="dt"><option value="">كل الأنواع</option><option>حكومي</option><option>تجريبي</option><option>خاص</option><option>رسمي</option><option>صناعي</option><option>فني تجاري</option><option>تجاري</option><option>جمعيات</option><option>حكومي لغات</option></select>
+    <select id="ds"><option value="">كل المراحل</option>${STAGES.map(x=>`<option>${esc(x)}</option>`).join("")}</select>
+    <select id="dt"><option value="">كل الأنواع</option>${TYPES.map(x=>`<option>${esc(x)}</option>`).join("")}</select>
    </div>
    <div id="dc" class="muted"></div>
   </div>
@@ -507,7 +530,7 @@ async function directoryPage(){
       if(sv && s.stage!==sv) return false;
       if(tv && s.type!==tv) return false;
       if(!k) return true;
-      return norm(s.name).indexOf(k)>=0 || norm(s.principal).indexOf(k)>=0;
+      return norm(s.name).indexOf(k)>=0 || norm(s.principal).indexOf(k)>=0 || String(s.code||"").indexOf(k)>=0;
     });
     cnt.textContent = hits.length+" مدرسة"+(k||sv||tv?" (من "+items.length+")":"");
     out.innerHTML = hits.length ? hits.map(dirCard).join("") : `<div class="box"><b>مفيش مدرسة بالبيانات دي</b><p class="muted">جرّب جزء من الاسم أو غيّر الفلتر.</p></div>`;
