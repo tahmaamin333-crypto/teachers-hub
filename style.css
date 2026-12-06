@@ -196,3 +196,17 @@ details.box summary{cursor:pointer}
 .dhead{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
 .dcard p{margin:2px 0;font-size:14px}
 .btn.sm{padding:6px 12px;font-size:13px;border-radius:10px}
+
+/* ── شاشة اختيار الدور (طالب / ولي أمر / من العاملين) ── */
+.choose{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:26px 0 10px}
+.choice{display:block;text-align:center;background:linear-gradient(180deg,#fff,#f6f0fd);border:1px solid #eadcf7;border-radius:20px;padding:26px 18px;color:var(--ink);text-decoration:none;box-shadow:0 1px 0 #fff inset,0 10px 0 -4px #d9cdee,0 18px 28px rgba(60,20,110,.18);transition:.15s}
+.choice:hover{transform:translateY(-6px);box-shadow:0 1px 0 #fff inset,0 12px 0 -4px #c7b2e6,0 26px 36px rgba(60,20,110,.28)}
+.choice .cic{font-size:56px;display:block;filter:drop-shadow(0 6px 4px rgba(0,0,0,.25))}
+.choice b{display:block;font-size:24px;margin:10px 0 6px;color:var(--brand)}
+.choice small{display:block;color:var(--muted);font-size:15px;line-height:1.6}
+.reg form label{font-weight:700;color:var(--brand);font-size:15px;margin-top:6px}
+.reg form .req{color:#ce1126}
+.reg form input,.reg form select{width:100%;min-width:0}
+.kid{display:grid;grid-template-columns:1fr 1.5fr auto;gap:8px;align-items:center;margin-bottom:8px}
+.kid .rm{white-space:nowrap}
+@media(max-width:600px){.kid{grid-template-columns:1fr}.choice{padding:20px 12px}.choice .cic{font-size:46px}.choice b{font-size:20px}}
