@@ -30,11 +30,13 @@ jobs:
           FB_PAGE_NAME: "ادارة العلاقات العامه بادارة العياط"
           CHROME_BIN: ${{ steps.chrome.outputs.chrome-path }}
         run: node tools/pr-news.mjs
+      - name: مزامنة رقم إصدار الملفات في index.html
+        run: node scripts/cache-bust.mjs
       - name: حفظ المنشورات والصور
         run: |
           git config user.name "pr-news-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add public-relations.json pr-images
+          git add public-relations.json pr-images index.html .cache-manifest.json
           if git diff --staged --quiet; then
             echo "مفيش تغيير في منشورات العلاقات العامة"
           else
