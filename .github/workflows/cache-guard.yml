@@ -1,0 +1,51 @@
+name: cache-guard
+
+# Keeps the ?v= cache-buster in index.html in step with the real js files.
+# Runs on every push that touches a js file or index.html, and hourly as a
+# safety net, because pushes made by GITHUB_TOKEN do not trigger workflows.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "*.js"
+      - "index.html"
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cache-guard
+  cancel-in-progress: false
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Sync cache-buster versions
+        run: node scripts/cache-bust.mjs
+      - name: Commit if index.html changed
+        run: |
+          if [ -z "$(git status --porcelain -- index.html .cache-manifest.json)" ]; then
+            echo "cache-buster already in sync - nothing to commit"
+            exit 0
+          fi
+          git config user.name "teachers-hub-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html .cache-manifest.json
+          git commit -m "مزامنة رقم إصدار الملفات في index.html (cache-buster)"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "could not push after 3 tries"
+          exit 1
