@@ -1,0 +1,431 @@
+{
+ "generatedAt": "2026-12-07",
+ "stage": "ثانوي",
+ "grade": "الصف الأول الثانوي",
+ "system": "الأزهر الشريف — نظام البكالوريا",
+ "term": "الفصل الدراسي الأول",
+ "note": "نماذج امتحانات تجريبية للصف الأول الثانوي الأزهري، الفصل الدراسي الأول، من قطاع المعاهد الأزهرية. كل نموذج ملف PDF بيتفتح أو بيتحمّل مباشرة من الموقع.",
+ "total": 50,
+ "subjects": [
+  {
+   "id": "quran",
+   "name": "القرآن الكريم",
+   "icon": "📖",
+   "count": 5,
+   "items": [
+    {
+     "n": "1",
+     "t": "نموذج 1",
+     "f": "exams/1sec-term1/quran/quran-1.pdf",
+     "kb": 1224
+    },
+    {
+     "n": "2",
+     "t": "نموذج 2",
+     "f": "exams/1sec-term1/quran/quran-2.pdf",
+     "kb": 1294
+    },
+    {
+     "n": "3",
+     "t": "نموذج 3",
+     "f": "exams/1sec-term1/quran/quran-3.pdf",
+     "kb": 1333
+    },
+    {
+     "n": "4",
+     "t": "نموذج 4",
+     "f": "exams/1sec-term1/quran/quran-4.pdf",
+     "kb": 1292
+    },
+    {
+     "n": "5",
+     "t": "نموذج 5",
+     "f": "exams/1sec-term1/quran/quran-5.pdf",
+     "kb": 1330
+    }
+   ]
+  },
+  {
+   "id": "tafsir",
+   "name": "التفسير",
+   "icon": "📗",
+   "count": 1,
+   "items": [
+    {
+     "n": "5",
+     "t": "نموذج 5",
+     "f": "exams/1sec-term1/tafsir/tafsir-5.pdf",
+     "kb": 1313
+    }
+   ]
+  },
+  {
+   "id": "tawhid",
+   "name": "التوحيد والمنطق",
+   "icon": "🕌",
+   "count": 5,
+   "items": [
+    {
+     "n": "1",
+     "t": "نموذج 1",
+     "f": "exams/1sec-term1/tawhid/tawhid-1.pdf",
+     "kb": 1152
+    },
+    {
+     "n": "2",
+     "t": "نموذج 2",
+     "f": "exams/1sec-term1/tawhid/tawhid-2.pdf",
+     "kb": 1151
+    },
+    {
+     "n": "3",
+     "t": "نموذج 3",
+     "f": "exams/1sec-term1/tawhid/tawhid-3.pdf",
+     "kb": 1140
+    },
+    {
+     "n": "4",
+     "t": "نموذج 4",
+     "f": "exams/1sec-term1/tawhid/tawhid-4.pdf",
+     "kb": 1189
+    },
+    {
+     "n": "5",
+     "t": "نموذج 5",
+     "f": "exams/1sec-term1/tawhid/tawhid-5.pdf",
+     "kb": 1177
+    }
+   ]
+  },
+  {
+   "id": "adab",
+   "name": "الأدب وفنون الكتابة",
+   "icon": "✒️",
+   "count": 5,
+   "items": [
+    {
+     "n": "1",
+     "t": "نموذج 1",
+     "f": "exams/1sec-term1/adab/adab-1.pdf",
+     "kb": 421
+    },
+    {
+     "n": "2",
+     "t": "نموذج 2",
+     "f": "exams/1sec-term1/adab/adab-2.pdf",
+     "kb": 427
+    },
+    {
+     "n": "3",
+     "t": "نموذج 3",
+     "f": "exams/1sec-term1/adab/adab-3.pdf",
+     "kb": 423
+    },
+    {
+     "n": "4",
+     "t": "نموذج 4",
+     "f": "exams/1sec-term1/adab/adab-4.pdf",
+     "kb": 424
+    },
+    {
+     "n": "5",
+     "t": "نموذج 5",
+     "f": "exams/1sec-term1/adab/adab-5.pdf",
+     "kb": 425
+    }
+   ]
+  },
+  {
+   "id": "balagha",
+   "name": "البلاغة",
+   "icon": "🗣️",
+   "count": 5,
+   "items": [
+    {
+     "n": "1",
+     "t": "نموذج 1",
+     "f": "exams/1sec-term1/balagha/balagha-1.pdf",
+     "kb": 487
+    },
+    {
+     "n": "2",
+     "t": "نموذج 2",
+     "f": "exams/1sec-term1/balagha/balagha-2.pdf",
+     "kb": 433
+    },
+    {
+     "n": "3",
+     "t": "نموذج 3",
+     "f": "exams/1sec-term1/balagha/balagha-3.pdf",
+     "kb": 428
+    },
+    {
+     "n": "5",
+     "t": "نموذج 5",
+     "f": "exams/1sec-term1/balagha/balagha-5.pdf",
+     "kb": 555
+    },
+    {
+     "n": "شامل",
+     "t": "الملف الشامل — الحصة الأولى (شرح كامل)",
+     "f": "exams/1sec-term1/balagha/balagha-full-file.pdf",
+     "kb": 769
+    }
+   ]
+  },
+  {
+   "id": "sarf",
+   "name": "الصرف",
+   "icon": "🔤",
+   "count": 5,
+   "items": [
+    {
+     "n": "1",
+     "t": "نموذج 1",
+     "f": "exams/1sec-term1/sarf/sarf-1.pdf",
+     "kb": 444
+    },
+    {
+     "n": "2",
+     "t": "نموذج 2",
+     "f": "exams/1sec-term1/sarf/sarf-2.pdf",
+     "kb": 492
+    },
+    {
+     "n": "3",
+     "t": "نموذج 3",
+     "f": "exams/1sec-term1/sarf/sarf-3.pdf",
+     "kb": 472
+    },
+    {
+     "n": "4",
+     "t": "نموذج 4",
+     "f": "exams/1sec-term1/sarf/sarf-4.pdf",
+     "kb": 486
+    },
+    {
+     "n": "5",
+     "t": "نموذج 5",
+     "f": "exams/1sec-term1/sarf/sarf-5.pdf",
+     "kb": 445
+    }
+   ]
+  },
+  {
+   "id": "tarikh",
+   "name": "التاريخ",
+   "icon": "🏺",
+   "count": 5,
+   "items": [
+    {
+     "n": "1",
+     "t": "نموذج 1",
+     "f": "exams/1sec-term1/tarikh/tarikh-1.pdf",
+     "kb": 411
+    },
+    {
+     "n": "2",
+     "t": "نموذج 2",
+     "f": "exams/1sec-term1/tarikh/tarikh-2.pdf",
+     "kb": 409
+    },
+    {
+     "n": "3",
+     "t": "نموذج 3",
+     "f": "exams/1sec-term1/tarikh/tarikh-3.pdf",
+     "kb": 409
+    },
+    {
+     "n": "4",
+     "t": "نموذج 4",
+     "f": "exams/1sec-term1/tarikh/tarikh-4.pdf",
+     "kb": 410
+    },
+    {
+     "n": "5",
+     "t": "نموذج 5",
+     "f": "exams/1sec-term1/tarikh/tarikh-5.pdf",
+     "kb": 410
+    }
+   ]
+  },
+  {
+   "id": "falsafa",
+   "name": "الفلسفة",
+   "icon": "🧠",
+   "count": 5,
+   "items": [
+    {
+     "n": "1",
+     "t": "نموذج 1",
+     "f": "exams/1sec-term1/falsafa/falsafa-1.pdf",
+     "kb": 411
+    },
+    {
+     "n": "2",
+     "t": "نموذج 2",
+     "f": "exams/1sec-term1/falsafa/falsafa-2.pdf",
+     "kb": 411
+    },
+    {
+     "n": "3",
+     "t": "نموذج 3",
+     "f": "exams/1sec-term1/falsafa/falsafa-3.pdf",
+     "kb": 411
+    },
+    {
+     "n": "4",
+     "t": "نموذج 4",
+     "f": "exams/1sec-term1/falsafa/falsafa-4.pdf",
+     "kb": 412
+    },
+    {
+     "n": "5",
+     "t": "نموذج 5",
+     "f": "exams/1sec-term1/falsafa/falsafa-5.pdf",
+     "kb": 413
+    }
+   ]
+  },
+  {
+   "id": "jabr",
+   "name": "الجبر وحساب المثلثات",
+   "icon": "➗",
+   "count": 3,
+   "items": [
+    {
+     "n": "3",
+     "t": "نموذج 3",
+     "f": "exams/1sec-term1/jabr/jabr-3.pdf",
+     "kb": 1074
+    },
+    {
+     "n": "4",
+     "t": "نموذج 4",
+     "f": "exams/1sec-term1/jabr/jabr-4.pdf",
+     "kb": 944
+    },
+    {
+     "n": "5",
+     "t": "نموذج 5",
+     "f": "exams/1sec-term1/jabr/jabr-5.pdf",
+     "kb": 1596
+    }
+   ]
+  },
+  {
+   "id": "handasa",
+   "name": "الهندسة",
+   "icon": "📐",
+   "count": 5,
+   "items": [
+    {
+     "n": "1",
+     "t": "نموذج 1",
+     "f": "exams/1sec-term1/handasa/handasa-1.pdf",
+     "kb": 1410
+    },
+    {
+     "n": "2",
+     "t": "نموذج 2",
+     "f": "exams/1sec-term1/handasa/handasa-2.pdf",
+     "kb": 1456
+    },
+    {
+     "n": "3",
+     "t": "نموذج 3",
+     "f": "exams/1sec-term1/handasa/handasa-3.pdf",
+     "kb": 1257
+    },
+    {
+     "n": "4",
+     "t": "نموذج 4",
+     "f": "exams/1sec-term1/handasa/handasa-4.pdf",
+     "kb": 1274
+    },
+    {
+     "n": "5",
+     "t": "نموذج 5",
+     "f": "exams/1sec-term1/handasa/handasa-5.pdf",
+     "kb": 1142
+    }
+   ]
+  },
+  {
+   "id": "ulum",
+   "name": "العلوم المتكاملة",
+   "icon": "🔬",
+   "count": 1,
+   "items": [
+    {
+     "n": "2",
+     "t": "نموذج 2",
+     "f": "exams/1sec-term1/ulum/ulum-2.pdf",
+     "kb": 1492
+    }
+   ]
+  },
+  {
+   "id": "english",
+   "name": "اللغة الإنجليزية",
+   "icon": "🇬🇧",
+   "count": 1,
+   "items": [
+    {
+     "n": "2",
+     "t": "نموذج 2",
+     "f": "exams/1sec-term1/english/english-2.pdf",
+     "kb": 587
+    }
+   ]
+  },
+  {
+   "id": "programming",
+   "name": "البرمجة والذكاء الاصطناعي",
+   "icon": "💻",
+   "count": 2,
+   "items": [
+    {
+     "n": "3",
+     "t": "نموذج 3",
+     "f": "exams/1sec-term1/programming/programming-3.pdf",
+     "kb": 897
+    },
+    {
+     "n": "4",
+     "t": "نموذج 4",
+     "f": "exams/1sec-term1/programming/programming-4.pdf",
+     "kb": 921
+    }
+   ]
+  },
+  {
+   "id": "curriculum",
+   "name": "المقرر الدراسي",
+   "icon": "📚",
+   "count": 1,
+   "items": [
+    {
+     "n": "1",
+     "t": "المقرر للصف الأول الثانوي",
+     "f": "exams/1sec-term1/curriculum/curriculum-1sec.pdf",
+     "kb": 2394
+    }
+   ]
+  },
+  {
+   "id": "azhar",
+   "name": "اختبارات استرشادية عامة",
+   "icon": "🗂️",
+   "count": 1,
+   "items": [
+    {
+     "n": "1",
+     "t": "اختبارات استرشادية — أكتوبر ونوفمبر ٢٠٢٦",
+     "f": "exams/1sec-term1/azhar/azhar-models-oct-nov-2026.pdf",
+     "kb": 1237
+    }
+   ]
+  }
+ ]
+}

@@ -830,6 +830,31 @@ async function notesPage(){
     else bb.style.display="none"; }
   ntRender();
 }
+async function examsPage(){
+  pageShell("📝 نماذج استرشادية — الصف الأول الثانوي","نماذج استرشادية",`<div class="note">نماذج امتحانات الصف الأول الثانوي الأزهري (نظام البكالوريا) — الفصل الدراسي الأول، من قطاع المعاهد الأزهرية. الملفات محفوظة على الموقع نفسه، وكل نموذج بيتفتح أو بيتحمّل على طول.</div>
+  <div class="box"><b>🔎 دوّر بسرعة</b>
+   <input id="exs" class="nwsearch" placeholder="اكتب اسم المادة: قرآن، هندسة، بلاغة، فلسفة..." autocomplete="off">
+   <div class="bar nwchips" id="exchips"></div>
+   <p class="muted nwmeta" id="exmeta"></p></div>
+  <div id="exlist"><p class="muted">جاري تحميل النماذج...</p></div>`);
+  let d=null;
+  try{ const r=await fetch("exams.json?v="+Math.floor(Date.now()/600000),{cache:"default"}); d=await r.json(); }catch(e){ d=null; }
+  const w=document.getElementById("exlist");
+  if(!d||!d.subjects||!d.subjects.length){ if(w) w.innerHTML="<p class='muted'>قائمة النماذج مش متاحة دلوقتي. جرّب تحديث الصفحة بعد شوية.</p>"; return; }
+  const EXS=d.subjects, se=document.getElementById("exs");
+  function exRender(){
+    const q=arNorm(se?se.value:"");
+    const list=EXS.map(s=>({s:s,items:q?s.items.filter(it=>arNorm(it.t).includes(q)):s.items})).filter(x=>x.items.length);
+    const box=document.getElementById("exlist");
+    box.innerHTML=list.length?list.map(({s,items})=>`<div class="box"><b>${esc(s.icon||"")} ${esc(s.name)} <span class="muted">(${items.length} ${items.length===1?"نموذج":"نماذج"})</span></b>
+      <div class="grid">${items.map(it=>`<a class="sc" href="${esc(it.f)}" download target="_blank" rel="noopener"><span><b>${esc(it.t)}</b><br><small>PDF · ${it.kb?Math.round(it.kb/102.4)/10+" ميجا":"ملف"}</small></span><span>تحميل ←</span></a>`).join("")}</div></div>`).join("")
+      :`<p class="muted">مفيش مادة مطابقة. جرّب كلمة تانية.</p>`;
+    const m=document.getElementById("exmeta");
+    if(m) m.textContent=`${EXS.length} مادة · ${EXS.reduce((n,s)=>n+s.items.length,0)} نموذج — ${d.grade||""} · ${d.term||""}`;
+  }
+  if(se) se.oninput=exRender;
+  exRender();
+}
 function faqPage(){
   const F=S.faq||[];
   pageShell("❓ دليل الإجراءات والأسئلة الشائعة","الأسئلة الشائعة",F.map(x=>`<details class="box"><summary><b>${esc(x.q)}</b></summary><p>${esc(x.a)}</p></details>`).join("")+`<div class="note">الأوراق المطلوبة لكل إجراء (نقل، قيد، غيره) ستُضاف هنا بعد اعتمادها من الإدارة. لا نكتب شروطا غير مؤكدة.</div>`);
@@ -1144,7 +1169,7 @@ function route(){
   const page = {
     pay:()=>pay(), pr:()=>pr(), admins:()=>admins(), teachers:()=>teachers(),
     complaint:()=>complaintPage(h[1]), track:()=>trackPage(), calendar:()=>calendarPage(),
-    news:()=>newsPage(), library:()=>libraryPage(), notes:()=>notesPage(), faq:()=>faqPage(),
+    news:()=>newsPage(), library:()=>libraryPage(), notes:()=>notesPage(), exams:()=>examsPage(), faq:()=>faqPage(),
     gov:()=>govPage(), links:()=>linksPage(h[1]), free:()=>freePage(),
     directory:()=>directoryPage(), director:()=>directorPage()
   }[h[0]];
