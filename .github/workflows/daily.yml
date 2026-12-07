@@ -1,41 +1,52 @@
 name: أدوات الأقسام اليومية (فحص فقط)
 
 # المرحلة ١: فحص بدون أي كتابة على بيانات الموقع.
-# التوقيت: ٢ الفجر بتوقيت القاهرة. كرون واحد بس (0 0 * * * = ٢ صباحًا في الشتاء،
-# ٣ صباحًا في الصيف لأن جيت هاب بيحسب UTC)، والبوابة تقبل ساعة ٢ أو ٣ عشان
-# تأخير جيت هاب في الجدولة ما يضيّعش التشغيل.
+#
+# الجدولة: كرون كل ساعة. الفحص نفسه بيتنفّذ مرة واحدة بس في اليوم عند أول ساعة
+# القاهرة ٢ أو أكتر. السبب: جيت هاب بتأخر تشغيلات الكرون ساعات (شوفنا تأخير ~٦ ساعات)،
+# فلو الجدولة كانت ساعة واحدة بس اليوم كله يضيع.
+# البوابة (tools/daily/gate.mjs) بتقرا من GitHub API تشغيلات النهاردة وبتعتبر اليوم
+# اتنفذ لو فيه تشغيل نجح فيه خطوة «فحص الأقسام (dry-run)» — فمفيش تكرار.
+# لو عدّت الساعة ٦ (٤ ساعات بعد ٢) واليوم لسه ماتنفذش، البوابة بتنفّذ كتشغيل احتياطي
+# وبتسجّل mode=fallback. ولو الـAPI نفسه فشل، بتنفّذ احتياطًا (الفحص dry-run ومش بيكتب).
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: read
+  actions: read
+
+# تشغيل واحد بس في نفس الوقت، والتشغيلات المتراكمة بتستنى بدل ما تتلغي،
+# عشان بوابة اليوم تقرا نتيجة اللي سبقها صح.
+concurrency:
+  group: daily-scan
+  cancel-in-progress: false
 
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - name: بوابة التوقيت (٢ صباحًا بتوقيت القاهرة)
-        id: guard
-        run: |
-          H=$(TZ=Africa/Cairo date +%H)
-          echo "ساعة القاهرة: $H"
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$H" = "02" ] || [ "$H" = "03" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "run=false" >> "$GITHUB_OUTPUT"
-            echo "مش وقت التشغيل، هنخرج من غير شغل."
-          fi
-
       - uses: actions/checkout@v4
-        if: steps.guard.outputs.run == 'true'
 
       - uses: actions/setup-node@v4
-        if: steps.guard.outputs.run == 'true'
         with:
           node-version: '20'
+
+      - name: بوابة اليوم (مرة واحدة في اليوم)
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tools/daily/gate.mjs
+
+      - name: ملخص البوابة
+        run: |
+          echo "### بوابة اليوم" >> "$GITHUB_STEP_SUMMARY"
+          echo "- تاريخ القاهرة: ${{ steps.guard.outputs.today }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- القرار: ${{ steps.guard.outputs.mode }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- تنفيذ الفحص: ${{ steps.guard.outputs.run }}" >> "$GITHUB_STEP_SUMMARY"
 
       - name: فحص الأقسام (dry-run)
         if: steps.guard.outputs.run == 'true'
