@@ -1,0 +1,18 @@
+{
+  "app.js": {
+    "v": 28,
+    "sha": "f56ee31f579a18db"
+  },
+  "sections.js": {
+    "v": 3,
+    "sha": "da29a25ea8b322a3"
+  },
+  "config.js": {
+    "v": 17,
+    "sha": "4115710c406511ce"
+  },
+  "pr.js": {
+    "v": 2,
+    "sha": "e828660c2bcde6e4"
+  }
+}
