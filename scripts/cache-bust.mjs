@@ -7,6 +7,7 @@ import { createHash } from "node:crypto";
 const GUARDED = ["app.js", "sections.js", "config.js", "pr.js"];
 const MANIFEST = ".cache-manifest.json";
 const OPEN = '<script src="';
+const NL = String.fromCharCode(10);
 const check = process.argv.includes("--check");
 
 const digest = (f) => createHash("sha256").update(readFileSync(f)).digest("hex").slice(0, 16);
@@ -37,8 +38,7 @@ for (const file of GUARDED) {
   if (!found) {
     if (!html.includes("</head>")) { problems.push(file + ": reference missing and no </head> to insert before"); continue; }
     const nv = (rec.v || 0) + 1;
-    html = html.replace("</head>", tagOf(file, nv) + "
-</head>");
+    html = html.replace("</head>", tagOf(file, nv) + NL + "</head>");
     manifest[file] = { v: nv, sha: sha };
     dirty = true;
     console.log("+ " + file + ": reference was missing, restored at v=" + nv);
@@ -67,6 +67,5 @@ if (problems.length) { problems.forEach((p) => console.error("ERROR " + p)); pro
 if (!dirty) { console.log("cache-buster in sync"); process.exit(0); }
 if (check) { console.error("index.html cache-buster is out of sync: run node scripts/cache-bust.mjs"); process.exit(1); }
 writeFileSync("index.html", html);
-writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + "
-");
+writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + NL);
 console.log("updated index.html and " + MANIFEST);
