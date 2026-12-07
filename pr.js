@@ -21,7 +21,7 @@
   function block(){
     return `<div class="prwrap"><h2>📰 آخر منشورات العلاقات العامة</h2>
       <div class="prgrid">${posts.map(card).join("")}</div>
-      <p class="prnote">المنشورات من صفحة العلاقات العامة بالإدارة وصفحة مديرية التربية والتعليم بالجيزة على فيسبوك، وبتتحدّث كل يوم الساعة ٢ بالليل. كل منشور بيفتح على أصله على فيسبوك.</p></div>`;
+      <p class="prnote">المنشورات من صفحة العلاقات العامة بالإدارة وصفحة مديرية التربية والتعليم بالجيزة على فيسبوك، وبتتحدّث تلقائيًا كل ساعتين. كل منشور بيفتح على أصله على فيسبوك.</p></div>`;
   }
   function home(){
     const h = document.getElementById("ghome"); if(!h || h.querySelector(".prwrap")) return;
