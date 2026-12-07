@@ -19,11 +19,13 @@ jobs:
           node-version: '20'
       - name: فحص الروابط
         run: node tools/link-check.mjs
+      - name: مزامنة رقم إصدار الملفات في index.html
+        run: node scripts/cache-bust.mjs
       - name: حفظ النتيجة
         run: |
           git config user.name "link-checker"
           git config user.email "actions@users.noreply.github.com"
-          git add links-status.json
+          git add links-status.json index.html .cache-manifest.json
           if git diff --staged --quiet; then
             echo "مفيش تغيير في حالة الروابط"
           else
