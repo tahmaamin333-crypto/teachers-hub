@@ -1,9 +1,8 @@
 name: منشورات العلاقات العامة
 on:
   schedule:
-    # ٢ الفجر بتوقيت القاهرة: 00:00 UTC شتاءً و23:00 UTC صيفًا (التوقيت الصيفي المصري).
-    - cron: "0 0 * * *"
-    - cron: "0 23 * * *"
+    # كل ساعتين: يقرأ آخر بوست من صفحة العلاقات العامة بإدارة العياط، ولو فيه جديد يحدّث الموقع.
+    - cron: "5 */2 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,13 +18,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: تأكد إن الساعة ٢ الفجر في القاهرة
-        run: python3 -c "import os,sys;from datetime import datetime;from zoneinfo import ZoneInfo;h=datetime.now(ZoneInfo('Africa/Cairo')).hour;print('Cairo hour:',h);sys.exit(0 if (os.environ.get('GITHUB_EVENT_NAME')=='workflow_dispatch' or h==2) else 1)"
+      - name: تجهيز كروم للقراءة من غير تسجيل دخول
+        id: chrome
+        uses: browser-actions/setup-chrome@v1
+        with:
+          chrome-version: stable
       - name: جمع آخر منشورات صفحة العلاقات العامة
         env:
           MAX_POSTS: "4"
           FB_PAGE_ID: "100036605847151"
           FB_PAGE_NAME: "ادارة العلاقات العامه بادارة العياط"
+          CHROME_BIN: ${{ steps.chrome.outputs.chrome-path }}
         run: node tools/pr-news.mjs
       - name: حفظ المنشورات والصور
         run: |
