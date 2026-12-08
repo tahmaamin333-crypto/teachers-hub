@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:33:22.996Z",
+  "generatedAt": "2026-12-08T20:16:05.248Z",
   "method": "anonymous-headless-browser",
   "pages": [
     {
@@ -13,8 +13,19 @@
       "url": "https://www.facebook.com/profile.php?id=100064357075239"
     }
   ],
-  "count": 3,
+  "count": 4,
   "posts": [
+    {
+      "id": "pfbid032CaMx6CNHT4RgCuZSZEASRREPQqohQEhBAetsbnXMGi2NeWQQrqUePN6nNM9gaipl",
+      "source": "العلاقات العامة",
+      "sourceName": "ادارة العلاقات العامه بادارة العياط",
+      "pageId": "100036605847151",
+      "title": "اجتماع موسّع لمتابعة منظومة العمل والارتقاء بالأداء داخل إدارة العياط التعليمية تنفيذًا لتوجيهات",
+      "text": "اجتماع موسّع لمتابعة منظومة العمل والارتقاء بالأداء داخل إدارة العياط التعليمية تنفيذًا لتوجيهات",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid032CaMx6CNHT4RgCuZSZEASRREPQqohQEhBAetsbnXMGi2NeWQQrqUePN6nNM9gaipl&id=100036605847151",
+      "image": "pr-images/100036605847151-pfbid032CaMx6CNHT4RgCuZSZEASRREPQqohQEhBAetsbnXMGi.jpg",
+      "publishedAt": "2026-12-08T09:14:57.000Z"
+    },
     {
       "id": "pfbid02ZtUPmYFXa78sVyvtynx7vfbASXcFjxe8f8sJHr57e3HA1y96Acsxypfr4dnkQCkSl",
       "source": "العلاقات العامة",
@@ -38,15 +49,15 @@
       "publishedAt": "2026-12-06T09:06:46.000Z"
     },
     {
-      "id": "pfbid02Apkwo4W7yDLmvCf2BNt3p2RKQQAPCQsgKVtx7sWktushScmbw5jPMd2eT45MEuXzl",
+      "id": "pfbid0HopXXDMUZfS6BtNFEvXhbMPssnSHPVSNP3aLUe7bvm5ppL4gRMkBMXAmMpWdx6qel",
       "source": "المديرية",
       "sourceName": "العلاقات العامة والإعلام بمديرية التربية والتعليم بالجيزة",
       "pageId": "100064357075239",
-      "title": "«المهنية الزراعية المشتركة» تبدع في تقييم التأسيس العسكري بالجيزة",
-      "text": "«المهنية الزراعية المشتركة» تبدع في تقييم التأسيس العسكري بالجيزة.. وانضباط يرسّخ المنافسة على لقب الأفضل جمهوريًا",
-      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Apkwo4W7yDLmvCf2BNt3p2RKQQAPCQsgKVtx7sWktushScmbw5jPMd2eT45MEuXzl&id=100064357075239",
-      "image": "pr-images/100064357075239-pfbid02Apkwo4W7yDLmvCf2BNt3p2RKQQAPCQsgKVtx7sWktus.jpg",
-      "publishedAt": "2026-12-07T13:09:02.000Z"
+      "title": "بيان مشترك بين وزارتي التعليم العالي والتربية والتعليم وصندوق تطوير التعليم",
+      "text": "بيان مشترك بين وزارتي التعليم العالي والتربية والتعليم وصندوق تطوير التعليم",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0HopXXDMUZfS6BtNFEvXhbMPssnSHPVSNP3aLUe7bvm5ppL4gRMkBMXAmMpWdx6qel&id=100064357075239",
+      "image": "pr-images/100064357075239-pfbid0HopXXDMUZfS6BtNFEvXhbMPssnSHPVSNP3aLUe7bvm5p.jpg",
+      "publishedAt": "2026-12-08T14:51:33.000Z"
     }
   ],
   "note": "آخر منشورات صفحات العلاقات العامة على فيسبوك كما ظهرت للزوار (بدون تسجيل دخول)."
