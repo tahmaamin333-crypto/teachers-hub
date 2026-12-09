@@ -1,13 +1,20 @@
-/* دخول مدير الإدارة: رقم التليفون + كود دخول، والاتنين بيتقارنوا ببصمة SHA-256.
-   الرقم والكود مش مكتوبين في الملف، فمش ظاهرين لأي حد بيقرا كود الموقع. */
+/* دخول أصحاب الصلاحيات: رقم التليفون + كود دخول، والاتنين بيتقارنوا ببصمة SHA-256.
+   الأرقام والأكواد مش مكتوبين في الملف، فمش ظاهرين لأي حد بيقرا كود الموقع.
+   كل دور له كود خاص ومستوى خاص، والصلاحيات محصورة في القسم بتاعه. */
 (function(){
-  var CFG = {
-    phoneHash: "8fbcf95e327b237f015787b26b73d0abc1c86faf747fe4c678cff95415c7bcf1",
-    codeHash:  "dde44c291a15b606a29dee5f11ee25b0ccd400724da6a92a17af4d686d1265f0",
-    dept: "مدير الإدارة",
-    level: "director",
-    hint: "461"
-  };
+  var ROLES = [
+    { id:"director", phoneHash:"8fbcf95e327b237f015787b26b73d0abc1c86faf747fe4c678cff95415c7bcf1",
+      codeHash:"dde44c291a15b606a29dee5f11ee25b0ccd400724da6a92a17af4d686d1265f0",
+      dept:"مدير الإدارة", level:"director", go:"#/director", hint:"461", label:"مدير الإدارة" },
+    { id:"pr", phoneHash:"16dc208bd47e85720166bb3d4e3a9d2f3eaa1ed5fd7690bc160d291ae7a2f74f",
+      codeHash:"3b05dab27f94306c8239404274d9efad95122f3b283981e30dca8c8875186fd0",
+      dept:"العلاقات العامة", level:"pr", go:"#/pr", hint:"320", label:"مسؤول العلاقات العامة" },
+    { id:"coord", phoneHash:"6a0d5fc10e47ce8de814304705e7875851aa1b3ce3fd852c44a66fd0a179f38f",
+      codeHash:"9f4ace60de4ffc0680bcd3cfc98687bf822b806921715197995168ffb23d7e73",
+      dept:"تنسيق الإداريين", level:"coord", go:"#/admins", hint:"917", label:"مسؤول تنسيق الإداريين" }
+  ];
+  var CODEKEY = "mgr_code";
+  var LEVELKEY = "mgr_level";
   function say(t){ var st=document.getElementById("jstat"); if(st) st.textContent=t; }
   function hex(buf){ return Array.prototype.map.call(new Uint8Array(buf), function(b){ return ("0"+b.toString(16)).slice(-2); }).join(""); }
   function sha(s){
@@ -22,9 +29,9 @@
     if(!stat) return;
     f.setAttribute("data-mgr","1");
     var box = document.createElement("div");
-    box.innerHTML = '<p class="muted" style="margin-top:10px"><a href="#" id="mgrtog">أنا مدير الإدارة</a></p>'
+    box.innerHTML = '<p class="muted" style="margin-top:10px"><a href="#" id="mgrtog">أنا من أصحاب الصلاحيات</a></p>'
       + '<div id="mgrbox" style="display:none">'
-      + '<label>رقم تليفون مدير الإدارة <span class="muted">(آخر ٣ أرقام ' + CFG.hint + ')</span></label>'
+      + '<label>رقم التليفون المسجّل <span class="muted">(آخر ٣ أرقام زي ما الإدارة بعتتها لك)</span></label>'
       + '<input id="jmgrphone" type="tel" inputmode="numeric" maxlength="15" dir="ltr" placeholder="01xxxxxxxxx">'
       + '<label>كود الدخول</label>'
       + '<input id="jmgrk" dir="ltr" maxlength="40" placeholder="الكود اللي استلمته من الإدارة">'
@@ -44,18 +51,22 @@
     var mp    = (document.getElementById("jmgrphone").value||"").replace(/\D/g,"");
     var code  = (document.getElementById("jmgrk").value||"").trim();
     if(name.length < 3){ say("اكتب اسمك بالكامل."); return; }
-    if(mp.length < 10){ say("اكتب رقم تليفون مدير الإدارة كامل."); return; }
+    if(mp.length < 10){ say("اكتب رقم التليفون كامل."); return; }
     if(!code){ say("اكتب كود الدخول."); return; }
     if(!(window.crypto && crypto.subtle)){ say("المتصفح ده مش بيدعم التحقق الآمن. افتح الموقع على https."); return; }
     say("بنتحقق من الرقم والكود...");
     Promise.all([sha(mp), sha(code)]).then(function(r){
-      if(r[0] !== CFG.phoneHash || r[1] !== CFG.codeHash){
+      var hit = null;
+      for(var i=0;i<ROLES.length;i++){
+        if(r[0] === ROLES[i].phoneHash && r[1] === ROLES[i].codeHash){ hit = ROLES[i]; break; }
+      }
+      if(!hit){
         say("❌ الرقم أو الكود مش مظبوط. لو الكود مش معاك كلّم الإدارة على واتساب.");
         return;
       }
-      var token = "mgr-" + r[0].slice(0,12);
+      var token = hit.id + "-" + r[0].slice(0,12);
       var ses = {role:"staff", name:name, phone:(phone||mp), email:email, schools:[],
-        staff:{verified:true, dept:CFG.dept, level:CFG.level, token:token, at:new Date().toISOString()},
+        staff:{verified:true, dept:hit.dept, level:hit.level, token:token, at:new Date().toISOString()},
         ts:new Date().toISOString()};
       try{
         localStorage.setItem("session", JSON.stringify(ses));
@@ -63,20 +74,16 @@
         localStorage.setItem("visitor", JSON.stringify({name:ses.name, phone:ses.phone, email:ses.email}));
         document.cookie = "th_uid=" + encodeURIComponent(JSON.stringify(ses)) + ";path=/;max-age=" + (730*86400) + ";SameSite=Lax" + (location.protocol === "https:" ? ";Secure" : "");
       }catch(e){ say("⚠️ المتصفح مانع الحفظ على الجهاز: " + (e && e.message ? e.message : e)); return; }
-      try{ if(typeof postRegister === "function"){ postRegister({name:name, phone:(phone||mp), email:email, dept:CFG.dept, role:"مدير الإدارة", via:"gate-manager"}); } }catch(e){}
-      try{ sessionStorage.setItem(CODEKEY, code); }catch(e){}
+      try{ if(typeof postRegister === "function"){ postRegister({name:name, phone:(phone||mp), email:email, dept:hit.dept, role:hit.label, via:"gate-"+hit.id}); } }catch(e){}
+      try{ sessionStorage.setItem(CODEKEY, code); sessionStorage.setItem(LEVELKEY, hit.id); }catch(e){}
       patchScriptSrc();
-      say("✅ تم التحقق. جاري فتح صلاحيات مدير الإدارة...");
+      say("✅ تم التحقق. جاري فتح صلاحيات " + hit.label + "...");
       setTimeout(function(){
-        location.hash = "#/director";
+        location.hash = hit.go;
         if(typeof route === "function"){ route(); } else { location.reload(); }
       }, 400);
     }).catch(function(e){ say("⚠️ تعذر التحقق دلوقتي: " + (e && e.message ? e.message : e)); });
   }
-  /* كود المدير بيتخزن في sessionStorage للتاب، وبيتبعت مع طلبات لوحة المدير
-     عن طريق اعتراض رابط أي <script> بيتحمّل (الموقع بيستخدم JSONP).
-     السيرفر بيرفض أي طلب من غير الكود. */
-  var CODEKEY = "mgr_code";
   function patchScriptSrc(){
     if(window.__mgrSrc) return;
     try{
