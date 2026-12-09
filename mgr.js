@@ -368,7 +368,7 @@
     a.href = URL.createObjectURL(blob);
     a.download = name;
     document.body.appendChild(a); a.click();
-    setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 2000);
+    setTimeout(function(){ try{ URL.revokeObjectURL(a.href); a.remove(); }catch(e){} }, 60000);
     return blob.size;
   }
   /* ===== XLSX-END ===== */
@@ -443,20 +443,30 @@
     };
     document.getElementById("cadminexcel").onclick = function(){
       var d = secDef(curSec);
-      secList(curSec, function(rows){
-        var head = d.fields.map(function(f){ return f.l; });
-        var body = rows.map(function(r){ return d.fields.map(function(f){ return String(r.data[f.k]==null?"":r.data[f.k]); }); });
-        var nm = d.label + " " + new Date().toISOString().slice(0,10) + ".xlsx";
-        try{
-          saveXlsx(nm, d.label, head, body);
-          var m = document.getElementById("cadminmsg"); if(m) m.textContent = "تم تحميل " + rows.length + " سجل بصيغة Excel.";
-        }catch(e){
-          var m2 = document.getElementById("cadminmsg"); if(m2) m2.textContent = "تعذر إنشاء ملف Excel: " + (e && e.message ? e.message : e);
-        }
-      });
+      var rows = SECCACHE[curSec];
+      if(rows && rows.length){
+        xlsxSaveNow(d, rows);
+        return;
+      }
+      var m0 = document.getElementById("cadminmsg"); if(m0) m0.textContent = "جاري تجهيز الملف...";
+      secList(curSec, function(list){ SECCACHE[curSec] = list; xlsxSaveNow(d, list); });
     };
     renderSecs();
     loadSec("");
+  }
+  var SECCACHE = {};
+  function xlsxSaveNow(d, rows){
+    var head = d.fields.map(function(f){ return f.l; });
+    var body = rows.map(function(r){ return d.fields.map(function(f){ return String(r.data[f.k]==null?"":r.data[f.k]); }); });
+    var key = {schools:"schools",transfers:"transfers",workers:"workers",classes:"classes",daily:"daily",guards:"guards",bulletin:"bulletin",cancels:"cancels",staff:"staff"}[d.id] || "data";
+    var nm = "tansik-" + key + "-" + new Date().toISOString().slice(0,10) + ".xlsx";
+    var msg = document.getElementById("cadminmsg");
+    try{
+      saveXlsx(nm, d.label, head, body);
+      if(msg) msg.textContent = "تم تجهيز ملف Excel فيه " + rows.length + " سجل (" + nm + "). لو الموبايل قال غير مدعوم، افتح الموقع من متصفح Chrome أو نزّل الملف من الكمبيوتر.";
+    }catch(e){
+      if(msg) msg.textContent = "تعذر إنشاء ملف Excel: " + (e && e.message ? e.message : e);
+    }
   }
   function renderSecs(){
     Array.prototype.forEach.call(document.querySelectorAll("#csegs button"), function(b){
@@ -471,6 +481,7 @@
     if(!tb) return;
     var d = secDef(curSec);
     secList(curSec, function(rows){
+      SECCACHE[curSec] = rows;
       tb.innerHTML = rows.map(function(x){
         return "<tr>" + d.fields.map(function(f){ return "<td>" + esc2(x.data[f.k]) + "</td>"; }).join("")
           + '<td style="white-space:nowrap"><button class="btn" type="button" data-a="edit" data-id="' + esc2(x.id) + '">تعديل</button> '
