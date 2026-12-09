@@ -1,40 +1,10 @@
 {
- "generatedAt": "2026-12-05T20:02:37Z",
+ "generatedAt": "2026-12-09T16:22:00Z",
  "source": "free-arabic-courses",
  "counts": {
-  "total": 30
+  "total": 8
  },
  "items": [
-  {
-   "id": "f-4e8bd317",
-   "title": "تأهيل معلمي القرآن الكريم لغير الناطقين باللغة العربية (المستوى الأول)",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/teach-quran-for-non-arab/",
-   "category": "علوم إسلامية",
-   "audience": [
-    "teachers",
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-a5cfcd2e",
-   "title": "مدخل إلى العلاج الوظيفي في مجال الأطفال",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/occupational-therapy3/",
-   "category": "تعليم",
-   "audience": [
-    "teachers",
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
   {
    "id": "f-c89af3b2",
    "title": "التجارة الإلكترونية",
@@ -47,35 +17,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-11f543ac",
-   "title": "مهارة التحرير الإعلامي",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/mediaeditorial2/",
-   "category": "إعلام",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-cd272bfc",
-   "title": "مدخل إلى تاريخ الأندلس، الفردوس المفقود",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-rwaq-202-2026/",
-   "category": "تاريخ وثقافة",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
+   "checkedAt": "2026-12-09T16:22:00Z"
   },
   {
    "id": "f-2bcbfdbe",
@@ -89,7 +31,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
+   "checkedAt": "2026-12-09T16:22:00Z"
   },
   {
    "id": "f-bccbead7",
@@ -103,21 +45,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-5aa29cef",
-   "title": "التصنيع بإستخدام الطباعة ثلاثية الأبعاد",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-rwaq-125-2022/",
-   "category": "تكنولوجيا",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
+   "checkedAt": "2026-12-09T16:22:00Z"
   },
   {
    "id": "f-6ea0d962",
@@ -131,175 +59,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-9a2df191",
-   "title": "شرح متن الآجـرومية",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/alajrumia2/",
-   "category": "علوم إسلامية",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-8fc15f42",
-   "title": "التخطيط الاستراتيجي الشخصي",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/b/",
-   "category": "إدارة وريادة",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-fa5644f2",
-   "title": "مقدمة في علم التسويق",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/appliedbehavioranalysis/",
-   "category": "تسويق",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-45c8ca7d",
-   "title": "العلاقات العامة ومهارات الاتصال",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/hackercertification/",
-   "category": "تطوير ذاتي",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-532885e2",
-   "title": "كيف تفكر الآلات - مقدمة في تقنيات الحوسبة",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/1-automatic_control/",
-   "category": "تكنولوجيا",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-e3965c7b",
-   "title": "مقدمة في العلاج المعرفي السلوكي",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/cognitive_therapy3/",
-   "category": "صحة وسلامة",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-9d5d7ef7",
-   "title": "فقه الـمواريث",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/fiqh-inhertiance/",
-   "category": "علوم إسلامية",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-6fdce876",
-   "title": "التدبير الإداري المرتكز على النتائج",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/riyali-4/",
-   "category": "إدارة وريادة",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-21c549e0",
-   "title": "أساسيات تسويق الخدمة",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/services-marketing/",
-   "category": "تسويق",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-28e92d29",
-   "title": "الابتكار الثالث: الابتكار التكاملي",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/innovation-4/",
-   "category": "تطوير ذاتي",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-cfcfdb2a",
-   "title": "التفكير الحاسوبي",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/computational-thinking/",
-   "category": "تكنولوجيا",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-048b70e6",
-   "title": "فقه الصلاة 2",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/fiqhalsalat2/",
-   "category": "علوم إسلامية",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
+   "checkedAt": "2026-12-09T16:22:00Z"
   },
   {
    "id": "f-f08286d1",
@@ -313,13 +73,27 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
+   "checkedAt": "2026-12-09T16:22:00Z"
   },
   {
-   "id": "f-01fec75f",
-   "title": "التفكير التصميمي",
+   "id": "f-2fbf977d",
+   "title": "التسويق الإلكتروني بأقل التكاليف",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-monshaat-m101-2026/",
+   "url": "https://rwaq.org/course/ecommerce3/",
+   "category": "تسويق",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "unreachable",
+   "checkedAt": "2026-12-09T16:22:00Z"
+  },
+  {
+   "id": "f-45c8ca7d",
+   "title": "العلاقات العامة ومهارات الاتصال",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/hackercertification/",
    "category": "تطوير ذاتي",
    "audience": [
     "students"
@@ -327,41 +101,13 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
+   "checkedAt": "2026-12-09T16:22:00Z"
   },
   {
-   "id": "f-047f932e",
-   "title": "إنترنت الأشياء",
+   "id": "f-464ab076",
+   "title": "مقدمة في التمويل",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-monshaat-m102-2026/",
-   "category": "تكنولوجيا",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-ac989107",
-   "title": "فقه الصلاة 1",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/fiqhalsalat1/",
-   "category": "علوم إسلامية",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-3bc1c4c9",
-   "title": "علم الاستراتيجية",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-rwaq-217-2022/",
+   "url": "https://rwaq.org/course/introduction-finance2/",
    "category": "إدارة وريادة",
    "audience": [
     "students"
@@ -369,63 +115,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-72cf38b5",
-   "title": "مدخل شامل إلى التطوع",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-hrsd-v102-2026/",
-   "category": "تطوير ذاتي",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-ca941d69",
-   "title": "شرح الأربعين النووية",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/arbaeinnawawia2/",
-   "category": "علوم إسلامية",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-c6540109",
-   "title": "قيادة التغيير المؤسسي",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/ccna/",
-   "category": "إدارة وريادة",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
-  },
-  {
-   "id": "f-0c80674f",
-   "title": "شرح العقيدة الواسطية",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/sharhaleaqidatalwasitia1/",
-   "category": "علوم إسلامية",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-05T20:02:37Z"
+   "checkedAt": "2026-12-09T16:22:00Z"
   }
  ]
 }
