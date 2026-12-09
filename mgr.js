@@ -173,7 +173,11 @@
     {id:"daily", label:"عمال الأجر",
      fields:[{k:"name",l:"الاسم"},{k:"sheetNo",l:"رقم الكشف"},{k:"school",l:"المدرسة"},{k:"address",l:"محل السكن"},{k:"job",l:"الوظيفة"}]},
     {id:"guards", label:"حراس الأمن",
-     fields:[{k:"school",l:"المدرسة"},{k:"guard",l:"اسم الحارس"},{k:"nid",l:"الرقم القومي"},{k:"amount",l:"المبلغ"},{k:"notes",l:"ملاحظات"},{k:"sheetNo",l:"رقم الشيت"}]}
+     fields:[{k:"school",l:"المدرسة"},{k:"guard",l:"اسم الحارس"},{k:"nid",l:"الرقم القومي"},{k:"amount",l:"المبلغ"},{k:"notes",l:"ملاحظات"},{k:"sheetNo",l:"رقم الشيت"}]},
+    {id:"bulletin", label:"النشرة", view:"doc",
+     fields:[{k:"name",l:"الاسم"},{k:"job",l:"الوظيفة"},{k:"from",l:"الجهة المنقول منها"},{k:"to",l:"الجهة المنقول إليها"},{k:"notes",l:"ملاحظات"}]},
+    {id:"cancels", label:"الإلغاء والندب", src:"bulletin", filter:"الغاء|ندب",
+     fields:[{k:"name",l:"الاسم"},{k:"job",l:"الوظيفة"},{k:"from",l:"من"},{k:"to",l:"إلى"},{k:"notes",l:"نوع الإجراء"}]}
   ];
   var curSec = "schools";
   function sessPhone(){ try{ var s=JSON.parse(localStorage.getItem("session")||"{}"); return s.phone||""; }catch(e){ return ""; } }
@@ -198,7 +202,12 @@
         done(rows);
       });
     } else {
-      apiGet({action:"secadm", do:"list", sec:sec}).then(function(r){ done((r && r.ok ? (r.rows||[]) : [])); });
+      var sid = d.src || sec;
+      apiGet({action:"secadm", do:"list", sec:sid}).then(function(r){
+        var rows = (r && r.ok ? (r.rows||[]) : []);
+        if(d.filter){ var re = new RegExp(d.filter); rows = rows.filter(function(x){ var dd=x.data||{}; return re.test(String(dd.notes||"") + " " + String(dd.to||"")); }); }
+        done(rows);
+      });
     }
   }
   function secSave(sec, id, data, done){
@@ -206,18 +215,18 @@
     if(d.mode === "coord"){
       apiGet({action:"coordadm", do:"save", id:(id||""), school:data.school, classes:data.classes, shortage:data.shortage, surplus:data.surplus}).then(done);
     } else {
-      apiGet({action:"secadm", do:"save", sec:sec, id:(id||""), data:JSON.stringify(data)}).then(done);
+      apiGet({action:"secadm", do:"save", sec:(d.src||sec), id:(id||""), data:JSON.stringify(data)}).then(done);
     }
   }
   function secDel(sec, id, done){
     var d = secDef(sec);
     var act = (d.mode === "coord") ? "coordadm" : "secadm";
-    apiGet({action:act, do:"del", sec:sec, id:id}).then(done);
+    apiGet({action:act, do:"del", sec:(d.src||sec), id:id}).then(done);
   }
   function secMove(sec, id, dir, done){
     var d = secDef(sec);
     var act = (d.mode === "coord") ? "coordadm" : "secadm";
-    apiGet({action:act, do:"move", sec:sec, id:id, dir:dir}).then(done);
+    apiGet({action:act, do:"move", sec:(d.src||sec), id:id, dir:dir}).then(done);
   }
   function mountCoord(){
     if(sessLevel() !== "coord") return;
