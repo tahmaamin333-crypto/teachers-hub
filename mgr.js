@@ -99,6 +99,17 @@
     }catch(e){}
   }
   patchScriptSrc();
+  /* لو الصفحة فتحت على لوحة المدير قبل ما الملف ده يتحمّل، الطلب الأول بيروح
+     من غير الكود. هنا بنعيد تشغيل الراوتر بعد ما الاعتراض بقى جاهز. */
+  (function kick(){
+    try{
+      if(!sessionStorage.getItem(CODEKEY)) return;
+      if(String(location.hash).indexOf("#/director") !== 0) return;
+      setTimeout(function(){
+        try{ window.dispatchEvent(new HashChangeEvent("hashchange")); }catch(e){}
+      }, 500);
+    }catch(e){}
+  })();
 
   document.addEventListener("submit", function(ev){
     var f = ev.target;
