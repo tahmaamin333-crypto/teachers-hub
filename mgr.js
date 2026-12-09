@@ -150,6 +150,114 @@
     }catch(e){}
   })();
 
+  /* لوحة مسؤول تنسيق الإداريين: إضافة/تعديل/حذف/تحريك/تصدير Excel — بتظهر في صفحة #/admins بس */
+  var EP = "https://script.google.com/macros/s/AKfycbwRR8-XRQgHnAsUb1vlLPW_Pj9qr7GoD_M-2WFpXbbZyITaouZ_ARN4O_XB3A28Q49LzA/exec";
+  var SEEDFLAG = "coord_seeded";
+  function sessPhone(){ try{ var s=JSON.parse(localStorage.getItem("session")||"{}"); return s.phone||""; }catch(e){ return ""; } }
+  function sessLevel(){ try{ var s=JSON.parse(localStorage.getItem("session")||"{}"); return (s.staff||{}).level||""; }catch(e){ return ""; } }
+  function coordApi(params){
+    var p = {action:"coordadm", phone:sessPhone(), code:(sessionStorage.getItem(CODEKEY)||"")};
+    for(var k in params){ if(params.hasOwnProperty(k)) p[k] = params[k]; }
+    var q = Object.keys(p).map(function(k){ return k + "=" + encodeURIComponent(p[k]); }).join("&");
+    return fetch(EP + "?" + q + "&callback=cb", {cache:"no-store"}).then(function(r){ return r.text(); }).then(function(t){
+      var m = /^\s*[A-Za-z0-9_$.]+\s*\(([\s\S]*)\)\s*;?\s*$/.exec(t);
+      return m ? JSON.parse(m[1]) : null;
+    });
+  }
+  function esc2(s){ return String(s==null?"":s).replace(/[&<>"]/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]; }); }
+  function mountCoord(){
+    if(sessLevel() !== "coord") return;
+    if(String(location.hash).indexOf("#/admins") !== 0) return;
+    if(document.getElementById("cadmin")) return;
+    var host = document.querySelector(".wrap");
+    if(!host) return;
+    var box = document.createElement("div");
+    box.className = "box"; box.id = "cadmin";
+    box.innerHTML = '<b>🔧 إدارة بيانات التنسيق</b>'
+      + '<p class="muted">تعديل وإضافة وحذف وترتيب سجلات المدارس، وتحميل نسخة Excel. الحذف قابل للاسترجاع.</p>'
+      + '<div id="cadminmsg" class="muted"></div>'
+      + '<div style="overflow:auto"><table class="tbl"><thead><tr><th>المدرسة</th><th>الفصول</th><th>العجز</th><th>الزيادة</th><th>أدوات</th></tr></thead><tbody id="cadminrows"></tbody></table></div>'
+      + '<p><button class="btn" type="button" id="cadminadd">➕ إضافة سجل</button> <button class="btn" type="button" id="cadminexcel">⬇️ تحميل نسخة Excel</button></p>';
+    host.appendChild(box);
+    document.getElementById("cadminadd").onclick = function(){
+      var school = prompt("اسم المدرسة:"); if(!school) return;
+      var classes = prompt("عدد الفصول:", "0"), shortage = prompt("العجز:", "0"), surplus = prompt("الزيادة:", "0");
+      coordApi({do:"save", school:school, classes:classes, shortage:shortage, surplus:surplus}).then(function(r){ loadCoord(r && r.ok ? "تمت الإضافة." : "تعذر الحفظ."); });
+    };
+    document.getElementById("cadminexcel").onclick = function(){
+      var m = document.getElementById("cadminmsg");
+      coordApi({do:"csv"}).then(function(r){
+        if(!r || !r.ok || !r.csv){ if(m) m.textContent = "تعذر تجهيز الملف."; return; }
+        var blob = new Blob([r.csv], {type:"text/csv;charset=utf-8"});
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "تنسيق-الاداريين.csv";
+        document.body.appendChild(a); a.click();
+        setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+        if(m) m.textContent = "تم تحميل النسخة.";
+      });
+    };
+    loadCoord("");
+  }
+  function seedCoord(rows){
+    if(rows.length) return;
+    try{ if(sessionStorage.getItem(SEEDFLAG)) return; }catch(e){}
+    fetch("coordination.json?v=" + Date.now()).then(function(r){ return r.json(); }).then(function(all){
+      if(!Array.isArray(all) || !all.length) return;
+      var items = all.map(function(x){ return {school:String(x.school||""), classes:(x.classes==null?"":x.classes), shortage:(x.shortage==null?"":x.shortage), surplus:(x.surplus==null?"":x.surplus)}; }).filter(function(x){ return x.school; });
+      if(!items.length) return;
+      try{ sessionStorage.setItem(SEEDFLAG, "1"); }catch(e){}
+      var m = document.getElementById("cadminmsg");
+      if(m) m.textContent = "بنجهّز البيانات من ملف الموقع... (" + items.length + " مدرسة)";
+      var i = 0;
+      function step(){
+        if(i >= items.length){ loadCoord("تم تجهيز البيانات من ملف الموقع."); return; }
+        var batch = items.slice(i, i + 6);
+        i += 6;
+        Promise.all(batch.map(function(it){ return coordApi({do:"save", school:it.school, classes:it.classes, shortage:it.shortage, surplus:it.surplus}); }))
+          .then(step).catch(step);
+      }
+      step();
+    }).catch(function(){});
+  }
+  function loadCoord(msg){
+    var tb = document.getElementById("cadminrows");
+    if(!tb) return;
+    coordApi({do:"list"}).then(function(r){
+      var m = document.getElementById("cadminmsg");
+      if(!r || !r.ok){ if(m) m.textContent = "تعذر تحميل البيانات."; return; }
+      var rows = r.rows || [];
+      tb.innerHTML = rows.map(function(x){
+        return '<tr style="' + (x.deleted ? "opacity:.45" : "") + '"><td>' + esc2(x.school) + '</td><td>' + esc2(x.classes) + '</td><td>' + esc2(x.shortage) + '</td><td>' + esc2(x.surplus) + '</td><td style="white-space:nowrap">'
+          + '<button class="btn" type="button" data-a="edit" data-id="' + esc2(x.id) + '">تعديل</button> '
+          + '<button class="btn" type="button" data-a="up" data-id="' + esc2(x.id) + '">▲</button> '
+          + '<button class="btn" type="button" data-a="down" data-id="' + esc2(x.id) + '">▼</button> '
+          + '<button class="btn" type="button" data-a="' + (x.deleted ? "restore" : "del") + '" data-id="' + esc2(x.id) + '">' + (x.deleted ? "استرجاع" : "حذف") + '</button>'
+          + '</td></tr>';
+      }).join("") || '<tr><td colspan="5" class="muted">مفيش سجلات لسه. استخدم «إضافة سجل».</td></tr>';
+      if(m && msg) m.textContent = msg;
+      Array.prototype.forEach.call(tb.querySelectorAll("button"), function(b){
+        b.onclick = function(){
+          var id = b.getAttribute("data-id"), a = b.getAttribute("data-a");
+          if(a === "edit"){
+            var tr = b.parentNode.parentNode, tds = tr.querySelectorAll("td");
+            var school = prompt("اسم المدرسة:", tds[0].textContent);
+            if(school === null) return;
+            var classes = prompt("عدد الفصول:", tds[1].textContent);
+            var shortage = prompt("العجز:", tds[2].textContent);
+            var surplus = prompt("الزيادة:", tds[3].textContent);
+            coordApi({do:"save", id:id, school:school, classes:classes, shortage:shortage, surplus:surplus}).then(function(r2){ loadCoord(r2 && r2.ok ? "تم التعديل." : "تعذر التعديل."); });
+            return;
+          }
+          if(a === "up" || a === "down"){ coordApi({do:"move", id:id, dir:a}).then(function(r3){ loadCoord(r3 && r3.ok ? "" : "مش ممكن يتحرك أكتر."); }); return; }
+          if(a === "del"){ if(!confirm("حذف السجل؟ (ينفع ترجعه بعدين)")) return; coordApi({do:"del", id:id}).then(function(){ loadCoord("تم الحذف."); }); return; }
+          if(a === "restore"){ coordApi({do:"restore", id:id}).then(function(){ loadCoord("تم الاسترجاع."); }); return; }
+        };
+      });
+      if(!rows.length) seedCoord(rows);
+    });
+  }
+  setInterval(mountCoord, 900);
   document.addEventListener("submit", function(ev){
     var f = ev.target;
     if(!f || f.id !== "jf") return;
