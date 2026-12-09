@@ -1,24 +1,29 @@
 name: free-courses
+
 on:
   schedule:
-    # احتياطي: مرتين في اليوم بتوقيت القاهرة (٢ الفجر).
+    # احتياطي: ٢ الفجر بتوقيت القاهرة.
     - cron: "0 0 * * *"
     - cron: "0 23 * * *"
-  # المشغّل الأساسي: بعد كل تشغيل لأخبار التعليم (كل ساعتين) والبوابة تحت بتخلّيه مرة واحدة في اليوم.
+  # المشغّل الأساسي: بعد كل تشغيل لأخبار التعليم (كل ساعتين)، والبوابة بتخلّيه مرة واحدة في اليوم.
   workflow_run:
-    workflows: [".github/workflows/news.yml"]
+    workflows: ["أخبار التعليم", ".github/workflows/news.yml"]
     types: [completed]
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+
       - name: بوابة اليوم (مرة واحدة في اليوم)
         id: guard
         run: |
@@ -27,28 +32,65 @@ jobs:
           from datetime import datetime
           from zoneinfo import ZoneInfo
           today = datetime.now(ZoneInfo('Africa/Cairo')).date().isoformat()
-          try:
-              gen = json.load(open('free-courses.json')).get('generatedAt', '')
-          except Exception:
-              gen = ''
-          run = os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch' or gen[:10] != today
-          print('Cairo today:', today, '| generatedAt:', gen, '| run:', run)
+          def day(path, key):
+              try:
+                  return str(json.load(open(path, encoding='utf-8')).get(key, ''))[:10]
+              except Exception:
+                  return ''
+          gen = day('free-courses.json', 'generatedAt')
+          att = day('free-courses-attempt.json', 'attemptedAt')
+          run = (os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch') or (gen != today and att != today)
+          print('Cairo today:', today, '| generatedAt:', gen, '| last attempt:', att, '| run:', run)
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
               f.write('run=%s\n' % ('true' if run else 'false'))
           PY
+
       - name: بناء قائمة الدورات المجانية
         if: steps.guard.outputs.run == 'true'
         env:
           LIMIT_PER_SOURCE: "40"
           MAX_CHECK: "60"
         run: python3 tools/fetch_free_courses.py
+
+      - name: حماية القائمة القديمة لو الفحص رجّع نتيجة أضعف
+        if: steps.guard.outputs.run == 'true'
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          def load(txt):
+              try:
+                  return json.loads(txt)
+              except Exception:
+                  return {}
+          old = load(subprocess.run(['git', 'show', 'HEAD:free-courses.json'], capture_output=True, text=True).stdout)
+          try:
+              new = json.load(open('free-courses.json', encoding='utf-8'))
+          except Exception:
+              new = {}
+          def okc(d):
+              return sum(1 for i in d.get('items', []) if i.get('status') == 'ok')
+          o, n = okc(old), okc(new)
+          print('الدورات الشغالة قبل:', o, '| بعد الفحص:', n)
+          if n == 0 or n < max(1, o // 2):
+              subprocess.run(['git', 'checkout', '--', 'free-courses.json'], check=False)
+              today = datetime.now(ZoneInfo('Africa/Cairo')).isoformat(timespec='seconds')
+              with open('free-courses-attempt.json', 'w', encoding='utf-8') as f:
+                  json.dump({'attemptedAt': today, 'kept': True, 'okBefore': o, 'okAfter': n,
+                             'note': 'المصدر رجّع نتيجة أضعف من المحفوظة، فالتحديث اترفض.'}, f, ensure_ascii=False, indent=1)
+                  f.write('\n')
+              print('اترفض التحديث، والقائمة القديمة زي ما هي.')
+          PY
+
       - name: حفظ التغييرات لو فيه جديد
         if: steps.guard.outputs.run == 'true'
         run: |
-          if [ -n "$(git status --porcelain free-courses.json)" ]; then
+          if [ -n "$(git status --porcelain free-courses.json free-courses-attempt.json)" ]; then
             git config user.name "free-courses-bot"
             git config user.email "actions@users.noreply.github.com"
             git add free-courses.json
+            if [ -f free-courses-attempt.json ]; then git add free-courses-attempt.json; fi
             git commit -m "chore: تحديث الدورات المجانية"
             git push
           else
