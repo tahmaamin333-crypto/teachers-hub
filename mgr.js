@@ -194,6 +194,185 @@
     });
   }
   function secDef(id){ for(var i=0;i<SECS.length;i++){ if(SECS[i].id === id) return SECS[i]; } return SECS[0]; }
+
+
+  /* بيانات المدارس المجمعة للزائر العادي (بدون أي بيانات شخصية) */
+  function pubSchoolsLoad(){
+    try{
+      if(String(location.hash).indexOf('#/admins') !== 0) return;
+      if(document.getElementById("pubschools")) return;
+      var el = null, all = document.querySelectorAll("p,div,section,li");
+      for(var i=0;i<all.length;i++){
+        var t = (all[i].textContent || "").trim();
+        if(t.indexOf("ستُعرض هنا أعداد الفصول") === 0 && all[i].children.length === 0){ el = all[i]; break; }
+      }
+      if(!el) return;
+      var box = document.createElement("div");
+      box.id = "pubschools";
+      box.innerHTML = '<div style="padding:10px;color:#555">جاري تحميل بيانات المدارس…</div>';
+      el.parentNode.insertBefore(box, el.nextSibling);
+      fetch(EP + "?action=pubschools&callback=cb", {cache:"no-store"}).then(function(r){ return r.text(); }).then(function(t){
+        var m = /^\s*[A-Za-z0-9_$.]+\s*\(([\s\S]*)\)\s*;?\s*$/.exec(t);
+        var j = null;
+        try{ j = m ? JSON.parse(m[1]) : null; }catch(e){ j = null; }
+        if(!j || !j.ok || !j.rows || !j.rows.length){
+          box.innerHTML = '<div style="padding:10px;color:#a00">تعذر تحميل البيانات دلوقتي. جرّب تحديث الصفحة.</div>';
+          return;
+        }
+        var h = '<div style="overflow:auto"><table style="width:100%;border-collapse:collapse;font-size:14px">'
+          + '<thead><tr><th style="padding:6px;border-bottom:1px solid #ddd">المدرسة</th>'
+          + '<th style="padding:6px;border-bottom:1px solid #ddd">الفصول</th>'
+          + '<th style="padding:6px;border-bottom:1px solid #ddd">العجز</th>'
+          + '<th style="padding:6px;border-bottom:1px solid #ddd">الزيادة</th></tr></thead><tbody>';
+        for(var k=0;k<j.rows.length;k++){
+          var r = j.rows[k];
+          h += '<tr><td style="padding:6px;border-bottom:1px solid #eee">' + esc2(r.school) + '</td>'
+            + '<td style="padding:6px;border-bottom:1px solid #eee">' + esc2(r.classes) + '</td>'
+            + '<td style="padding:6px;border-bottom:1px solid #eee">' + esc2(r.shortage) + '</td>'
+            + '<td style="padding:6px;border-bottom:1px solid #eee">' + esc2(r.surplus) + '</td></tr>';
+        }
+        box.innerHTML = h + '</tbody></table></div><div style="font-size:12px;color:#666;padding:8px 4px">'
+          + j.rows.length + ' مدرسة — أعداد مجمعة فقط، بدون أي بيانات شخصية.</div>';
+      }).catch(function(){
+        box.innerHTML = '<div style="padding:10px;color:#a00">تعذر تحميل البيانات دلوقتي. جرّب تحديث الصفحة.</div>';
+      });
+    }catch(e){}
+  }
+  function pubSchoolsWatch(){
+    var tries = 0;
+    function tick(){ pubSchoolsLoad(); if(++tries < 12 && !document.getElementById("pubschools")) setTimeout(tick, 500); }
+    tick();
+  }
+  window.addEventListener("hashchange", function(){ setTimeout(pubSchoolsLoad, 400); setTimeout(pubSchoolsLoad, 1500); });
+  if(document.readyState === "loading"){ document.addEventListener("DOMContentLoaded", pubSchoolsWatch); } else { pubSchoolsWatch(); }
+
+  /* ===== XLSX-BEGIN: كاتب ملفات Excel بسيط جوه المتصفح (ZIP مخزّن بدون ضغط) ===== */
+  var CRC_TBL = null;
+  function crcTbl_(){
+    if(CRC_TBL) return CRC_TBL;
+    var t = new Uint32Array(256);
+    for(var n=0;n<256;n++){
+      var c = n;
+      for(var k=0;k<8;k++){ c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1); }
+      t[n] = c >>> 0;
+    }
+    CRC_TBL = t; return t;
+  }
+  function crc32_(u8){
+    var t = crcTbl_(), c = 0xFFFFFFFF;
+    for(var i=0;i<u8.length;i++){ c = t[(c ^ u8[i]) & 0xFF] ^ (c >>> 8); }
+    return (c ^ 0xFFFFFFFF) >>> 0;
+  }
+  function utf8_(str){
+    if(window.TextEncoder) return new TextEncoder().encode(str);
+    var s = unescape(encodeURIComponent(str)), a = new Uint8Array(s.length);
+    for(var i=0;i<s.length;i++) a[i] = s.charCodeAt(i);
+    return a;
+  }
+  function zipStore_(files){
+    var parts = [], central = [], offset = 0, i;
+    function u16(v){ return [v & 255, (v >> 8) & 255]; }
+    function u32(v){ return [v & 255, (v >> 8) & 255, (v >> 16) & 255, (v >>> 24) & 255]; }
+    var dosTime = 0, dosDate = ((2026 - 1980) << 9) | (1 << 5) | 1;
+    for(i=0;i<files.length;i++){
+      var name = utf8_(files[i].name), data = files[i].data, crc = crc32_(data);
+      var lh = [].concat([0x50,0x4b,0x03,0x04], u16(20), u16(0), u16(0), u16(dosTime), u16(dosDate),
+        u32(crc), u32(data.length), u32(data.length), u16(name.length), u16(0));
+      parts.push(new Uint8Array(lh), name, data);
+      central.push({name:name, crc:crc, size:data.length, off:offset});
+      offset += lh.length + name.length + data.length;
+    }
+    var cdStart = offset, cd = [];
+    for(i=0;i<central.length;i++){
+      var c = central[i];
+      var ch = [].concat([0x50,0x4b,0x01,0x02], u16(20), u16(20), u16(0), u16(0), u16(dosTime), u16(dosDate),
+        u32(c.crc), u32(c.size), u32(c.size), u16(c.name.length), u16(0), u16(0), u16(0), u16(0), u32(0), u32(c.off));
+      cd.push(new Uint8Array(ch), c.name);
+      cdStart += ch.length + c.name.length;
+    }
+    var eocd = new Uint8Array([].concat([0x50,0x4b,0x05,0x06], u16(0), u16(0),
+      u16(central.length), u16(central.length), u32(cdStart - offset), u32(offset), u16(0)));
+    return new Blob(parts.concat(cd, [eocd]), {type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"});
+  }
+  function xmlEsc_(s){
+    return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+      .replace(/"/g,"&quot;").replace(/'/g,"&apos;").replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g,"");
+  }
+  function colName_(n){
+    var s = "";
+    n = n + 1;
+    while(n > 0){ var m = (n - 1) % 26; s = String.fromCharCode(65 + m) + s; n = Math.floor((n - 1) / 26); }
+    return s;
+  }
+  function sheetXml_(head, rows){
+    var out = [], rn = 1;
+    function rowXml(cells, style, r){
+      var x = '<row r="' + r + '">';
+      for(var j=0;j<cells.length;j++){
+        x += '<c r="' + colName_(j) + r + '" t="inlineStr"' + (style ? ' s="1"' : '') + '><is><t xml:space="preserve">'
+          + xmlEsc_(cells[j]) + "</t></is></c>";
+      }
+      return x + "</row>";
+    }
+    if(head && head.length){ out.push(rowXml(head, true, rn)); rn++; }
+    for(var i=0;i<rows.length;i++){ out.push(rowXml(rows[i], false, rn)); rn++; }
+    return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+      + '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
+      + '<sheetViews><sheetView rightToLeft="1" tabSelected="1" workbookViewId="0"/></sheetViews>'
+      + '<sheetFormatPr defaultRowHeight="16"/><sheetData>' + out.join("") + '</sheetData></worksheet>';
+  }
+  function xlsxBlob_(sheetName, head, rows){
+    var safe = String(sheetName || "بيانات").replace(/[\[\]\*\?\/\\:]/g, " ").slice(0, 31) || "بيانات";
+    var ct = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+      + '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
+      + '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'
+      + '<Default Extension="xml" ContentType="application/xml"/>'
+      + '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>'
+      + '<Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>'
+      + '<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>'
+      + '</Types>';
+    var rels = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+      + '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+      + '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/>'
+      + '</Relationships>';
+    var wb = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+      + '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" '
+      + 'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">'
+      + '<sheets><sheet name="' + xmlEsc_(safe) + '" sheetId="1" r:id="rId1"/></sheets></workbook>';
+    var wbr = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+      + '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+      + '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/>'
+      + '<Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>'
+      + '</Relationships>';
+    var st = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+      + '<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
+      + '<fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts>'
+      + '<fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills>'
+      + '<borders count="1"><border/></borders>'
+      + '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>'
+      + '<cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/>'
+      + '<xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs>'
+      + '</styleSheet>';
+    return zipStore_([
+      {name:"[Content_Types].xml", data:utf8_(ct)},
+      {name:"_rels/.rels", data:utf8_(rels)},
+      {name:"xl/workbook.xml", data:utf8_(wb)},
+      {name:"xl/_rels/workbook.xml.rels", data:utf8_(wbr)},
+      {name:"xl/styles.xml", data:utf8_(st)},
+      {name:"xl/worksheets/sheet1.xml", data:utf8_(sheetXml_(head, rows))}
+    ]);
+  }
+  function saveXlsx(name, sheetName, head, rows){
+    var blob = xlsxBlob_(sheetName, head, rows);
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a); a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 2000);
+    return blob.size;
+  }
+  /* ===== XLSX-END ===== */
+
   function esc2(s){ return String(s==null?"":s).replace(/[&<>"]/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]; }); }
   function secList(sec, done){
     var d = secDef(sec);
@@ -265,17 +444,15 @@
     document.getElementById("cadminexcel").onclick = function(){
       var d = secDef(curSec);
       secList(curSec, function(rows){
-        var head = d.fields.map(function(f){ return '"' + f.l + '"'; }).join(",");
-        var lines = [head].concat(rows.map(function(r){
-          return d.fields.map(function(f){ return '"' + String(r.data[f.k]==null?"":r.data[f.k]).replace(/"/g,'""') + '"'; }).join(",");
-        }));
-        var blob = new Blob(["\ufeff" + lines.join("\r\n")], {type:"text/csv;charset=utf-8"});
-        var a = document.createElement("a");
-        a.href = URL.createObjectURL(blob);
-        a.download = d.label + ".csv";
-        document.body.appendChild(a); a.click();
-        setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1500);
-        var m = document.getElementById("cadminmsg"); if(m) m.textContent = "تم تحميل " + rows.length + " سجل.";
+        var head = d.fields.map(function(f){ return f.l; });
+        var body = rows.map(function(r){ return d.fields.map(function(f){ return String(r.data[f.k]==null?"":r.data[f.k]); }); });
+        var nm = d.label + " " + new Date().toISOString().slice(0,10) + ".xlsx";
+        try{
+          saveXlsx(nm, d.label, head, body);
+          var m = document.getElementById("cadminmsg"); if(m) m.textContent = "تم تحميل " + rows.length + " سجل بصيغة Excel.";
+        }catch(e){
+          var m2 = document.getElementById("cadminmsg"); if(m2) m2.textContent = "تعذر إنشاء ملف Excel: " + (e && e.message ? e.message : e);
+        }
       });
     };
     renderSecs();
