@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T12:53:00Z",
+ "generatedAt": "2026-12-09T16:27:01Z",
  "source": "free-arabic-courses",
  "counts": {
   "total": 30
@@ -17,8 +17,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-05T13:50:33Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
    "id": "f-52f437a2",
@@ -33,7 +33,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-05T13:50:33Z"
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
    "id": "f-431ec5dd",
@@ -48,22 +48,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-05T13:50:33Z"
-  },
-  {
-   "id": "f-a5cfcd2e",
-   "title": "مدخل إلى العلاج الوظيفي في مجال الأطفال",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/occupational-therapy3/",
-   "category": "تعليم",
-   "audience": [
-    "teachers",
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-05T13:50:33Z"
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
    "id": "f-63ade07b",
@@ -78,22 +63,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-05T13:50:33Z"
-  },
-  {
-   "id": "f-0f6f0e2f",
-   "title": "تَأْهِيْلُ مُعَلِّمِي الْعَرَبِيَّةِ لِغَيْرِ النَّاطِقِيْنَ بِهَا",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/arabiclanguageskills5/",
-   "category": "تعليم",
-   "audience": [
-    "teachers",
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": null
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
    "id": "f-f6cb0c83",
@@ -107,14 +77,14 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": null
+   "status": "unreachable",
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
-   "id": "f-325fb363",
-   "title": "ممارسات تطبيقات الذكاء الاصطناعي في التعليم",
+   "id": "f-987e15e3",
+   "title": "تطبيقات جوجل التعليمية",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-rwaq-1501-2026/",
+   "url": "https://rwaq.org/course/googleappstutorials3/",
    "category": "تعليم",
    "audience": [
     "teachers",
@@ -123,13 +93,13 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": null
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
-   "id": "f-8fc15f42",
-   "title": "التخطيط الاستراتيجي الشخصي",
+   "id": "f-c89af3b2",
+   "title": "التجارة الإلكترونية",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/b/",
+   "url": "https://rwaq.org/course/course-v1-rwaq-206-2022/",
    "category": "إدارة وريادة",
    "audience": [
     "students"
@@ -137,7 +107,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-05T13:50:33Z"
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
    "id": "f-11f543ac",
@@ -150,22 +120,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": null
-  },
-  {
-   "id": "f-cd272bfc",
-   "title": "مدخل إلى تاريخ الأندلس، الفردوس المفقود",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-rwaq-202-2026/",
-   "category": "تاريخ وثقافة",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": null
+   "status": "unreachable",
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
    "id": "f-2bcbfdbe",
@@ -179,7 +135,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-05T13:50:33Z"
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
    "id": "f-bccbead7",
@@ -193,7 +149,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-05T13:50:33Z"
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
    "id": "f-719d1943",
@@ -206,14 +162,14 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": null
+   "status": "unreachable",
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
-   "id": "f-bb64c5ed",
-   "title": "الصحفي الشامل في العصر الرقمي",
+   "id": "f-5aa29cef",
+   "title": "التصنيع بإستخدام الطباعة ثلاثية الأبعاد",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/mojo/",
+   "url": "https://rwaq.org/course/course-v1-rwaq-125-2022/",
    "category": "تكنولوجيا",
    "audience": [
     "students"
@@ -221,7 +177,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": null
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
    "id": "f-6ea0d962",
@@ -235,7 +191,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-05T13:50:33Z"
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
    "id": "f-63c2812e",
@@ -249,27 +205,13 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": null
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
-   "id": "f-79b9076f",
-   "title": "علم البيان",
+   "id": "f-c04d37a5",
+   "title": "اختبار القدرات المحوسب",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/albayan2/",
-   "category": "لغات",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": null
-  },
-  {
-   "id": "f-c4ca6f77",
-   "title": "علم المعاني",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/almaany2/",
+   "url": "https://rwaq.org/course/qiyas_strategies_takaful/",
    "category": "أخرى",
    "audience": [
     "students"
@@ -277,133 +219,21 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": null
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
-   "id": "f-6fdce876",
-   "title": "التدبير الإداري المرتكز على النتائج",
+   "id": "f-8fc15f42",
+   "title": "التخطيط الاستراتيجي الشخصي",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/riyali-4/",
+   "url": "https://rwaq.org/course/b/",
    "category": "إدارة وريادة",
    "audience": [
     "students"
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-05T13:50:33Z"
-  },
-  {
-   "id": "f-fa5644f2",
-   "title": "مقدمة في علم التسويق",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/appliedbehavioranalysis/",
-   "category": "تسويق",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": null
-  },
-  {
-   "id": "f-4b0fb001",
-   "title": "مدخل إلى التفكير النقدي",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/cognitive_therapy/",
-   "category": "تطوير ذاتي",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": null
-  },
-  {
-   "id": "f-66f0b77a",
-   "title": "الذكاء الاصطناعي التوليدي للجميع: تطبيقات عملية باستخدام copilot و ChatGPT",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/gai/",
-   "category": "تكنولوجيا",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": null
-  },
-  {
-   "id": "f-e3965c7b",
-   "title": "مقدمة في العلاج المعرفي السلوكي",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/cognitive_therapy3/",
-   "category": "صحة وسلامة",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": null
-  },
-  {
-   "id": "f-f44e4bbf",
-   "title": "الوجيز في فقه المعاملات",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/wajizfiqhmueamalat/",
-   "category": "علوم إسلامية",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-05T13:50:33Z"
-  },
-  {
-   "id": "f-e7b810bc",
-   "title": "علم البديع",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/albadea2/",
-   "category": "لغات",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": null
-  },
-  {
-   "id": "f-523f603d",
-   "title": "تكوين شاعر - أسس ومقوّمات",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/poet/",
-   "category": "أخرى",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": null
-  },
-  {
-   "id": "f-19c806e0",
-   "title": "العمليات الرشيقة Lean Operations",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/islamic_legislation/",
-   "category": "إدارة وريادة",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-05T13:50:33Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
    "id": "f-2fbf977d",
@@ -417,13 +247,13 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": null
+   "checkedAt": "2026-12-09T16:27:01Z"
   },
   {
-   "id": "f-01fec75f",
-   "title": "التفكير التصميمي",
+   "id": "f-279f65bf",
+   "title": "الترويج الذاتي على منصات التواصل الاجتماعي",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-monshaat-m101-2026/",
+   "url": "https://rwaq.org/course/financialsustainability/",
    "category": "تطوير ذاتي",
    "audience": [
     "students"
@@ -431,7 +261,175 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": null
+   "checkedAt": "2026-12-09T16:27:01Z"
+  },
+  {
+   "id": "f-532885e2",
+   "title": "كيف تفكر الآلات - مقدمة في تقنيات الحوسبة",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/1-automatic_control/",
+   "category": "تكنولوجيا",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-09T16:27:01Z"
+  },
+  {
+   "id": "f-e3965c7b",
+   "title": "مقدمة في العلاج المعرفي السلوكي",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/cognitive_therapy3/",
+   "category": "صحة وسلامة",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-09T16:27:01Z"
+  },
+  {
+   "id": "f-ab7d8e24",
+   "title": "أحكام الصيام",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/alsiyaam2/",
+   "category": "علوم إسلامية",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-09T16:27:01Z"
+  },
+  {
+   "id": "f-83c3b558",
+   "title": "قدرات الجامعيين",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/academic_test2/",
+   "category": "أخرى",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-09T16:27:01Z"
+  },
+  {
+   "id": "f-6fdce876",
+   "title": "التدبير الإداري المرتكز على النتائج",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/riyali-4/",
+   "category": "إدارة وريادة",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-09T16:27:01Z"
+  },
+  {
+   "id": "f-21c549e0",
+   "title": "أساسيات تسويق الخدمة",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/services-marketing/",
+   "category": "تسويق",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-09T16:27:01Z"
+  },
+  {
+   "id": "f-45c8ca7d",
+   "title": "العلاقات العامة ومهارات الاتصال",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/hackercertification/",
+   "category": "تطوير ذاتي",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-09T16:27:01Z"
+  },
+  {
+   "id": "f-66f0b77a",
+   "title": "الذكاء الاصطناعي التوليدي للجميع: تطبيقات عملية باستخدام copilot و ChatGPT",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/gai/",
+   "category": "تكنولوجيا",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-09T16:27:01Z"
+  },
+  {
+   "id": "f-76076402",
+   "title": "كيف تتميز وظيفيا؟",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/career-excellence2/",
+   "category": "صحة وسلامة",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-09T16:27:01Z"
+  },
+  {
+   "id": "f-9a2df191",
+   "title": "شرح متن الآجـرومية",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/alajrumia2/",
+   "category": "علوم إسلامية",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-09T16:27:01Z"
+  },
+  {
+   "id": "f-7609f4bf",
+   "title": "من هُنا نبدأ التحصيلي",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/math-exam-ended/",
+   "category": "أخرى",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-09T16:27:01Z"
+  },
+  {
+   "id": "f-19c806e0",
+   "title": "العمليات الرشيقة Lean Operations",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/islamic_legislation/",
+   "category": "إدارة وريادة",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-09T16:27:01Z"
   }
  ]
 }
