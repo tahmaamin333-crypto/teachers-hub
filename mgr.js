@@ -177,7 +177,9 @@
     {id:"bulletin", label:"النشرة", view:"doc",
      fields:[{k:"name",l:"الاسم"},{k:"job",l:"الوظيفة"},{k:"from",l:"الجهة المنقول منها"},{k:"to",l:"الجهة المنقول إليها"},{k:"notes",l:"ملاحظات"}]},
     {id:"cancels", label:"الإلغاء والندب", src:"bulletin", filter:"الغاء|ندب",
-     fields:[{k:"name",l:"الاسم"},{k:"job",l:"الوظيفة"},{k:"from",l:"من"},{k:"to",l:"إلى"},{k:"notes",l:"نوع الإجراء"}]}
+     fields:[{k:"name",l:"الاسم"},{k:"job",l:"الوظيفة"},{k:"from",l:"من"},{k:"to",l:"إلى"},{k:"notes",l:"نوع الإجراء"}]},
+    {id:"staff", label:"بيانات العاملين",
+     fields:[{k:"name",l:"الاسم"},{k:"school",l:"المدرسة/الجهة"},{k:"job",l:"الوظيفة"},{k:"nid",l:"الرقم القومي"},{k:"phone",l:"التليفون"},{k:"stage",l:"المرحلة"},{k:"status",l:"الدرجة/الحالة"}]}
   ];
   var curSec = "schools";
   function sessPhone(){ try{ var s=JSON.parse(localStorage.getItem("session")||"{}"); return s.phone||""; }catch(e){ return ""; } }
