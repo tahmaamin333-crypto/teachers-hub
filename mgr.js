@@ -87,12 +87,32 @@
         enumerable: d.enumerable,
         get: function(){ return d.get.call(this); },
         set: function(v){
+          var handled = false;
           try{
             var c = sessionStorage.getItem(CODEKEY);
             var u = String(v);
-            if(c && u.indexOf("action=dash") >= 0 && u.indexOf("code=") < 0){ v = u + "&code=" + encodeURIComponent(c); }
+            if(c && u.indexOf("action=dash") >= 0){
+              if(u.indexOf("code=") < 0){ u = u + "&code=" + encodeURIComponent(c); }
+              /* سكربت جوجل بيرفض التحميل كـ <script> من الصفحة (onerror)،
+                 لكن نفس الطلب بـ fetch بيرجع تمام. فبنجيبه بـ fetch وبننادي
+                 الكولباك بنفسه، وشكل الطلب اللي app.js مستنيه ما بيتغيرش. */
+              var m = /[?&]callback=([^&]+)/.exec(u);
+              if(m && window.fetch){
+                handled = true;
+                var cb = decodeURIComponent(m[1]);
+                fetch(u, {cache:"no-store"}).then(function(r){ return r.text(); }).then(function(t){
+                  var val = null;
+                  var mm = /^\s*[A-Za-z0-9_$.]+\s*\(([\s\S]*)\)\s*;?\s*$/.exec(t);
+                  if(mm){ try{ val = JSON.parse(mm[1]); }catch(e){ val = null; } }
+                  try{ if(typeof window[cb] === "function") window[cb](val); }catch(e){}
+                }).catch(function(){
+                  try{ if(typeof window[cb] === "function") window[cb](null); }catch(e){}
+                });
+              }
+            }
+            if(!handled){ d.set.call(this, u); return; }
           }catch(e){}
-          d.set.call(this, v);
+          if(!handled){ d.set.call(this, v); }
         }
       });
       window.__mgrSrc = true;
