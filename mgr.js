@@ -178,10 +178,11 @@
     if(sessLevel() !== "coord") return;
     if(String(location.hash).indexOf("#/admins") !== 0) return;
     if(document.getElementById("cadmin")) return;
-    var host = document.querySelector(".wrap");
+    var host = document.getElementById("app") || document.querySelector(".wrap");
     if(!host) return;
     var box = document.createElement("div");
-    box.className = "box"; box.id = "cadmin"; box.style.gridColumn = "1 / -1";
+    box.className = "box"; box.id = "cadmin";
+    box.style.cssText = "position:relative;z-index:5;max-width:1100px;margin:18px auto;background:#fff;border:1px solid #e6e0f2;border-radius:14px;padding:14px;box-shadow:0 2px 10px rgba(91,42,158,.08)";
     box.innerHTML = '<b>🔧 إدارة بيانات التنسيق</b>'
       + '<p class="muted">تعديل وإضافة وحذف وترتيب سجلات المدارس، وتحميل نسخة Excel. الحذف قابل للاسترجاع.</p>'
       + '<div id="cadminmsg" class="muted"></div>'
