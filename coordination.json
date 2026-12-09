@@ -1846,5 +1846,29 @@
 "admins": 3,
 "shortage": 0,
 "surplus": 0
+},
+{
+"school": "ابو حمد الابتدائية",
+"stage": "تعليم اساسى",
+"classes": 12,
+"halls": 0,
+"workers": 4,
+"workersShortage": null,
+"workersSurplus": 1,
+"admins": 3,
+"shortage": 0,
+"surplus": 0
+},
+{
+"school": "طهما بنات ع محمود كمال",
+"stage": "اعدادى",
+"classes": 16,
+"halls": 0,
+"workers": null,
+"workersShortage": null,
+"workersSurplus": null,
+"admins": 1,
+"shortage": 0,
+"surplus": 0
 }
-  ]
+]
