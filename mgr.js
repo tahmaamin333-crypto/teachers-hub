@@ -13,6 +13,10 @@
       codeHash:"9f4ace60de4ffc0680bcd3cfc98687bf822b806921715197995168ffb23d7e73",
       dept:"تنسيق الإداريين", level:"coord", go:"#/admins", hint:"917", label:"مسؤول تنسيق الإداريين" }
   ];
+  /* كل أقسام الموقع — الاختيار هنا بيسجل الصفة بس، ومفيش كود ولا صلاحيات زيادة */
+  var SECTIONS = ["التوجيه المالي والإداري","المتابعة","التخطيط","شؤون العاملين","التخطيط والشؤون",
+    "الصرف والحوافز","تنسيق المعلمين","تنسيق الإداريين","العلاقات العامة","إعلانات","المدارس",
+    "معلم بمدرسة","مجتمع","الإدارة"];
   var CODEKEY = "mgr_code";
   var LEVELKEY = "mgr_level";
   function say(t){ var st=document.getElementById("jstat"); if(st) st.textContent=t; }
@@ -35,6 +39,7 @@
       + '<option value="director">مدير الإدارة</option>'
       + '<option value="pr">مسؤول العلاقات العامة</option>'
       + '<option value="coord">مسؤول تنسيق الإداريين</option>'
+      + SECTIONS.map(function(x){ return '<option value="s:' + x + '">' + x + '</option>'; }).join("")
       + '</select>'
       + '<div id="mgrbox" style="display:none">'
       + '<label>رقم التليفون المسجّل <span class="muted" id="mgrhint"></span></label>'
@@ -45,11 +50,15 @@
       + '</div>';
     stat.parentNode.insertBefore(box, stat);
     document.getElementById("mgrrole").onchange = function(){
-      var v = this.value, b = document.getElementById("mgrbox");
-      b.style.display = v ? "" : "none";
-      var hint = document.getElementById("mgrhint"), r = roleById(v);
+      var v = this.value, b = document.getElementById("mgrbox"), r = roleById(v);
+      b.style.display = r ? "" : "none";
+      var hint = document.getElementById("mgrhint");
       if(hint) hint.textContent = r ? ("(آخر ٣ أرقام " + r.hint + ")") : "";
-      if(!v){ document.getElementById("jmgrphone").value = ""; document.getElementById("jmgrk").value = ""; }
+      try{
+        if(v.indexOf("s:") === 0){ sessionStorage.setItem("chosen_section", v.slice(2)); }
+        else { sessionStorage.removeItem("chosen_section"); }
+      }catch(e){}
+      if(!r){ document.getElementById("jmgrphone").value = ""; document.getElementById("jmgrk").value = ""; }
     };
   }
   function roleById(id){
@@ -172,7 +181,7 @@
     var host = document.querySelector(".wrap");
     if(!host) return;
     var box = document.createElement("div");
-    box.className = "box"; box.id = "cadmin";
+    box.className = "box"; box.id = "cadmin"; box.style.gridColumn = "1 / -1";
     box.innerHTML = '<b>🔧 إدارة بيانات التنسيق</b>'
       + '<p class="muted">تعديل وإضافة وحذف وترتيب سجلات المدارس، وتحميل نسخة Excel. الحذف قابل للاسترجاع.</p>'
       + '<div id="cadminmsg" class="muted"></div>'
@@ -262,7 +271,7 @@
     var f = ev.target;
     if(!f || f.id !== "jf") return;
     var selEl = document.getElementById("mgrrole");
-    if(!selEl || !selEl.value) return;
+    if(!selEl || !selEl.value || selEl.value.indexOf("s:") === 0) return;
     ev.preventDefault();
     ev.stopPropagation();
     if(ev.stopImmediatePropagation) ev.stopImmediatePropagation();
