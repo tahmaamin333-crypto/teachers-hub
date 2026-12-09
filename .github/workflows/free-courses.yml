@@ -1,16 +1,16 @@
 name: free-courses
 on:
   schedule:
-    # ٢ الفجر بتوقيت القاهرة: 00:00 UTC شتاءً، و23:00 UTC صيفًا (التوقيت الصيفي المصري).
+    # احتياطي: مرتين في اليوم بتوقيت القاهرة (٢ الفجر).
     - cron: "0 0 * * *"
     - cron: "0 23 * * *"
+  # المشغّل الأساسي: بعد كل تشغيل لأخبار التعليم (كل ساعتين) والبوابة تحت بتخلّيه مرة واحدة في اليوم.
+  workflow_run:
+    workflows: [".github/workflows/news.yml"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write
-
-concurrency:
-  group: repo-write
-  cancel-in-progress: false
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -19,33 +19,38 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: تأكد إن الساعة ٢ الفجر في القاهرة
-        run: python3 -c "import os,sys;from datetime import datetime;from zoneinfo import ZoneInfo;h=datetime.now(ZoneInfo('Africa/Cairo')).hour;print('Cairo hour:',h);sys.exit(0 if (os.environ.get('GITHUB_EVENT_NAME')=='workflow_dispatch' or h==2) else 1)"
+      - name: بوابة اليوم (مرة واحدة في اليوم)
+        id: guard
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          today = datetime.now(ZoneInfo('Africa/Cairo')).date().isoformat()
+          try:
+              gen = json.load(open('free-courses.json')).get('generatedAt', '')
+          except Exception:
+              gen = ''
+          run = os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch' or gen[:10] != today
+          print('Cairo today:', today, '| generatedAt:', gen, '| run:', run)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('run=%s\n' % ('true' if run else 'false'))
+          PY
       - name: بناء قائمة الدورات المجانية
+        if: steps.guard.outputs.run == 'true'
         env:
           LIMIT_PER_SOURCE: "40"
           MAX_CHECK: "60"
         run: python3 tools/fetch_free_courses.py
-      - name: مزامنة رقم إصدار الملفات في index.html
-        run: node scripts/cache-bust.mjs
       - name: حفظ التغييرات لو فيه جديد
+        if: steps.guard.outputs.run == 'true'
         run: |
-          if [ -n "$(git status --porcelain free-courses.json index.html .cache-manifest.json)" ]; then
+          if [ -n "$(git status --porcelain free-courses.json)" ]; then
             git config user.name "free-courses-bot"
             git config user.email "actions@users.noreply.github.com"
-            git add free-courses.json index.html .cache-manifest.json
+            git add free-courses.json
             git commit -m "chore: تحديث الدورات المجانية"
-            if [ "$(git rev-parse --abbrev-ref HEAD)" = "HEAD" ]; then
-              echo "تشغيل تجريبي على برانش: ماتمش الرفع"
-            else
-              ok=0
-              for i in 1 2 3; do
-                git pull --rebase --autostash origin main || { git rebase --abort 2>/dev/null || true; }
-                if git push; then ok=1; break; fi
-                sleep 5
-              done
-              [ "$ok" = "1" ] || { echo "فشل الرفع بعد 3 محاولات"; exit 1; }
-            fi
+            git push
           else
             echo "no change"
           fi
