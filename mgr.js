@@ -159,13 +159,27 @@
     }catch(e){}
   })();
 
-  /* لوحة مسؤول تنسيق الإداريين: إضافة/تعديل/حذف/تحريك/تصدير Excel — بتظهر في صفحة #/admins بس */
+  /* لوحة مسؤول تنسيق الإداريين: كل أقسام المنظومة (بيانات المدارس + النقل + تصور العمال + الفصول + عمال الأجر + حراس الأمن) */
   var EP = "https://script.google.com/macros/s/AKfycbwRR8-XRQgHnAsUb1vlLPW_Pj9qr7GoD_M-2WFpXbbZyITaouZ_ARN4O_XB3A28Q49LzA/exec";
-  var SEEDFLAG = "coord_seeded";
+  var SECS = [
+    {id:"schools", label:"بيانات المدارس", mode:"coord",
+     fields:[{k:"school",l:"المدرسة"},{k:"classes",l:"الفصول"},{k:"shortage",l:"العجز"},{k:"surplus",l:"الزيادة"}]},
+    {id:"transfers", label:"النقل والندب",
+     fields:[{k:"name",l:"الاسم"},{k:"job",l:"الوظيفة"},{k:"from",l:"من مدرسة"},{k:"to",l:"إلى مدرسة"},{k:"date",l:"التاريخ"},{k:"kind",l:"نقل/ندب"},{k:"notes",l:"ملاحظات"}]},
+    {id:"workers", label:"تصور العمال",
+     fields:[{k:"school",l:"المدرسة"},{k:"classes",l:"الفصول"},{k:"kg",l:"قاعات KG"},{k:"present",l:"الموجود"},{k:"security",l:"أمن"},{k:"needed",l:"المطلوب"},{k:"surplus",l:"الزيادة"},{k:"shortage",l:"العجز"}]},
+    {id:"classes", label:"الفصول",
+     fields:[{k:"school",l:"المدرسة"},{k:"supervisor",l:"الموجه"},{k:"stage",l:"المرحلة"},{k:"classes",l:"عدد الفصول"},{k:"halls",l:"القاعات"},{k:"workers",l:"العمال"},{k:"workersShortage",l:"عجز العمال"},{k:"workersSurplus",l:"زيادة العمال"},{k:"admins",l:"الإداريين"},{k:"shortage",l:"العجز"},{k:"surplus",l:"الزيادة"}]},
+    {id:"daily", label:"عمال الأجر",
+     fields:[{k:"name",l:"الاسم"},{k:"sheetNo",l:"رقم الكشف"},{k:"school",l:"المدرسة"},{k:"address",l:"محل السكن"},{k:"job",l:"الوظيفة"}]},
+    {id:"guards", label:"حراس الأمن",
+     fields:[{k:"school",l:"المدرسة"},{k:"guard",l:"اسم الحارس"},{k:"nid",l:"الرقم القومي"},{k:"amount",l:"المبلغ"},{k:"notes",l:"ملاحظات"},{k:"sheetNo",l:"رقم الشيت"}]}
+  ];
+  var curSec = "schools";
   function sessPhone(){ try{ var s=JSON.parse(localStorage.getItem("session")||"{}"); return s.phone||""; }catch(e){ return ""; } }
   function sessLevel(){ try{ var s=JSON.parse(localStorage.getItem("session")||"{}"); return (s.staff||{}).level||""; }catch(e){ return ""; } }
-  function coordApi(params){
-    var p = {action:"coordadm", phone:sessPhone(), code:(sessionStorage.getItem(CODEKEY)||"")};
+  function apiGet(params){
+    var p = {phone:sessPhone(), code:(sessionStorage.getItem(CODEKEY)||"")};
     for(var k in params){ if(params.hasOwnProperty(k)) p[k] = params[k]; }
     var q = Object.keys(p).map(function(k){ return k + "=" + encodeURIComponent(p[k]); }).join("&");
     return fetch(EP + "?" + q + "&callback=cb", {cache:"no-store"}).then(function(r){ return r.text(); }).then(function(t){
@@ -173,7 +187,38 @@
       return m ? JSON.parse(m[1]) : null;
     });
   }
+  function secDef(id){ for(var i=0;i<SECS.length;i++){ if(SECS[i].id === id) return SECS[i]; } return SECS[0]; }
   function esc2(s){ return String(s==null?"":s).replace(/[&<>"]/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]; }); }
+  function secList(sec, done){
+    var d = secDef(sec);
+    if(d.mode === "coord"){
+      apiGet({action:"coordadm", do:"list"}).then(function(r){
+        var rows = (r && r.ok ? (r.rows||[]) : []).filter(function(x){ return !x.deleted; })
+          .map(function(x){ return {id:x.id, data:{school:x.school, classes:x.classes, shortage:x.shortage, surplus:x.surplus}}; });
+        done(rows);
+      });
+    } else {
+      apiGet({action:"secadm", do:"list", sec:sec}).then(function(r){ done((r && r.ok ? (r.rows||[]) : [])); });
+    }
+  }
+  function secSave(sec, id, data, done){
+    var d = secDef(sec);
+    if(d.mode === "coord"){
+      apiGet({action:"coordadm", do:"save", id:(id||""), school:data.school, classes:data.classes, shortage:data.shortage, surplus:data.surplus}).then(done);
+    } else {
+      apiGet({action:"secadm", do:"save", sec:sec, id:(id||""), data:JSON.stringify(data)}).then(done);
+    }
+  }
+  function secDel(sec, id, done){
+    var d = secDef(sec);
+    var act = (d.mode === "coord") ? "coordadm" : "secadm";
+    apiGet({action:act, do:"del", sec:sec, id:id}).then(done);
+  }
+  function secMove(sec, id, dir, done){
+    var d = secDef(sec);
+    var act = (d.mode === "coord") ? "coordadm" : "secadm";
+    apiGet({action:act, do:"move", sec:sec, id:id, dir:dir}).then(done);
+  }
   function mountCoord(){
     if(sessLevel() !== "coord") return;
     if(String(location.hash).indexOf("#/admins") !== 0) return;
@@ -183,88 +228,87 @@
     var box = document.createElement("div");
     box.className = "box"; box.id = "cadmin";
     box.style.cssText = "position:relative;z-index:5;max-width:1100px;margin:18px auto;background:#fff;border:1px solid #e6e0f2;border-radius:14px;padding:14px;box-shadow:0 2px 10px rgba(91,42,158,.08)";
-    box.innerHTML = '<b>🔧 إدارة بيانات التنسيق</b>'
-      + '<p class="muted">تعديل وإضافة وحذف وترتيب سجلات المدارس، وتحميل نسخة Excel. الحذف قابل للاسترجاع.</p>'
+    box.innerHTML = '<b>🔧 إدارة منظومة التنسيق</b>'
+      + '<p class="muted">اختار القسم، وبعدها تقدر تضيف أو تعدّل أو تحذف أو ترتّب، وتحمّل نسخة Excel للقسم اللي انت واقف عليه. الحذف قابل للاسترجاع من السيرفر.</p>'
+      + '<div id="csegs" style="display:flex;flex-wrap:wrap;gap:6px;margin:8px 0"></div>'
       + '<div id="cadminmsg" class="muted"></div>'
-      + '<div style="overflow:auto"><table class="tbl"><thead><tr><th>المدرسة</th><th>الفصول</th><th>العجز</th><th>الزيادة</th><th>أدوات</th></tr></thead><tbody id="cadminrows"></tbody></table></div>'
-      + '<p><button class="btn" type="button" id="cadminadd">➕ إضافة سجل</button> <button class="btn" type="button" id="cadminexcel">⬇️ تحميل نسخة Excel</button></p>';
+      + '<div style="overflow:auto;max-height:60vh"><table class="tbl"><thead id="chead"></thead><tbody id="cadminrows"></tbody></table></div>'
+      + '<p><button class="btn" type="button" id="cadminadd">➕ إضافة سجل</button> <button class="btn" type="button" id="cadminexcel">⬇️ تحميل نسخة Excel</button> <span id="ccount" class="muted"></span></p>';
     host.appendChild(box);
+    document.getElementById("csegs").innerHTML = SECS.map(function(s){
+      return '<button class="btn" type="button" data-sec="' + s.id + '" style="' + (s.id === curSec ? "" : "opacity:.65") + '">' + s.label + '</button>';
+    }).join("");
+    Array.prototype.forEach.call(document.querySelectorAll("#csegs button"), function(b){
+      b.onclick = function(){ curSec = b.getAttribute("data-sec"); renderSecs(); loadSec(""); };
+    });
     document.getElementById("cadminadd").onclick = function(){
-      var school = prompt("اسم المدرسة:"); if(!school) return;
-      var classes = prompt("عدد الفصول:", "0"), shortage = prompt("العجز:", "0"), surplus = prompt("الزيادة:", "0");
-      coordApi({do:"save", school:school, classes:classes, shortage:shortage, surplus:surplus}).then(function(r){ loadCoord(r && r.ok ? "تمت الإضافة." : "تعذر الحفظ."); });
+      var d = secDef(curSec), data = {};
+      for(var i=0;i<d.fields.length;i++){
+        var f = d.fields[i];
+        var v = prompt(f.l + ":");
+        if(v === null) return;
+        data[f.k] = v;
+      }
+      secSave(curSec, "", data, function(r){ loadSec(r && r.ok ? "تمت الإضافة." : "تعذر الحفظ."); });
     };
     document.getElementById("cadminexcel").onclick = function(){
-      var m = document.getElementById("cadminmsg");
-      coordApi({do:"csv"}).then(function(r){
-        if(!r || !r.ok || !r.csv){ if(m) m.textContent = "تعذر تجهيز الملف."; return; }
-        var blob = new Blob([r.csv], {type:"text/csv;charset=utf-8"});
+      var d = secDef(curSec);
+      secList(curSec, function(rows){
+        var head = d.fields.map(function(f){ return '"' + f.l + '"'; }).join(",");
+        var lines = [head].concat(rows.map(function(r){
+          return d.fields.map(function(f){ return '"' + String(r.data[f.k]==null?"":r.data[f.k]).replace(/"/g,'""') + '"'; }).join(",");
+        }));
+        var blob = new Blob(["\ufeff" + lines.join("\r\n")], {type:"text/csv;charset=utf-8"});
         var a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
-        a.download = "تنسيق-الاداريين.csv";
+        a.download = d.label + ".csv";
         document.body.appendChild(a); a.click();
         setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1500);
-        if(m) m.textContent = "تم تحميل النسخة.";
+        var m = document.getElementById("cadminmsg"); if(m) m.textContent = "تم تحميل " + rows.length + " سجل.";
       });
     };
-    loadCoord("");
+    renderSecs();
+    loadSec("");
   }
-  function seedCoord(rows){
-    if(rows.length) return;
-    try{ if(sessionStorage.getItem(SEEDFLAG)) return; }catch(e){}
-    fetch("coordination.json?v=" + Date.now()).then(function(r){ return r.json(); }).then(function(all){
-      if(!Array.isArray(all) || !all.length) return;
-      var items = all.map(function(x){ return {school:String(x.school||""), classes:(x.classes==null?"":x.classes), shortage:(x.shortage==null?"":x.shortage), surplus:(x.surplus==null?"":x.surplus)}; }).filter(function(x){ return x.school; });
-      if(!items.length) return;
-      try{ sessionStorage.setItem(SEEDFLAG, "1"); }catch(e){}
-      var m = document.getElementById("cadminmsg");
-      if(m) m.textContent = "بنجهّز البيانات من ملف الموقع... (" + items.length + " مدرسة)";
-      var i = 0;
-      function step(){
-        if(i >= items.length){ loadCoord("تم تجهيز البيانات من ملف الموقع."); return; }
-        var batch = items.slice(i, i + 6);
-        i += 6;
-        Promise.all(batch.map(function(it){ return coordApi({do:"save", school:it.school, classes:it.classes, shortage:it.shortage, surplus:it.surplus}); }))
-          .then(step).catch(step);
-      }
-      step();
-    }).catch(function(){});
+  function renderSecs(){
+    Array.prototype.forEach.call(document.querySelectorAll("#csegs button"), function(b){
+      b.style.opacity = (b.getAttribute("data-sec") === curSec) ? "1" : ".65";
+    });
+    var d = secDef(curSec);
+    var head = document.getElementById("chead");
+    if(head) head.innerHTML = "<tr>" + d.fields.map(function(f){ return "<th>" + f.l + "</th>"; }).join("") + "<th>أدوات</th></tr>";
   }
-  function loadCoord(msg){
+  function loadSec(msg){
     var tb = document.getElementById("cadminrows");
     if(!tb) return;
-    coordApi({do:"list"}).then(function(r){
-      var m = document.getElementById("cadminmsg");
-      if(!r || !r.ok){ if(m) m.textContent = "تعذر تحميل البيانات."; return; }
-      var rows = r.rows || [];
+    var d = secDef(curSec);
+    secList(curSec, function(rows){
       tb.innerHTML = rows.map(function(x){
-        return '<tr style="' + (x.deleted ? "opacity:.45" : "") + '"><td>' + esc2(x.school) + '</td><td>' + esc2(x.classes) + '</td><td>' + esc2(x.shortage) + '</td><td>' + esc2(x.surplus) + '</td><td style="white-space:nowrap">'
-          + '<button class="btn" type="button" data-a="edit" data-id="' + esc2(x.id) + '">تعديل</button> '
+        return "<tr>" + d.fields.map(function(f){ return "<td>" + esc2(x.data[f.k]) + "</td>"; }).join("")
+          + '<td style="white-space:nowrap"><button class="btn" type="button" data-a="edit" data-id="' + esc2(x.id) + '">تعديل</button> '
           + '<button class="btn" type="button" data-a="up" data-id="' + esc2(x.id) + '">▲</button> '
           + '<button class="btn" type="button" data-a="down" data-id="' + esc2(x.id) + '">▼</button> '
-          + '<button class="btn" type="button" data-a="' + (x.deleted ? "restore" : "del") + '" data-id="' + esc2(x.id) + '">' + (x.deleted ? "استرجاع" : "حذف") + '</button>'
-          + '</td></tr>';
-      }).join("") || '<tr><td colspan="5" class="muted">مفيش سجلات لسه. استخدم «إضافة سجل».</td></tr>';
-      if(m && msg) m.textContent = msg;
+          + '<button class="btn" type="button" data-a="del" data-id="' + esc2(x.id) + '">حذف</button></td></tr>';
+      }).join("") || '<tr><td colspan="' + (d.fields.length+1) + '" class="muted">مفيش سجلات في القسم ده.</td></tr>';
+      var m = document.getElementById("cadminmsg"); if(m && msg) m.textContent = msg;
+      var c = document.getElementById("ccount"); if(c) c.textContent = "(" + rows.length + " سجل)";
       Array.prototype.forEach.call(tb.querySelectorAll("button"), function(b){
         b.onclick = function(){
           var id = b.getAttribute("data-id"), a = b.getAttribute("data-a");
           if(a === "edit"){
-            var tr = b.parentNode.parentNode, tds = tr.querySelectorAll("td");
-            var school = prompt("اسم المدرسة:", tds[0].textContent);
-            if(school === null) return;
-            var classes = prompt("عدد الفصول:", tds[1].textContent);
-            var shortage = prompt("العجز:", tds[2].textContent);
-            var surplus = prompt("الزيادة:", tds[3].textContent);
-            coordApi({do:"save", id:id, school:school, classes:classes, shortage:shortage, surplus:surplus}).then(function(r2){ loadCoord(r2 && r2.ok ? "تم التعديل." : "تعذر التعديل."); });
+            var tds = b.parentNode.parentNode.querySelectorAll("td"), data = {};
+            for(var i=0;i<d.fields.length;i++){
+              var v = prompt(d.fields[i].l + ":", tds[i].textContent);
+              if(v === null) return;
+              data[d.fields[i].k] = v;
+            }
+            secSave(curSec, id, data, function(r){ loadSec(r && r.ok ? "تم التعديل." : "تعذر التعديل."); });
             return;
           }
-          if(a === "up" || a === "down"){ coordApi({do:"move", id:id, dir:a}).then(function(r3){ loadCoord(r3 && r3.ok ? "" : "مش ممكن يتحرك أكتر."); }); return; }
-          if(a === "del"){ if(!confirm("حذف السجل؟ (ينفع ترجعه بعدين)")) return; coordApi({do:"del", id:id}).then(function(){ loadCoord("تم الحذف."); }); return; }
-          if(a === "restore"){ coordApi({do:"restore", id:id}).then(function(){ loadCoord("تم الاسترجاع."); }); return; }
+          if(a === "up" || a === "down"){ secMove(curSec, id, a, function(r){ loadSec(r && r.ok ? "" : "مش ممكن يتحرك أكتر."); }); return; }
+          if(a === "del"){ if(!confirm("حذف السجل؟ (ينفع يترجع من السيرفر)")) return; secDel(curSec, id, function(){ loadSec("تم الحذف."); }); }
         };
       });
-      if(!rows.length) seedCoord(rows);
     });
   }
   setInterval(mountCoord, 900);
