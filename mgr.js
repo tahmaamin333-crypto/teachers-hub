@@ -54,13 +54,22 @@
         return;
       }
       var token = "mgr-" + r[0].slice(0,12);
-      saveSess({role:"staff", name:name, phone:(phone||mp), email:email, schools:[],
+      var ses = {role:"staff", name:name, phone:(phone||mp), email:email, schools:[],
         staff:{verified:true, dept:CFG.dept, level:CFG.level, token:token, at:new Date().toISOString()},
-        ts:new Date().toISOString()});
-      try{ postRegister({name:name, phone:(phone||mp), email:email, dept:CFG.dept, role:"مدير الإدارة", via:"gate-manager"}); }catch(e){}
+        ts:new Date().toISOString()};
+      try{
+        localStorage.setItem("session", JSON.stringify(ses));
+        localStorage.setItem("session_profile", JSON.stringify(ses));
+        localStorage.setItem("visitor", JSON.stringify({name:ses.name, phone:ses.phone, email:ses.email}));
+        document.cookie = "th_uid=" + encodeURIComponent(JSON.stringify(ses)) + ";path=/;max-age=" + (730*86400) + ";SameSite=Lax" + (location.protocol === "https:" ? ";Secure" : "");
+      }catch(e){ say("⚠️ المتصفح مانع الحفظ على الجهاز: " + (e && e.message ? e.message : e)); return; }
+      try{ if(typeof postRegister === "function"){ postRegister({name:name, phone:(phone||mp), email:email, dept:CFG.dept, role:"مدير الإدارة", via:"gate-manager"}); } }catch(e){}
       say("✅ تم التحقق. جاري فتح صلاحيات مدير الإدارة...");
-      setTimeout(function(){ location.hash = "#/director"; if(typeof route==="function") route(); }, 400);
-    }).catch(function(){ say("⚠️ تعذر التحقق دلوقتي. جرّب تاني."); });
+      setTimeout(function(){
+        location.hash = "#/director";
+        if(typeof route === "function"){ route(); } else { location.reload(); }
+      }, 400);
+    }).catch(function(e){ say("⚠️ تعذر التحقق دلوقتي: " + (e && e.message ? e.message : e)); });
   }
   document.addEventListener("submit", function(ev){
     var f = ev.target;
