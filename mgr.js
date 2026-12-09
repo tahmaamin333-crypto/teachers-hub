@@ -24,42 +24,54 @@
   function enhance(){
     var f = document.getElementById("jf");
     if(!f || f.getAttribute("data-mgr")==="1") return;
-    if(!document.getElementById("jnid")) return;           /* فورم العاملين بس */
+    if(!document.getElementById("jnid")) return;
     var stat = document.getElementById("jstat");
     if(!stat) return;
     f.setAttribute("data-mgr","1");
     var box = document.createElement("div");
-    box.innerHTML = '<p class="muted" style="margin-top:10px"><a href="#" id="mgrtog">أنا من أصحاب الصلاحيات</a></p>'
+    box.innerHTML = '<label>الصفة عند التسجيل</label>'
+      + '<select id="mgrrole">'
+      + '<option value="">موظف عادي</option>'
+      + '<option value="director">مدير الإدارة</option>'
+      + '<option value="pr">مسؤول العلاقات العامة</option>'
+      + '<option value="coord">مسؤول تنسيق الإداريين</option>'
+      + '</select>'
       + '<div id="mgrbox" style="display:none">'
-      + '<label>رقم التليفون المسجّل <span class="muted">(آخر ٣ أرقام زي ما الإدارة بعتتها لك)</span></label>'
+      + '<label>رقم التليفون المسجّل <span class="muted" id="mgrhint"></span></label>'
       + '<input id="jmgrphone" type="tel" inputmode="numeric" maxlength="15" dir="ltr" placeholder="01xxxxxxxxx">'
       + '<label>كود الدخول</label>'
       + '<input id="jmgrk" dir="ltr" maxlength="40" placeholder="الكود اللي استلمته من الإدارة">'
       + '<p class="muted" style="margin:0">محتاج الرقم والكود مع بعض. الرقم لوحده مش كفاية.</p>'
       + '</div>';
     stat.parentNode.insertBefore(box, stat);
-    document.getElementById("mgrtog").onclick = function(e){
-      e.preventDefault();
-      var b = document.getElementById("mgrbox");
-      b.style.display = (b.style.display === "none") ? "" : "none";
+    document.getElementById("mgrrole").onchange = function(){
+      var v = this.value, b = document.getElementById("mgrbox");
+      b.style.display = v ? "" : "none";
+      var hint = document.getElementById("mgrhint"), r = roleById(v);
+      if(hint) hint.textContent = r ? ("(آخر ٣ أرقام " + r.hint + ")") : "";
+      if(!v){ document.getElementById("jmgrphone").value = ""; document.getElementById("jmgrk").value = ""; }
     };
+  }
+  function roleById(id){
+    for(var i=0;i<ROLES.length;i++){ if(ROLES[i].id === id) return ROLES[i]; }
+    return null;
   }
   function mgrLogin(){
     var name  = (document.getElementById("jname").value||"").trim();
     var phone = (document.getElementById("jphone").value||"").trim();
     var email = (document.getElementById("jemail").value||"").trim();
+    var sel   = (document.getElementById("mgrrole").value||"").trim();
     var mp    = (document.getElementById("jmgrphone").value||"").replace(/\D/g,"");
     var code  = (document.getElementById("jmgrk").value||"").trim();
+    if(!sel){ say("اختار الصفة الأول."); return; }
     if(name.length < 3){ say("اكتب اسمك بالكامل."); return; }
     if(mp.length < 10){ say("اكتب رقم التليفون كامل."); return; }
     if(!code){ say("اكتب كود الدخول."); return; }
     if(!(window.crypto && crypto.subtle)){ say("المتصفح ده مش بيدعم التحقق الآمن. افتح الموقع على https."); return; }
     say("بنتحقق من الرقم والكود...");
     Promise.all([sha(mp), sha(code)]).then(function(r){
-      var hit = null;
-      for(var i=0;i<ROLES.length;i++){
-        if(r[0] === ROLES[i].phoneHash && r[1] === ROLES[i].codeHash){ hit = ROLES[i]; break; }
-      }
+      var hit = roleById(sel);
+      if(hit && (r[0] !== hit.phoneHash || r[1] !== hit.codeHash)) hit = null;
       if(!hit){
         say("❌ الرقم أو الكود مش مظبوط. لو الكود مش معاك كلّم الإدارة على واتساب.");
         return;
@@ -141,8 +153,8 @@
   document.addEventListener("submit", function(ev){
     var f = ev.target;
     if(!f || f.id !== "jf") return;
-    var b = document.getElementById("mgrbox");
-    if(!b || b.style.display === "none") return;
+    var selEl = document.getElementById("mgrrole");
+    if(!selEl || !selEl.value) return;
     ev.preventDefault();
     ev.stopPropagation();
     if(ev.stopImmediatePropagation) ev.stopImmediatePropagation();
