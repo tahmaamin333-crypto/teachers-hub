@@ -1,0 +1,77 @@
+/* دخول مدير الإدارة: رقم التليفون + كود دخول، والاتنين بيتقارنوا ببصمة SHA-256.
+   الرقم والكود مش مكتوبين في الملف، فمش ظاهرين لأي حد بيقرا كود الموقع. */
+(function(){
+  var CFG = {
+    phoneHash: "8fbcf95e327b237f015787b26b73d0abc1c86faf747fe4c678cff95415c7bcf1",
+    codeHash:  "dde44c291a15b606a29dee5f11ee25b0ccd400724da6a92a17af4d686d1265f0",
+    dept: "مدير الإدارة",
+    level: "director",
+    hint: "461"
+  };
+  function say(t){ var st=document.getElementById("jstat"); if(st) st.textContent=t; }
+  function hex(buf){ return Array.prototype.map.call(new Uint8Array(buf), function(b){ return ("0"+b.toString(16)).slice(-2); }).join(""); }
+  function sha(s){
+    var enc = new TextEncoder().encode(s);
+    return crypto.subtle.digest("SHA-256", enc).then(hex);
+  }
+  function enhance(){
+    var f = document.getElementById("jf");
+    if(!f || f.getAttribute("data-mgr")==="1") return;
+    if(!document.getElementById("jnid")) return;           /* فورم العاملين بس */
+    var stat = document.getElementById("jstat");
+    if(!stat) return;
+    f.setAttribute("data-mgr","1");
+    var box = document.createElement("div");
+    box.innerHTML = '<p class="muted" style="margin-top:10px"><a href="#" id="mgrtog">أنا مدير الإدارة</a></p>'
+      + '<div id="mgrbox" style="display:none">'
+      + '<label>رقم تليفون مدير الإدارة <span class="muted">(آخر ٣ أرقام ' + CFG.hint + ')</span></label>'
+      + '<input id="jmgrphone" type="tel" inputmode="numeric" maxlength="15" dir="ltr" placeholder="01xxxxxxxxx">'
+      + '<label>كود الدخول</label>'
+      + '<input id="jmgrk" dir="ltr" maxlength="40" placeholder="الكود اللي استلمته من الإدارة">'
+      + '<p class="muted" style="margin:0">محتاج الرقم والكود مع بعض. الرقم لوحده مش كفاية.</p>'
+      + '</div>';
+    stat.parentNode.insertBefore(box, stat);
+    document.getElementById("mgrtog").onclick = function(e){
+      e.preventDefault();
+      var b = document.getElementById("mgrbox");
+      b.style.display = (b.style.display === "none") ? "" : "none";
+    };
+  }
+  function mgrLogin(){
+    var name  = (document.getElementById("jname").value||"").trim();
+    var phone = (document.getElementById("jphone").value||"").trim();
+    var email = (document.getElementById("jemail").value||"").trim();
+    var mp    = (document.getElementById("jmgrphone").value||"").replace(/\D/g,"");
+    var code  = (document.getElementById("jmgrk").value||"").trim();
+    if(name.length < 3){ say("اكتب اسمك بالكامل."); return; }
+    if(mp.length < 10){ say("اكتب رقم تليفون مدير الإدارة كامل."); return; }
+    if(!code){ say("اكتب كود الدخول."); return; }
+    if(!(window.crypto && crypto.subtle)){ say("المتصفح ده مش بيدعم التحقق الآمن. افتح الموقع على https."); return; }
+    say("بنتحقق من الرقم والكود...");
+    Promise.all([sha(mp), sha(code)]).then(function(r){
+      if(r[0] !== CFG.phoneHash || r[1] !== CFG.codeHash){
+        say("❌ الرقم أو الكود مش مظبوط. لو الكود مش معاك كلّم الإدارة على واتساب.");
+        return;
+      }
+      var token = "mgr-" + r[0].slice(0,12);
+      saveSess({role:"staff", name:name, phone:(phone||mp), email:email, schools:[],
+        staff:{verified:true, dept:CFG.dept, level:CFG.level, token:token, at:new Date().toISOString()},
+        ts:new Date().toISOString()});
+      try{ postRegister({name:name, phone:(phone||mp), email:email, dept:CFG.dept, role:"مدير الإدارة", via:"gate-manager"}); }catch(e){}
+      say("✅ تم التحقق. جاري فتح صلاحيات مدير الإدارة...");
+      setTimeout(function(){ location.hash = "#/director"; if(typeof route==="function") route(); }, 400);
+    }).catch(function(){ say("⚠️ تعذر التحقق دلوقتي. جرّب تاني."); });
+  }
+  document.addEventListener("submit", function(ev){
+    var f = ev.target;
+    if(!f || f.id !== "jf") return;
+    var b = document.getElementById("mgrbox");
+    if(!b || b.style.display === "none") return;
+    ev.preventDefault();
+    ev.stopPropagation();
+    if(ev.stopImmediatePropagation) ev.stopImmediatePropagation();
+    mgrLogin();
+  }, true);
+  setInterval(enhance, 700);
+  if(document.readyState !== "loading") enhance();
+})();
