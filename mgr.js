@@ -64,6 +64,8 @@
         document.cookie = "th_uid=" + encodeURIComponent(JSON.stringify(ses)) + ";path=/;max-age=" + (730*86400) + ";SameSite=Lax" + (location.protocol === "https:" ? ";Secure" : "");
       }catch(e){ say("⚠️ المتصفح مانع الحفظ على الجهاز: " + (e && e.message ? e.message : e)); return; }
       try{ if(typeof postRegister === "function"){ postRegister({name:name, phone:(phone||mp), email:email, dept:CFG.dept, role:"مدير الإدارة", via:"gate-manager"}); } }catch(e){}
+      try{ sessionStorage.setItem(CODEKEY, code); }catch(e){}
+      patchJsonp();
       say("✅ تم التحقق. جاري فتح صلاحيات مدير الإدارة...");
       setTimeout(function(){
         location.hash = "#/director";
@@ -71,6 +73,29 @@
       }, 400);
     }).catch(function(e){ say("⚠️ تعذر التحقق دلوقتي: " + (e && e.message ? e.message : e)); });
   }
+  /* كود المدير بيتخزن في sessionStorage للتاب، وبيتبعت مع طلبات لوحة المدير
+     عشان السيرفر يتأكد منه (السيرفر بيرفض أي طلب من غير الكود). */
+  var CODEKEY = "mgr_code";
+  function patchJsonp(){
+    if(window.__mgrJsonp) return;
+    if(typeof window.jsonp !== "function") return;
+    var orig = window.jsonp;
+    window.jsonp = function(url, tag){
+      try{
+        var c = sessionStorage.getItem(CODEKEY);
+        var u = String(url);
+        if(c && u.indexOf("action=dash") >= 0 && u.indexOf("code=") < 0){ url = u + "&code=" + encodeURIComponent(c); }
+      }catch(e){}
+      return orig(url, tag);
+    };
+    window.__mgrJsonp = true;
+  }
+  function waitJsonp(n){
+    patchJsonp();
+    if(!window.__mgrJsonp && n < 40) setTimeout(function(){ waitJsonp(n+1); }, 250);
+  }
+  waitJsonp(0);
+
   document.addEventListener("submit", function(ev){
     var f = ev.target;
     if(!f || f.id !== "jf") return;
