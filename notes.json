@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-10T02:42:43.822Z",
+ "generatedAt": "2026-12-10T11:52:44.875Z",
  "note": "مذكرات وملخصات ومراجعات للطلبة. كل مذكرة بتفتح على صفحتها عند المصدر الأصلي، والموقع مش بيستضيف نسخة منها.",
- "total": 174,
+ "total": 173,
  "byStage": {
   "ابتدائي": {
-   "total": 76,
+   "total": 75,
    "grades": {
     "1": 5,
-    "2": 23,
+    "2": 22,
     "3": 3,
     "4": 10,
     "5": 27,
@@ -44,7 +44,7 @@
    "url": "https://mozkrat.com/grade/primary-2",
    "note": "مذكرات - صفحة صف",
    "status": "ok",
-   "found": 19
+   "found": 18
   },
   {
    "url": "https://mozkrat.com/grade/primary-5",
@@ -217,12 +217,12 @@
    "trust": "unofficial"
   },
   {
-   "title": "نموذجان نوفمبر تربية دينية تانية ابتدائي ترم أول: سورة التين والأذان والإقامة واسم الله البصير",
-   "url": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%B4%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D9%87%D8%AF%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85",
+   "title": "المراجعة النهائية في التربية الدينية بالاجابات للصف الثاني الابتدائى الترم الاول 2027 pdf",
+   "url": "https://mozkrat.com/file/%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
    "kind": "page",
    "stage": "ابتدائي",
    "grade": 2,
-   "term": 0,
+   "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/primary-2",
@@ -375,18 +375,6 @@
   {
    "title": "نماذج امتحانات سلاح التلميذ في اللغة العربية اختبار نوفمبر بالاجابات للصف الثاني الابتدائي الترم الاول 2027 pdf",
    "url": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%AA%D9%84%D9%85%D9%8A%D8%B0-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
-   "kind": "page",
-   "stage": "ابتدائي",
-   "grade": 2,
-   "term": 1,
-   "host": "mozkrat.com",
-   "source": "مذكرات - صفحة صف",
-   "sourceUrl": "https://mozkrat.com/grade/primary-2",
-   "trust": "unofficial"
-  },
-  {
-   "title": "نماذج امتحانات شهر نوفمبر في التربية الدينية بالاجابات للصف الثاني الابتدائى الترم الاول 2027 pdf هدية من التأسيس السليم",
-   "url": "https://mozkrat.com/preview/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%B4%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D9%87%D8%AF%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85",
    "kind": "page",
    "stage": "ابتدائي",
    "grade": 2,
