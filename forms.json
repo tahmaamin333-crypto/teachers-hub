@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T11:53:17.224Z",
+ "generatedAt": "2026-12-11T05:23:12.436Z",
  "note": "نماذج PDF جاهزة للطباعة. «رسمي» = موقع حكومي/تعليمي (gov.eg أو edu.eg)، «غير رسمي» = موقع آخر. الموقع بيفتح رابط المصدر ومش بيستضيف نسخة.",
  "total": 41,
  "dead": 0,
@@ -81,7 +81,7 @@
   {
    "url": "https://fymedu.online/FilesAndForms.php",
    "note": "مديرية التربية والتعليم بالفيوم - ملفات ونماذج",
-   "status": "empty",
+   "status": "unreachable",
    "found": 0
   }
  ],
