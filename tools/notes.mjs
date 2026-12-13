@@ -57,17 +57,24 @@ function parseMeta(text) {
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const kindOf = (u) => (/\.pdf(\?|#|$)/i.test(u) ? 'pdf' : /\.docx?(\?|#|$)/i.test(u) ? 'doc' : 'page');
 
-async function fetchText(url, ms = 20000, tries = 2) {
+// إعادة محاولة: أي فشل (شبكة أو كود) بيتعاد مرتين بفاصل قصير قبل ما نعتبر المصدر واقف
+async function fetchText(url, ms = 20000, tries = 3) {
+  let last = { ok: false, status: 0, body: '' };
   for (let i = 0; i < tries; i++) {
     const c = new AbortController(); const t = setTimeout(() => c.abort(), ms);
     try {
       const r = await fetch(url, { headers: { 'user-agent': UA, 'accept-language': 'ar,en;q=0.8' }, redirect: 'follow', signal: c.signal });
-      if (r.status === 429 && i + 1 < tries) { clearTimeout(t); await new Promise(z => setTimeout(z, 4000)); continue; }
-      return { ok: r.ok, status: r.status, body: r.ok ? await r.text() : '' };
-    } catch (e) { return { ok: false, status: 0, body: '', error: String(e.message || e) }; }
-    finally { clearTimeout(t); }
+      if (r.ok) { clearTimeout(t); const body = await r.text(); return { ok: true, status: r.status, body }; }
+      last = { ok: false, status: r.status, body: '' };
+      if (i + 1 < tries) { clearTimeout(t); await new Promise(z => setTimeout(z, r.status === 429 ? 6000 : 3000)); continue; }
+      return last;
+    } catch (e) {
+      last = { ok: false, status: 0, body: '', error: String(e.message || e) };
+      if (i + 1 < tries) { clearTimeout(t); await new Promise(z => setTimeout(z, 3000)); continue; }
+      return last;
+    } finally { clearTimeout(t); }
   }
-  return { ok: false, status: 429, body: '' };
+  return last;
 }
 
 const seenUrl = new Set(), seenTitle = new Set();
@@ -155,6 +162,41 @@ try {
   }
   if (added) console.log(`+ ${added} من القائمة المتحققة`);
 } catch (e) { if (e.code !== 'ENOENT') console.log('notes-extra: ', e.message); }
+
+// دمج مع نسخة اليوم اللي قبله: العنصر القديم بيفضل لو رابطه لسه شغال، وبيتشال بس لو رجع 404 مؤكد
+try {
+  const { readFile } = await import('node:fs/promises');
+  const prev = JSON.parse(await readFile('notes.json', 'utf8'));
+  const prevItems = Array.isArray(prev.items) ? prev.items : [];
+  const candidates = [];
+  for (const it of prevItems) {
+    if (!it || !it.url || !it.title) continue;
+    const key = String(it.url).split('#')[0].replace(/\/$/, '');
+    if (seenUrl.has(key) || seenTitle.has(norm(it.title).slice(0, 90))) continue;
+    candidates.push(it);
+  }
+  const alive = [], gone = [];
+  const LIMIT = 8;
+  for (let i = 0; i < candidates.length; i += LIMIT) {
+    const batch = candidates.slice(i, i + LIMIT);
+    const res = await Promise.all(batch.map(it => fetchText(it.url, 15000, 1).catch(() => ({ status: 0 }))));
+    batch.forEach((it, k) => {
+      const st = res[k] && res[k].status;
+      if (st === 404 || st === 410) gone.push(it); else alive.push(it);
+    });
+    await new Promise(z => setTimeout(z, 800));
+  }
+  let added = 0;
+  for (const it of alive) {
+    const key = String(it.url).split('#')[0].replace(/\/$/, '');
+    const nt = norm(it.title).slice(0, 90);
+    if (seenUrl.has(key) || seenTitle.has(nt)) continue;
+    seenUrl.add(key); seenTitle.add(nt);
+    items.push({ ...it });
+    added++;
+  }
+  console.log(`↺ دمج مع النسخة السابقة: اتضاف ${added}، واتشال ${gone.length} (رابطهم رجع 404)`);
+} catch (e) { if (e.code !== 'ENOENT') console.log('merge notes.json: ', e.message); }
 
 const stOrder = { 'ابتدائي': 1, 'إعدادي': 2, 'ثانوي': 3 };
 items.sort((a, b) => (stOrder[a.stage] - stOrder[b.stage]) || (a.grade - b.grade) || (a.term - b.term) || a.title.localeCompare(b.title));
