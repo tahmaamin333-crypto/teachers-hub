@@ -198,6 +198,52 @@ try {
   console.log(`↺ دمج مع النسخة السابقة: اتضاف ${added}، واتشال ${gone.length} (رابطهم رجع 404)`);
 } catch (e) { if (e.code !== 'ENOENT') console.log('merge notes.json: ', e.message); }
 
+
+// ---- روابط مباشرة: بنحوّل صفحة المذكرة لرابط الملف نفسه لو المصدر بيسمح ----
+const NEEDS_CLICK = ['scribd.com', 'fr.scribd.com']; // محتاجة تسجيل/اشتراك، مفيش رابط مباشر
+
+function setDirect(it, url, kind) {
+  if (!it.pageUrl) it.pageUrl = it.sourceUrl || it.url;
+  it.url = url;
+  it.kind = kind || kindOf(url);
+  it.direct = true;
+}
+
+async function resolveDirect(it) {
+  const pageUrl = it.pageUrl || it.sourceUrl || it.url;
+  if (NEEDS_CLICK.some(h => String(pageUrl).includes(h))) return false;
+  const r = await fetchText(pageUrl, 20000, 1);
+  if (!r.ok || !r.body) return false;
+  let html = r.body;
+
+  // مذكراتي: صفحة الملف فيها لينك /download/، وصفحة التحميل فيها triggerFinalDownload(<id>, 'الرابط')
+  let final = (html.match(/triggerFinalDownload\(\s*\d+\s*,\s*'([^']+)'\s*\)/) || [])[1];
+  if (!final) {
+    const dlHref = (html.match(/href="(https?:\/\/[^"]+\/download\/[^"]+)"/) || [])[1];
+    if (dlHref) {
+      const r2 = await fetchText(dlHref.replace(/&amp;/g, '&'), 20000, 1);
+      if (r2.ok && r2.body) {
+        final = (r2.body.match(/triggerFinalDownload\(\s*\d+\s*,\s*'([^']+)'\s*\)/) || [])[1];
+        html = r2.body;
+      }
+    }
+  }
+  if (final && /^https?:/i.test(final)) { setDirect(it, final.replace(/&amp;/g, '&'), 'pdf'); return true; }
+
+  // أي رابط جوجل درايف → رابط تحميل مباشر (بيقع لو الحصة اليومية خلصت)
+  const dv = html.match(/drive\.google\.com\/file\/d\/([\w-]{10,})/);
+  if (dv) { setDirect(it, 'https://drive.google.com/uc?export=download&id=' + dv[1], 'pdf'); return true; }
+
+  // أي رابط ملف مباشر في الصفحة
+  const fm = html.match(/href="([^"]+\.(?:pdf|docx?|zip))"/i);
+  if (fm) {
+    let u = null;
+    try { u = new URL(fm[1].replace(/&amp;/g, '&'), pageUrl).toString(); } catch (e) { u = null; }
+    if (u) { setDirect(it, u); return true; }
+  }
+  return false;
+}
+
 const stOrder = { 'ابتدائي': 1, 'إعدادي': 2, 'ثانوي': 3 };
 items.sort((a, b) => (stOrder[a.stage] - stOrder[b.stage]) || (a.grade - b.grade) || (a.term - b.term) || a.title.localeCompare(b.title));
 
