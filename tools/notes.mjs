@@ -244,6 +244,20 @@ async function resolveDirect(it) {
   return false;
 }
 
+// تحويل صفحات المذكرات لروابط ملفات مباشرة (للمصادر اللي بتسمح بده)
+const RESOLVE_MAX = Number(process.env.NOTES_RESOLVE_MAX || 60);
+{
+  const pending = items.filter(it => !it.direct && it.kind === 'page');
+  let tried = 0, resolved = 0;
+  for (const it of pending) {
+    if (tried >= RESOLVE_MAX) break;
+    tried++;
+    try { if (await resolveDirect(it)) resolved++; } catch (e) {}
+    await new Promise(z => setTimeout(z, 600));
+  }
+  if (tried) console.log('↧ روابط مباشرة: ' + resolved + ' من ' + tried + ' صفحة');
+}
+
 const stOrder = { 'ابتدائي': 1, 'إعدادي': 2, 'ثانوي': 3 };
 items.sort((a, b) => (stOrder[a.stage] - stOrder[b.stage]) || (a.grade - b.grade) || (a.term - b.term) || a.title.localeCompare(b.title));
 
