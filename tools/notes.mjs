@@ -164,10 +164,11 @@ try {
 } catch (e) { if (e.code !== 'ENOENT') console.log('notes-extra: ', e.message); }
 
 // دمج مع نسخة اليوم اللي قبله: العنصر القديم بيفضل لو رابطه لسه شغال، وبيتشال بس لو رجع 404 مؤكد
+let prevItems = [];
 try {
   const { readFile } = await import('node:fs/promises');
   const prev = JSON.parse(await readFile('notes.json', 'utf8'));
-  const prevItems = Array.isArray(prev.items) ? prev.items : [];
+  prevItems = Array.isArray(prev.items) ? prev.items : [];
   const candidates = [];
   for (const it of prevItems) {
     if (!it || !it.url || !it.title) continue;
@@ -242,6 +243,40 @@ async function resolveDirect(it) {
     if (u) { setDirect(it, u); return true; }
   }
   return false;
+}
+
+// روابط مباشرة اتحلّت برا التشغيل (المصدر بيحجب IP السيرفر) ومحفوظة في notes-direct.json
+let directMap = {};
+try {
+  const { readFile } = await import('node:fs/promises');
+  directMap = JSON.parse(await readFile('notes-direct.json', 'utf8')) || {};
+} catch (e) { if (e.code !== 'ENOENT') console.log('notes-direct: ', e.message); }
+{
+  let mapped = 0;
+  for (const it of items) {
+    if (it.direct) continue;
+    const u = directMap[String(it.pageUrl || it.url)];
+    if (u && /^https?:/i.test(u)) { setDirect(it, u, 'pdf'); mapped++; }
+  }
+  if (mapped) console.log('↧ روابط مباشرة من notes-direct.json: ' + mapped);
+}
+
+// احتفظ بالرابط المباشر اللي اتحل قبل كده (المصدر ساعات بيحجب تشغيل جديد، فمش عايزينه يضيع)
+{
+  let kept = 0;
+  const prevDirect = new Map();
+  for (const it of prevItems) {
+    if (it && it.direct && it.url && it.title) prevDirect.set(norm(it.title).slice(0, 90), it);
+  }
+  for (const it of items) {
+    if (it.direct) continue;
+    const p = prevDirect.get(norm(it.title).slice(0, 90));
+    if (p && /^https?:/i.test(p.url)) {
+      it.pageUrl = it.pageUrl || p.pageUrl || it.url;
+      it.url = p.url; it.kind = p.kind || 'pdf'; it.direct = true; kept++;
+    }
+  }
+  if (kept) console.log('♻ روابط مباشرة محفوظة من التشغيل السابق: ' + kept);
 }
 
 // تحويل صفحات المذكرات لروابط ملفات مباشرة (للمصادر اللي بتسمح بده)
