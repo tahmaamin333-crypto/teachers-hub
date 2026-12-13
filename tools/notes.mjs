@@ -102,6 +102,109 @@ function add(titleRaw, url, seed) {
     title: title.slice(0, 170),
     url,
     kind: kindOf(url),
+// بتلف على صفحات الصفوف في مواقع المذكرات، بتجيب كل مذكرة مع لينك صفحتها الأصلية،
+// بتقرأ من العنوان المرحلة والصف والترم، وبتمنع التكرار. الناتج notes.json للموقع.
+// قاعدة: بنحط لينك صفحة المصدر (اللي فيها التحميل)، مش بنستضيف نسخة على السيرفر.
+import { writeFile } from 'node:fs/promises';
+
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+const MAX_ITEMS = 800;
+const MAX_PER_SEED = 80;
+
+// صفحات صفوف متحققة (المرحلة والصف معروفين من العنوان نفسه)
+const GRADE_SEEDS = [
+  ['https://mozkrat.com/grade/primary-1', 'ابتدائي', 1], ['https://mozkrat.com/grade/primary-2', 'ابتدائي', 2],
+  ['https://mozkrat.com/grade/primary-3', 'ابتدائي', 3], ['https://mozkrat.com/grade/primary-4', 'ابتدائي', 4],
+  ['https://mozkrat.com/grade/primary-5', 'ابتدائي', 5], ['https://mozkrat.com/grade/primary-6', 'ابتدائي', 6],
+  ['https://mozkrat.com/grade/prep-1', 'إعدادي', 1], ['https://mozkrat.com/grade/prep-2', 'إعدادي', 2],
+  ['https://mozkrat.com/grade/prep-3', 'إعدادي', 3],
+  ['https://mozkrat.com/grade/secondary-1', 'ثانوي', 1], ['https://mozkrat.com/grade/secondary-2', 'ثانوي', 2],
+  ['https://mozkrat.com/grade/secondary-3', 'ثانوي', 3]
+].map(([url, stage, grade]) => ({ url, stage, grade, note: 'مذكرات - صفحة صف' }));
+
+// صفحات فهارس: بنجمع منها صفحات المذكرات بالكلمات المفتاحية
+const INDEX_SEEDS = [
+  { url: 'https://mozakira.com/', note: 'مذكرة' },
+  { url: 'https://www.zakrooly.com/', note: 'ذاكرولي' },
+  { url: 'https://www.ktateeb.com/', note: 'كتاتيب' }
+];
+
+const norm = (s) => String(s || '')
+  .replace(/[\u064B-\u0652\u0640]/g, '')
+  .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ئ/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه')
+  .replace(/\s+/g, ' ').trim().toLowerCase();
+const clean = (s) => String(s || '').replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&')
+  .replace(/&quot;/g, '"').replace(/&#\d+;/g, ' ').replace(/\s+/g, ' ').trim();
+
+// مفاتيح مُطبَّعة (بعد norm) عشان تتطابق مع النص المطبّع
+const ORD = { 'الاول': 1, 'اولي': 1, 'اوله': 1, 'الثاني': 2, 'ثانيه': 2, 'الثالث': 3, 'ثالثه': 3, 'الرابع': 4, 'رابعه': 4, 'الخامس': 5, 'خامسه': 5, 'السادس': 6, 'سادسه': 6 };
+const STAGES = [['ابتدائي', 'ابتدائي'], ['اعدادي', 'إعدادي'], ['ثانوي', 'ثانوي']];
+const STAGE_RE = /(الابتدائي|الاعدادي|الثانوي)/;
+
+function parseMeta(text) {
+  const n = norm(text);
+  let stage = '';
+  for (const [k, v] of STAGES) if (n.includes(k)) { stage = v; break; }
+  if (!stage) { const s = n.match(STAGE_RE); if (s) stage = s[1] === 'الابتدائي' ? 'ابتدائي' : s[1] === 'الاعدادي' ? 'إعدادي' : 'ثانوي'; }
+  // الصف: لازم تكون كلمة ترتيب قبلها «الصف» أو بعدها اسم المرحلة — عشان «الترم الأول» ما تتقراش صفًّا
+  let grade = 0;
+  const gm = n.match(/الصف\s+(الاول|اولي|اوله|الثاني|ثانيه|الثالث|ثالثه|الرابع|رابعه|الخامس|خامسه|السادس|سادسه)/)
+    || n.match(/(الاول|اولي|اوله|الثاني|ثانيه|الثالث|ثالثه|الرابع|رابعه|الخامس|خامسه|السادس|سادسه)\s+(الابتدائي|الاعدادي|الثانوي)/);
+  if (gm) grade = ORD[gm[1]] || 0;
+  let term = 0;
+  if (/(الترم|الفصل الدراسي|ترم)\s*(الثاني|٢|2)/.test(n)) term = 2;
+  else if (/(الترم|الفصل الدراسي|ترم)\s*(الاول|١|1)/.test(n)) term = 1;
+  return { stage, grade, term };
+}
+
+const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+const kindOf = (u) => (/\.pdf(\?|#|$)/i.test(u) ? 'pdf' : /\.docx?(\?|#|$)/i.test(u) ? 'doc' : 'page');
+
+// إعادة محاولة: أي فشل (شبكة أو كود) بيتعاد مرتين بفاصل قصير قبل ما نعتبر المصدر واقف
+async function fetchText(url, ms = 20000, tries = 3) {
+  let last = { ok: false, status: 0, body: '' };
+  for (let i = 0; i < tries; i++) {
+    const c = new AbortController(); const t = setTimeout(() => c.abort(), ms);
+    try {
+      const r = await fetch(url, { headers: { 'user-agent': UA, 'accept-language': 'ar,en;q=0.8' }, redirect: 'follow', signal: c.signal });
+      if (r.ok) { clearTimeout(t); const body = await r.text(); return { ok: true, status: r.status, body }; }
+      last = { ok: false, status: r.status, body: '' };
+      if (i + 1 < tries) { clearTimeout(t); await new Promise(z => setTimeout(z, r.status === 429 ? 6000 : 3000)); continue; }
+      return last;
+    } catch (e) {
+      last = { ok: false, status: 0, body: '', error: String(e.message || e) };
+      if (i + 1 < tries) { clearTimeout(t); await new Promise(z => setTimeout(z, 3000)); continue; }
+      return last;
+    } finally { clearTimeout(t); }
+  }
+  return last;
+}
+
+const seenUrl = new Set(), seenTitle = new Set();
+const items = [], sources = [];
+const SKIP = /\/(stage|grade|revisions|search|page|tag|category|author|about|contact|privacy|login|register)\b|facebook|twitter|whatsapp|telegram|youtube|instagram|t\.me|#/i;
+
+function add(titleRaw, url, seed) {
+  if (!url || !/^https?:/i.test(url)) return false;
+  if (SKIP.test(url)) return false;
+  let title = clean(titleRaw);
+  if (!title || title.length < 8) {
+    try { title = decodeURIComponent(url.split('/').pop() || '').replace(/[-_]+/g, ' ').replace(/\.(pdf|docx?)$/i, '').trim(); } catch { title = ''; }
+  }
+  if (!title || title.length < 8) return false;
+  if (!/مذكره|مذكرة|ملخص|مراجعه|مراجعة|تحميل|كتاب|امتحان|نموذج|اجابات|إجابات/.test(title)) return false;
+  const meta = parseMeta(title + ' ' + (seed.note || ''));
+  const stage = meta.stage || seed.stage || '';
+  const grade = meta.grade || seed.grade || 0;
+  if (!stage && !grade) return false;
+  const key = url.split('#')[0].replace(/\/$/, '');
+  const nt = norm(title).slice(0, 90);
+  if (seenUrl.has(key) || seenTitle.has(nt)) return false;
+  seenUrl.add(key); seenTitle.add(nt);
+  items.push({
+    title: title.slice(0, 170),
+    url,
+    kind: kindOf(url),
     stage, grade, term: meta.term,
     host: hostOf(url),
     source: seed.note || hostOf(seed.url),
@@ -164,10 +267,11 @@ try {
 } catch (e) { if (e.code !== 'ENOENT') console.log('notes-extra: ', e.message); }
 
 // دمج مع نسخة اليوم اللي قبله: العنصر القديم بيفضل لو رابطه لسه شغال، وبيتشال بس لو رجع 404 مؤكد
+let prevItems = [];
 try {
   const { readFile } = await import('node:fs/promises');
   const prev = JSON.parse(await readFile('notes.json', 'utf8'));
-  const prevItems = Array.isArray(prev.items) ? prev.items : [];
+  prevItems = Array.isArray(prev.items) ? prev.items : [];
   const candidates = [];
   for (const it of prevItems) {
     if (!it || !it.url || !it.title) continue;
@@ -242,6 +346,40 @@ async function resolveDirect(it) {
     if (u) { setDirect(it, u); return true; }
   }
   return false;
+}
+
+// روابط مباشرة اتحلّت برا التشغيل (المصدر بيحجب IP السيرفر) ومحفوظة في notes-direct.json
+let directMap = {};
+try {
+  const { readFile } = await import('node:fs/promises');
+  directMap = JSON.parse(await readFile('notes-direct.json', 'utf8')) || {};
+} catch (e) { if (e.code !== 'ENOENT') console.log('notes-direct: ', e.message); }
+{
+  let mapped = 0;
+  for (const it of items) {
+    if (it.direct) continue;
+    const u = directMap[String(it.pageUrl || it.url)];
+    if (u && /^https?:/i.test(u)) { setDirect(it, u, 'pdf'); mapped++; }
+  }
+  if (mapped) console.log('↧ روابط مباشرة من notes-direct.json: ' + mapped);
+}
+
+// احتفظ بالرابط المباشر اللي اتحل قبل كده (المصدر ساعات بيحجب تشغيل جديد، فمش عايزينه يضيع)
+{
+  let kept = 0;
+  const prevDirect = new Map();
+  for (const it of prevItems) {
+    if (it && it.direct && it.url && it.title) prevDirect.set(norm(it.title).slice(0, 90), it);
+  }
+  for (const it of items) {
+    if (it.direct) continue;
+    const p = prevDirect.get(norm(it.title).slice(0, 90));
+    if (p && /^https?:/i.test(p.url)) {
+      it.pageUrl = it.pageUrl || p.pageUrl || it.url;
+      it.url = p.url; it.kind = p.kind || 'pdf'; it.direct = true; kept++;
+    }
+  }
+  if (kept) console.log('♻ روابط مباشرة محفوظة من التشغيل السابق: ' + kept);
 }
 
 // تحويل صفحات المذكرات لروابط ملفات مباشرة (للمصادر اللي بتسمح بده)
