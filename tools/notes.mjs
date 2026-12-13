@@ -212,7 +212,7 @@ function setDirect(it, url, kind) {
 async function resolveDirect(it) {
   const pageUrl = it.pageUrl || it.sourceUrl || it.url;
   if (NEEDS_CLICK.some(h => String(pageUrl).includes(h))) return false;
-  const r = await fetchText(pageUrl, 20000, 1);
+  const r = await fetchText(pageUrl, 20000, 2);
   if (!r.ok || !r.body) return false;
   let html = r.body;
 
@@ -245,7 +245,7 @@ async function resolveDirect(it) {
 }
 
 // تحويل صفحات المذكرات لروابط ملفات مباشرة (للمصادر اللي بتسمح بده)
-const RESOLVE_MAX = Number(process.env.NOTES_RESOLVE_MAX || 60);
+const RESOLVE_MAX = Number(process.env.NOTES_RESOLVE_MAX || 160);
 {
   const pending = items.filter(it => !it.direct && it.kind === 'page');
   let tried = 0, resolved = 0;
@@ -253,7 +253,7 @@ const RESOLVE_MAX = Number(process.env.NOTES_RESOLVE_MAX || 60);
     if (tried >= RESOLVE_MAX) break;
     tried++;
     try { if (await resolveDirect(it)) resolved++; } catch (e) {}
-    await new Promise(z => setTimeout(z, 600));
+    await new Promise(z => setTimeout(z, /mozkrat\.com/.test(it.pageUrl || it.sourceUrl || it.url) ? 7000 : 900));
   }
   if (tried) console.log('↧ روابط مباشرة: ' + resolved + ' من ' + tried + ' صفحة');
 }
