@@ -203,14 +203,14 @@ try {
 const NEEDS_CLICK = ['scribd.com', 'fr.scribd.com']; // محتاجة تسجيل/اشتراك، مفيش رابط مباشر
 
 function setDirect(it, url, kind) {
-  if (!it.pageUrl) it.pageUrl = it.sourceUrl || it.url;
+  if (!it.pageUrl) it.pageUrl = it.url; // صفحة المذكرة الأصلية
   it.url = url;
   it.kind = kind || kindOf(url);
   it.direct = true;
 }
 
 async function resolveDirect(it) {
-  const pageUrl = it.pageUrl || it.sourceUrl || it.url;
+  const pageUrl = it.pageUrl || it.url;
   if (NEEDS_CLICK.some(h => String(pageUrl).includes(h))) return false;
   const r = await fetchText(pageUrl, 20000, 2);
   if (!r.ok || !r.body) return false;
@@ -253,7 +253,7 @@ const RESOLVE_MAX = Number(process.env.NOTES_RESOLVE_MAX || 160);
     if (tried >= RESOLVE_MAX) break;
     tried++;
     try { if (await resolveDirect(it)) resolved++; } catch (e) {}
-    await new Promise(z => setTimeout(z, /mozkrat\.com/.test(it.pageUrl || it.sourceUrl || it.url) ? 7000 : 900));
+    await new Promise(z => setTimeout(z, /mozkrat\.com/.test(it.pageUrl || it.url) ? 7000 : 900));
   }
   if (tried) console.log('↧ روابط مباشرة: ' + resolved + ' من ' + tried + ' صفحة');
 }
