@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-16T05:54:54.057Z",
+ "generatedAt": "2026-12-16T21:00:57.912Z",
  "note": "مذكرات وملخصات ومراجعات للطلبة. كل مذكرة بتفتح على صفحتها عند المصدر الأصلي، والموقع مش بيستضيف نسخة منها.",
- "total": 289,
+ "total": 290,
  "byStage": {
   "ابتدائي": {
-   "total": 134,
+   "total": 135,
    "grades": {
     "1": 26,
-    "2": 19,
+    "2": 20,
     "3": 14,
     "4": 28,
     "5": 27,
@@ -439,6 +439,20 @@
    "sourceUrl": "https://mozkrat.com/grade/primary-1",
    "trust": "unofficial",
    "pageUrl": "https://mozkrat.com/preview/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%B4%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D9%87%D8%AF%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85",
+   "direct": true
+  },
+  {
+   "title": "تحميل مراجعة تربية دينية للصف الثاني الابتدائي ترم أول 2027 PDF",
+   "url": "https://mozkrat.com/dl.php?id=1053",
+   "kind": "pdf",
+   "stage": "ابتدائي",
+   "grade": 2,
+   "term": 0,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/primary-2",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A3%D9%88%D9%84-2027-pdf",
    "direct": true
   },
   {
