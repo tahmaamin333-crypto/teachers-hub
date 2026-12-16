@@ -102,10 +102,28 @@ try {
   const prev = JSON.parse(await readFile(OUT, 'utf8'));
   if (Array.isArray(prev.links)) prevLinks = prev.links;
 } catch { prevLinks = []; }
-const prevStreak = new Map(prevLinks.map(l => [l.url, Number(l.failStreak || 0)]));
+const prevByUrl = new Map(prevLinks.map(l => [l.url, l]));
 for (const l of links) {
-  const before = prevStreak.get(l.url) || 0;
-  l.failStreak = l.ok ? 0 : before + 1;
+  const p = prevByUrl.get(l.url);
+  const before = Number((p && p.failStreak) || 0);
+  // فشل مؤقت: خنق أو خطأ سيرفر (429/5xx/شبكة) — مش دليل إن الرابط مكسور
+  const transient = !l.ok && (l.code === 0 || l.code === 429 || l.code >= 500);
+  if (transient && p && p.ok) {
+    // نرجّع نتيجة آخر فحص ناجح بدل ما نعلنه مكسور
+    l.ok = true;
+    l.code = p.code || l.code;
+    l.title = p.title || l.title;
+    l.thumb = p.thumb || l.thumb;
+    l.items = p.items || l.items;
+    l.note = 'transient';
+    l.failStreak = before;
+  } else if (transient) {
+    l.ok = true;
+    l.note = 'unknown';
+    l.failStreak = 0;
+  } else {
+    l.failStreak = l.ok ? 0 : before + 1;
+  }
   l.status = l.ok ? 'شغال' : (l.failStreak >= 3 ? 'محتاج بديل' : 'مكسور');
   if (l.failStreak >= 3) l.needsAlternative = true;
 }
