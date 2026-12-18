@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T14:28:10.460Z",
+ "generatedAt": "2026-12-18T20:17:05.062Z",
  "sources": [
   {
    "id": "masrawy",
@@ -167,11 +167,20 @@
    "sourceId": "masrawy"
   },
   {
+   "title": "تحديث قطاع المعاهد الأزهرية يعلن جداول امتحانات الفصل الدراسي الأول للطلاب بالخارج",
+   "url": "https://edu-news.org/ar/news/2026-12-18/%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%AC%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A--2/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "أعلن قطاع المعاهد الأزهرية عن مواعيد الامتحانات الإلكترونية لطلاب الأزهر بالخارج لجميع المراحل التعليمية، والتي تبدأ في العشرين من ديسمبر الجاري.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
    "title": "تحديث جامعة العاصمة تحصد 19 ميدالية وتطلق مشروع المجمع الطبي الجديد",
    "url": "https://edu-news.org/ar/news/2026-12-18/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%AA%D8%AD%D8%B5%D8%AF-19-%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/a0011a1b1fe9d28b72f8aacd5f0ec47e536cdd18-1600x1200.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "حققت جامعة العاصمة إنجازات رياضية وصحية متقدمة بحصد 19 ميدالية ببارا أولمبياد الجامعات، وإطلاق مشروع مجمع طبي يضم 1600 سرير.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -251,8 +260,8 @@
    "title": "تحديث الحكومة توافق على إنشاء 24 مدرسة جديدة للقضاء على الفترات المسائية",
    "url": "https://edu-news.org/ar/news/2026-12-16/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-24-%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "وافق مجلس الوزراء على إقامة 24 مدرسة ابتدائية حكومية جديدة في خمس محافظات بهدف إلغاء نظام الفترات المسائية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -260,8 +269,8 @@
    "title": "تحديث جامعة المستقبل تفتتح منشآت تعليمية وتدريبية متطورة باستثمارات بلغت 400 مليون جنيه",
    "url": "https://edu-news.org/ar/news/2026-12-16/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%AA%D9%81%D8%AA%D8%AA%D8%AD-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%88%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9-%D9%85%D8%AA%D8%B7%D9%88%D8%B1%D8%A9-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/8b0d67fcc2e97594c5ffd996c3cc16f79f226021-1280x853.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "افتتح وزير التعليم العالي منشآت تعليمية وتدريبية جديدة بجامعة المستقبل، تضم مركزاً رقمياً وعيادات متخصصة، بهدف تعزيز المهارات التطبيقية للطلاب وفق المعايير العالمية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -287,8 +296,8 @@
    "title": "تحديث المصرية لنظم التعليم تستحوذ على العرفه عبر صفقة مبادلة أسهم كبرى",
    "url": "https://edu-news.org/ar/news/2026-12-15/%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D8%B3%D8%AA%D8%AD%D9%88%D8%B0-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D8%B1%D9%81%D9%87-%D8%B9%D8%A8%D8%B1-%D8%B5%D9%81%D9%82%D8%A9-%D9%85%D8%A8%D8%A7%D8%AF%D9%84%D8%A9-%D8%A3%D8%B3%D9%87%D9%85/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "أعلنت الشركة المصرية لنظم التعليم الحديثة عن الاستحواذ على حصة قدرها 90% في شركة العرفه للتنمية والاستثمار من خلال صفقة مبادلة أسهم.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -383,17 +392,8 @@
    "sourceId": "edu-news"
   },
   {
-   "title": "تحديث وزير التعليم يناقش طالبات الفيوم في مهارات البرمجة ونظام البكالوريا المصرية",
-   "url": "https://edu-news.org/ar/news/2026-12-15/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%88%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%A8/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "بحضور وزيري الأوقاف والتنمية المحلية ورئيس الوزراء الأسبق إبراهيم محلب.. جائزة محمد ربيع ناصر للبحث العلمي تحتفي بـ12 عالمًا وباحثًا وتمنح منال عوض «جائزة جيل الرواد» لعام 2026",
-   "url": "https://taleemalyoum.com/?p=60571",
+   "title": "نور الجندي تحصد جائزة محمد ربيع ناصر للبحث العلمي 2026.. 140 بحثًا دوليًا و3 براءات اختراع تتوج مسيرة ربع قرن من الابتكار البيئي",
+   "url": "https://taleemalyoum.com/?p=60607",
    "date": null,
    "image": null,
    "excerpt": "",
