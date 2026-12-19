@@ -10,7 +10,7 @@ const ROLE_OPTS = ["موظف بالإدارة","معلم","مرشد مالي","�
 const roles = {
   student:{ic:"🎓",n:"طالب",d:"ملفات ومذكرات مدرستك",school:true},
   parent:{ic:"👪",n:"ولي أمر",d:"مدرسة ابنك + إرسال رسالة أو شكوى",school:true},
-  school:{ic:"🏫",n:"مدرسة / معلم",d:"أدوات المعلم والمدرسة ورفع الملفات",school:true},
+  school:{ic:"🏫",n:"معلومات المدارس",d:"تصفح بيانات المدارس والخدمات التعليمية العامة",school:true},
   finance:{ic:"💼",n:"التوجيه المالي",d:"زيارات التوجيه المالي والحسابات",dept:true},
   follow:{ic:"📋",n:"المتابعة",d:"تسجيل زيارات المتابعة للمدارس",dept:true},
   plan:{ic:"🗂️",n:"التخطيط",d:"أنشطة وأسئلة قسم التخطيط",dept:true},
@@ -42,7 +42,7 @@ function loadProfile(){
   return null;
 }
 function dropProfile(){ try{ localStorage.removeItem(PKEY); }catch(e){} ckDel(); }
-function isStaff(){ const s=sess(); return !!(s && s.role==="staff" && s.staff && s.staff.verified===true); }
+function isStaff(){ const s=sess(); return !!(s && s.role==="staff" && s.staff && s.staff.verified===true && s.staff.token); }
 function isDirector(){ const s=sess(); return isStaff() && s.staff.level==="director"; }
 function canAccess(a){ if(!a||a==="public") return true; if(a==="staff") return isStaff(); if(a==="director") return isDirector(); return false; }
 function mySchoolIds(){ const s=sess(); return (s&&Array.isArray(s.schools))?s.schools.map(String):[]; }
@@ -73,6 +73,7 @@ async function loadFeed(dept){
   </div>`).join("");
 }
 async function sendPost(dept){
+  if(!isStaff()) return;
   const v = JSON.parse(localStorage.getItem("visitor")||"{}");
   const t = document.getElementById("ptext").value.trim();
   const link = document.getElementById("plink").value.trim();
@@ -86,6 +87,7 @@ async function sendPost(dept){
   else st.textContent = "تعذر النشر الآن. حاول بعد قليل.";
 }
 async function sendPhoto(){
+  if(!isStaff()) return;
   const v = JSON.parse(localStorage.getItem("visitor")||"{}");
   const inp = document.getElementById("pimg"), st = document.getElementById("phstat");
   const f = inp.files && inp.files[0];
@@ -118,6 +120,7 @@ function tfPick(f){
   document.getElementById("tfname").textContent = f ? ("الملف المختار: " + f.name + " (" + Math.ceil(f.size/1024) + " كيلوبايت)") : "";
 }
 async function sendTeacherFile(schoolName){
+  if(!isStaff()) return;
   const v = JSON.parse(localStorage.getItem("visitor")||"{}");
   const st = document.getElementById("ustat");
   const f = tfSel;
@@ -221,6 +224,7 @@ function announceBox(dept, photo){
 }
 function wireAnnounce(dept, photo){
   loadFeed(dept);
+  if(!isStaff()){ const f=app.querySelector(".pform"); if(f) f.remove(); return; }
   const b = document.getElementById("bpost"); if(b) b.onclick = ()=>sendPost(dept);
   if(photo){ const bp = document.getElementById("bphoto"); if(bp) bp.onclick = sendPhoto; }
 }
@@ -265,7 +269,7 @@ function gate(){
   const myTiles = mine.map(id=>{
     const s = schools.find(x=>String(x.id)===String(id));
     if(!s) return "";
-    return `<a class="tile" href="#/school/${s.id}/${st.role}"><div class="ic">🏫</div><b>${esc(s.name)}</b><small>${esc(s.stage||"")}${s.village?" · "+esc(s.village):""}</small></a>`;
+    return `<a class="tile" href="#/school/${s.id}/${staff?"school":st.role}"><div class="ic">🏫</div><b>${esc(s.name)}</b><small>${esc(s.stage||"")}${s.village?" · "+esc(s.village):""}</small></a>`;
   }).join("");
   app.innerHTML = `<div class="hero"><div class="wrap"><h1>${esc(S.name)}</h1><p>اختر الخدمة اللي محتاجها</p>
   <input id="gs" class="gsearch" type="search" placeholder="🔎 ابحث عن خدمة أو مدرسة"></div></div>
@@ -278,6 +282,15 @@ function gate(){
         :`<p class="muted">للعاملين بالإدارة والمدارس فقط، وبتفتح بعد التحقق من الرقم القومي. <a href="#/join/staff">تسجيل كموظف</a></p>`}
   </div>
   <div class="note">الموقع العام يعرض معلومات غير حساسة فقط. لا تُرسل صور بطاقات الرقم القومي أو بيانات طلاب عبر الموقع. <a href="privacy.html">سياسة الخصوصية</a></div></div>`;
+  if (!st) {
+    const home = document.getElementById("ghome");
+    if (home) {
+      const optional = document.createElement("div");
+      optional.className = "box";
+      optional.innerHTML = '<b>التسجيل اختياري</b><p class="muted">سجّل لو حابب تحفظ مدرستك أو بياناتك على هذا الجهاز. تقدر تستخدم الخدمات العامة من غير تسجيل.</p><a class="btn" href="#/register">اختيار الدور والتسجيل</a>';
+      home.appendChild(optional);
+    }
+  }
   const gs=document.getElementById("gs");
   gs.oninput=()=>{
     const q=nrm(gs.value.trim()), r=document.getElementById("gres"), h=document.getElementById("ghome");
@@ -295,17 +308,21 @@ function gate(){
 function picker(role){
   const r = roles[role];
   app.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">الرئيسية</a> / ${r.n}</p><h2>اختر مدرستك</h2>
-  <div class="bar"><input id="q" placeholder="ابحث باسم المدرسة أو القرية"><select id="st"><option value="">كل المراحل</option>${[...new Set(schools.map(s=>s.stage))].map(x=>`<option>${x}</option>`).join("")}</select></div>
-  <div class="box"><b>أو اختر من القائمة:</b> <select id="dd"><option value="">-- اختر المدرسة --</option>${schools.map(s=>`<option value="${s.id}">${s.name}</option>`).join("")}</select></div><div id="list"></div></div>`;
-  document.getElementById("dd").onchange=e=>{ if(e.target.value) location.hash=((role==="student"||role==="parent")?"#/pick/":"#/school/")+e.target.value+"/"+role; };
+  <div class="bar"><input id="q" placeholder="ابحث باسم المدرسة أو القرية"><select id="st"><option value="">كل المراحل</option>${[...new Set(schools.map(s=>s.stage))].map(x=>`<option>${esc(x)}</option>`).join("")}</select></div>
+  <div class="box"><b>أو اختر من القائمة:</b> <select id="dd"><option value="">-- اختر المدرسة --</option>${schools.map(s=>`<option value="${esc(s.id)}">${esc(s.name)}</option>`).join("")}</select></div><div id="list"></div></div>`;
+  const openSchool = id=>{
+    if(role==="student"||role==="parent") location.hash="#/pick/"+id+"/"+role;
+    else if(role==="school"&&!isStaff()) location.hash="#/school/"+id+"/info";
+    else location.hash="#/school/"+id+"/"+role;
+  };
+  document.getElementById("dd").onchange=e=>{ if(e.target.value) openSchool(e.target.value); };
   let showAll=false;
   const draw = ()=>{
-    const q=document.getElementById("q").value.trim(), st=document.getElementById("st").value;
+    const q=document.getElementById("q").value.trim(), stage=document.getElementById("st").value;
     const nq=nrm(q), sqq=sq(q);
-    const l=schools.filter(s=>(!st||s.stage===st)&&(!q||nrm(s.name+" "+s.village).includes(nq)||sq(s.name+" "+s.village).includes(sqq)));
+    const l=schools.filter(s=>(!stage||s.stage===stage)&&(!q||nrm(s.name+" "+s.village).includes(nq)||sq(s.name+" "+s.village).includes(sqq)));
     const lim = showAll?l.length:15;
-    const to = (s)=> (role==="student"||role==="parent") ? `#/pick/${s.id}/${role}` : `#/school/${s.id}/${role}`;
-    document.getElementById("list").innerHTML = (l.length?l.slice(0,lim).map(s=>`<a class="sc" href="${to(s)}"><span><b>${s.name}</b> <span class="tag">${s.stage}</span> <small>${s.village||""}</small></span><span>دخول ←</span></a>`).join("")+(l.length>lim?`<button class="btn" type="button" id="more">عرض كل النتائج (${l.length})</button>`:""):"<p>لا توجد نتائج. جرّب جزء من اسم المدرسة أو القرية.</p>");
+    document.getElementById("list").innerHTML = (l.length?l.slice(0,lim).map(s=>`<a class="sc" href="#/school/${esc(s.id)}/${role==="school"&&!isStaff()?"info":role}"><span><b>${esc(s.name)}</b> <span class="tag">${esc(s.stage||"")}</span> <small>${esc(s.village||"")}</small></span><span>دخول ←</span></a>`).join("")+(l.length>lim?`<button class="btn" type="button" id="more">عرض كل النتائج (${l.length})</button>`:""):"<p>لا توجد نتائج. جرّب جزء من اسم المدرسة أو القرية.</p>");
     const mb=document.getElementById("more"); if(mb) mb.onclick=()=>{showAll=true;draw();};
   };
   document.getElementById("q").oninput=draw; document.getElementById("st").onchange=draw; draw();
@@ -388,6 +405,7 @@ function publicSchool(s, role){
 function school(id, role){
   const s = schools.find(x=>x.id==id); if(!s) return gate();
   const ses = sess();
+  if (role === "school" && !isStaff()) return blockedPage("school");
   if(role!=="school"){
     if(ses && (ses.role==="student"||ses.role==="parent") && mySchoolIds().indexOf(String(id))<0) return blockedSchool(s);
     if(ses && ses.role==="staff" && !isStaff()) return blockedPage("directory");
@@ -656,6 +674,9 @@ function complaintPage(sid){
    <textarea id="ct" rows="5" maxlength="1000" placeholder="اكتب رسالتك أو شكواك باختصار"></textarea>
    <button class="btn" type="button" id="n2">التالي</button></div>
   <div class="box step" id="s3" style="display:none"><b>الخطوة 3 من 3: إرسال</b><p id="cs3"></p>
+   <p class="muted">الاسم ورقم التليفون اختياريان. لو تركتهما فارغين، تُرسل الشكوى بدون بيانات تواصل.</p>
+   <label>الاسم (اختياري)</label><input id="cname" maxlength="80" autocomplete="name" value="${esc(v.name||"")}">
+   <label>رقم التليفون (اختياري)</label><input id="cphone" type="tel" inputmode="tel" maxlength="15" dir="ltr" autocomplete="tel" value="${esc(v.phone||"")}">
    <button class="btn" type="button" id="cgo">إرسال</button><div id="cst" class="muted"></div></div>`);
   wireSchSearch("csq","csqres",(s)=>{ const cs=document.getElementById("cs"); if(cs) cs.value = s.name; const r=document.getElementById("csqres"); if(r) r.innerHTML=""; });
   const sh=n=>["s1","s2","s3"].forEach((x,i)=>document.getElementById(x).style.display=(i+1===n?"":"none"));
@@ -664,7 +685,7 @@ function complaintPage(sid){
   document.getElementById("cgo").onclick=async()=>{
     const st=document.getElementById("cst"), b=document.getElementById("cgo"); b.disabled=true; st.textContent="جاري الإرسال...";
     try{
-      const resp=await fetch(S.visitorsEndpoint,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action:"complaint",name:v.name||"",phone:v.phone||"",email:v.email||"",school:document.getElementById("cs").value,dept:document.getElementById("cd").value,text:document.getElementById("ct").value})});
+      const resp=await fetch(S.visitorsEndpoint,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({action:"complaint",name:document.getElementById("cname").value.trim(),phone:document.getElementById("cphone").value.trim(),email:"",school:document.getElementById("cs").value,dept:document.getElementById("cd").value,text:document.getElementById("ct").value})});
       const t=(await resp.text()).trim();
       if(t.startsWith("ok:")){ const ref=t.slice(3); document.getElementById("s3").innerHTML=`<b>✅ تم استلام شكواك</b><p>رقم المتابعة: <span class="ref">${esc(ref)}</span></p><p class="muted">احتفظ بالرقم. ادخل صفحة «متابعة شكوى» لمعرفة حالتها. لا تظهر بياناتك الشخصية هناك.</p><a class="btn" href="#/track">متابعة الشكوى</a>`; }
       else if(t==="denied"){ st.textContent="⛔ سجل خروجك ثم سجل دخولك من جديد وحاول مرة أخرى."; b.disabled=false; }
@@ -1027,7 +1048,7 @@ function staffHelpPage(){
   const v = JSON.parse(localStorage.getItem("visitor")||"{}");
   app.innerHTML = `<div class="hero"><div class="wrap"><h1>شكاوى من لم يستطيعوا التسجيل</h1><p>للمعلمين والإداريين والعمال اللي التحقق بتاعهم فشل</p></div></div>
   <div class="wrap"><div class="note">الباب ده مفتوح للجميع ومش بيطلب رقم قومي. لو انت معلم أو إداري أو عامل والتحقق من رقمك فشل، اكتب شكوتك هنا وهتتحول لنظام الشكاوى، وهيوصلك رقم متابعة. مش لازم تسجل دخول.</div>
-  <div class="box"><label>اسمك <span class="req">*</span></label><input id="shn" value="${esc(v.name||"")}" maxlength="80">
+  <div class="box"><label>اسمك (اختياري)</label><input id="shn" value="${esc(v.name||"")}" maxlength="80">
    <label>رقم تليفونك (اختياري)</label><input id="shp" type="tel" inputmode="tel" maxlength="15" value="${esc(v.phone||"")}">
    <label>مدرستك أو جهة عملك</label><input id="shs" maxlength="80" placeholder="اسم المدرسة أو الإدارة">
    <label>نوع المشكلة</label><select id="shk">
@@ -1046,7 +1067,6 @@ function staffHelpPage(){
     const name=document.getElementById("shn").value.trim(), phone=document.getElementById("shp").value.trim();
     const school=document.getElementById("shs").value.trim(), kind=document.getElementById("shk").value;
     const text=document.getElementById("sht").value.trim(), st=document.getElementById("shst");
-    if(name.length<3){ st.textContent="اكتب اسمك."; return; }
     if(text.length<5){ st.textContent="اكتب تفاصيل المشكلة."; return; }
     const b=document.getElementById("shgo"); b.disabled=true; st.textContent="جاري الإرسال...";
     try{
@@ -1134,23 +1154,24 @@ async function loadTicker(){
 function route(){
   const s = sess();
   const h = location.hash.replace(/^#\/?/,"").split("/");
-  document.body.classList.toggle("regpage", !s);
+  document.body.classList.toggle("regpage", !s && (h[0] === "register" || h[0] === "join"));
   /* شاشات التسجيل مفتوحة قبل الدخول — واللي مسجل قبل كده مش بيتطلب منه يسجل تاني */
-  if(h[0]==="join"){
+  if (h[0] === "register") return roleGate();
+  if (h[0] === "join") {
     const unverifiedStaff = !!(s && s.role==="staff" && !(s.staff && s.staff.verified===true));
     if(s && !(unverifiedStaff && h[1]==="staff")){ location.replace("#/"); return; }
     return joinForm(h[1]||"student");
   }
   if(h[0]==="staffhelp") return staffHelpPage();
-  if(!s) return roleGate();
+  if (!s && !h[0]) return gate();
   window.scrollTo(0,0);
   if(!h[0]) return gate();
-  if(h[0]==="myschool") return mySchools();
+  if (h[0] === "myschool") return s ? mySchools() : gate();
   if(h[0]==="role" && roles[h[1]]){
     const key=h[1], r=roles[key];
     if(!canAccess(accessOf(key))) return blockedPage(key);
     if(r.school){
-      if((s.role==="student"||s.role==="parent") && mySchoolIds().length) return mySchools();
+      if(key!=="school" && s && (s.role==="student"||s.role==="parent") && mySchoolIds().length) return mySchools();
       return picker(key);
     }
     return staff(key);
