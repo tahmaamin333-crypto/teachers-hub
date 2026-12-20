@@ -266,6 +266,13 @@ function gate(){
   const st = sess(), staff = isStaff(), mine = mySchoolIds();
   const pub = SECTIONS.filter(s=>s.access==="public");
   const stf = SECTIONS.filter(s=>s.access!=="public");
+  const homeActions = [
+    ["فيديوهات الطلبة", "#/links"],
+    ["التوجيه المالي والإداري", "#/role/finance"],
+    ["الدورات المتاحة", "#/free"],
+    ["المذكرات للطلبة", "#/notes"]
+  ];
+  const homeActionButtons = `<div class="home-action-buttons" role="group" aria-label="اختصارات الخدمات">${homeActions.map(([label,href])=>`<a class="btn home-action" href="${href}">${label}</a>`).join("")}</div>`;
   const myTiles = mine.map(id=>{
     const s = schools.find(x=>String(x.id)===String(id));
     if(!s) return "";
@@ -274,6 +281,7 @@ function gate(){
   app.innerHTML = `<div class="hero"><div class="wrap"><h1>${esc(S.name)}</h1><p>اختر الخدمة اللي محتاجها</p>
   <input id="gs" class="gsearch" type="search" placeholder="🔎 ابحث عن خدمة أو مدرسة"></div></div>
   <div class="wrap"><div id="gres"></div><div id="ghome">
+  ${homeActionButtons}
   ${(st && st.role==="staff" && !staff)?`<div class="note">⏳ طلبك كموظف محفوظ، لكن التحقق من الرقم القومي لسه مش مفعّل على النظام، فمفيش أي صلاحية مفتوحة. <a href="${esc(S.whatsapp||"#")}" target="_blank" rel="noopener">كلّم الإدارة على واتساب</a></div>`:""}
   ${myTiles?`<h2>مدرستي</h2><div class="grid">${myTiles}</div>`:""}
   <h2>الخدمات العامة</h2><div class="grid">${pub.map(tile).join("")}</div>

@@ -210,3 +210,8 @@ details.box summary{cursor:pointer}
 .kid{display:grid;grid-template-columns:1fr 1.5fr auto;gap:8px;align-items:center;margin-bottom:8px}
 .kid .rm{white-space:nowrap}
 @media(max-width:600px){.kid{grid-template-columns:1fr}.choice{padding:20px 12px}.choice .cic{font-size:46px}.choice b{font-size:20px}}
+
+/* اختصارات الصفحة الرئيسية بعد منشورات العلاقات العامة */
+.home-action-buttons{display:flex;flex-direction:column;gap:12px;margin:10px 0 22px}
+.home-action-buttons .home-action{display:flex;align-items:center;justify-content:center;width:100%;min-height:72px;padding:12px 18px;border-radius:14px;font-size:20px;line-height:1.35;text-align:center}
+@media(max-width:600px){.home-action-buttons .home-action{min-height:68px;font-size:18px;padding:12px 14px}}

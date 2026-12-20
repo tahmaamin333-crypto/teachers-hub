@@ -18,14 +18,15 @@
     tk.innerHTML = items + items;
     tk.style.animationDuration = Math.max(30, posts.length * 12) + "s";
   }
-  function block(){
+  function block(limit=posts.length){
+    const shown = posts.slice(0,limit);
     return `<div class="prwrap"><h2>📰 آخر منشورات العلاقات العامة</h2>
-      <div class="prgrid">${posts.map(card).join("")}</div>
+      <div class="prgrid">${shown.map(card).join("")}</div>
       <p class="prnote">المنشورات من صفحة العلاقات العامة بالإدارة وصفحة مديرية التربية والتعليم بالجيزة على فيسبوك، وبتتحدّث تلقائيًا كل ساعتين. كل منشور بيفتح على أصله على فيسبوك.</p></div>`;
   }
   function home(){
     const h = document.getElementById("ghome"); if(!h || h.querySelector(".prwrap")) return;
-    const d = document.createElement("div"); d.innerHTML = block();
+    const d = document.createElement("div"); d.innerHTML = block(3);
     h.insertBefore(d.firstElementChild, h.firstChild);
   }
   function prPage(){
