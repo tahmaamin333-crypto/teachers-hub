@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:51:42.944Z",
+ "generatedAt": "2026-12-20T17:59:42.153Z",
  "sources": [
   {
    "id": "masrawy",
@@ -58,6 +58,15 @@
   }
  ],
  "items": [
+  {
+   "title": "قصر العيني تكشف حقيقة حريق مستشفى الملك فهد",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/20/3096782/%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%8A-%D8%AA%D9%83%D8%B4%D9%81-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%81%D9%87%D8%AF#education-latestNews",
+   "date": "2026-12-20T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/20/2026_12_20_15_47_18_552.webp",
+   "excerpt": "أكدت مستشفيات قصر العيني بجامعة القاهرة أن الحريق الذي وقع أمام مبنى الملك فهد كان محدود ا ونشب في كابلين خارج المبنى وتمت السيطرة عليهما وإخمادهما | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
   {
    "title": "جامعة العاصمة تحصد ذهبية البطولة العربية والإفريقية للبرمجة وتتأهل لكأس",
    "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/20/3096689/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%B0%D9%87%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9-%D9%84%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%88%D8%AA%D8%AA%D8%A3%D9%87%D9%84-%D9%84%D9%83%D8%A3%D8%B3#education-latestNews",
@@ -158,15 +167,6 @@
    "sourceId": "masrawy"
   },
   {
-   "title": "جامعة كيان تمنح 700 منحة دراسية لطلاب الجامعات الحكومية والأهلية",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/19/3096229/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%83%D9%8A%D8%A7%D9%86-%D8%AA%D9%85%D9%86%D8%AD-700-%D9%85%D9%86%D8%AD%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9#education-latestNews",
-   "date": "2026-12-19T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/11/8/2026_11_8_23_5_30_805.webp",
-   "excerpt": "أعلنت عدد من الجامعات الأهلية والحكومية فتح باب الترشيح للحصول على 700 منحة دراسية مقدمة من جامعة كيان بالصفة المدنية للقوات المسلحة التفاصيل من هنا | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
    "title": "تحديث انطلاق امتحانات البرمجة لطلاب الصف الأول الثانوي في 9 محافظات اليوم",
    "url": "https://edu-news.org/ar/news/2026-12-20/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D9%81%D9%8A-9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7/",
    "date": null,
@@ -179,7 +179,7 @@
    "title": "تحديث جامعة طنطا: فحص شامل لشكاوى كلية التربية ولا تستر على المخالفات",
    "url": "https://edu-news.org/ar/news/2026-12-19/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B7%D9%86%D8%B7%D8%A7-%D9%81%D8%AD%D8%B5-%D8%B4%D8%A7%D9%85%D9%84-%D9%84%D8%B4%D9%83%D8%A7%D9%88%D9%89-%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D9%84%D8%A7-%D8%AA%D8%B3%D8%AA%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%84%D9%81/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/7f07a335fafe60af6b0b2d02e432e2367b5447a3-1280x853.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
    "excerpt": "أكدت جامعة طنطا خضوع جميع الشكاوى المتعلقة بكلية التربية للتحقيق الدقيق، مشددة على عدم التستر على أي مخالفات قانونية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -197,7 +197,7 @@
    "title": "تحديث التعليم العالي تفتح باب التقديم لبرنامج «بوصلة الابتكار» لطلاب الجامعات",
    "url": "https://edu-news.org/ar/news/2026-12-18/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%C2%AB%D8%A8%D9%88%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1%C2%BB-%D9%84%D8%B7%D9%84/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/4c7b24568decf8575fd9df3180c9b56220615a41-1672x941.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
    "excerpt": "أعلنت وزارة التعليم العالي عن فتح باب التسجيل في برنامج «بوصلة الابتكار» لطلاب الفرقتين الأولى والثانية، بهدف تعزيز ثقافة ريادة الأعمال داخل الجامعات، وذلك حتى 20 ديسمبر الجاري.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
