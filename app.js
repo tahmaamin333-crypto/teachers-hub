@@ -267,10 +267,10 @@ function gate(){
   const pub = SECTIONS.filter(s=>s.access==="public");
   const stf = SECTIONS.filter(s=>s.access!=="public");
   const homeActions = [
-    ["فيديوهات الطلبة", "#/links"],
+    ["فيديوهات تعليمية خاصة للطلبة", "#/links"],
+    ["مذكرات تعليمية للطلاب", "#/notes"],
     ["التوجيه المالي والإداري", "#/role/finance"],
-    ["الدورات المتاحة", "#/free"],
-    ["المذكرات للطلبة", "#/notes"]
+    ["الدورات المتاحة", "#/free"]
   ];
   const homeActionButtons = `<div class="home-action-buttons" role="group" aria-label="اختصارات الخدمات">${homeActions.map(([label,href])=>`<a class="btn home-action" href="${href}">${label}</a>`).join("")}</div>`;
   const myTiles = mine.map(id=>{
