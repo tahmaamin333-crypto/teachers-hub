@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T23:53:05Z",
+ "generatedAt": "2026-12-22T03:37:59Z",
  "source": "free-arabic-courses",
  "counts": {
   "total": 30
@@ -18,7 +18,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-52f437a2",
@@ -33,7 +33,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-431ec5dd",
@@ -48,7 +48,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-a5cfcd2e",
@@ -63,7 +63,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-63ade07b",
@@ -78,7 +78,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-0f6f0e2f",
@@ -92,14 +92,14 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "status": "ok",
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
-   "id": "f-f6cb0c83",
-   "title": "تقييم وتشخيص وتدريس الطلاب ذوي صعوبات التعلم",
+   "id": "f-987e15e3",
+   "title": "تطبيقات جوجل التعليمية",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/learning-difficulties/",
+   "url": "https://rwaq.org/course/googleappstutorials3/",
    "category": "تعليم",
    "audience": [
     "teachers",
@@ -107,8 +107,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "status": "ok",
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-464ab076",
@@ -121,8 +121,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "status": "ok",
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-11f543ac",
@@ -136,21 +136,21 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
-   "id": "f-2fbf977d",
-   "title": "التسويق الإلكتروني بأقل التكاليف",
+   "id": "f-cd9f2b6e",
+   "title": "مقدمة في علم نفس التسويق",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/ecommerce3/",
+   "url": "https://rwaq.org/course/marketing-psychology/",
    "category": "تسويق",
    "audience": [
     "students"
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "status": "ok",
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-72cf38b5",
@@ -164,21 +164,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
-  },
-  {
-   "id": "f-719d1943",
-   "title": "منهج منتسوري",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/montessori-course3/",
-   "category": "تعليم",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-bb64c5ed",
@@ -192,7 +178,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-e3965c7b",
@@ -206,7 +192,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-63c2812e",
@@ -219,8 +205,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "status": "ok",
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-79b9076f",
@@ -233,8 +219,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "status": "ok",
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-c4ca6f77",
@@ -248,7 +234,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-e9284560",
@@ -262,21 +248,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
-  },
-  {
-   "id": "f-21c549e0",
-   "title": "أساسيات تسويق الخدمة",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/services-marketing/",
-   "category": "تسويق",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-c4524cad",
@@ -289,8 +261,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "status": "ok",
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-66f0b77a",
@@ -304,13 +276,13 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
-   "id": "f-d79b4a16",
-   "title": "الرضاعة الطبيعية",
+   "id": "f-59c1491d",
+   "title": "التوعية بمرض السكري",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-moh-moh102-2026/",
+   "url": "https://rwaq.org/course/course-v1-moh-moh101-2026/",
    "category": "صحة وسلامة",
    "audience": [
     "students"
@@ -318,7 +290,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-ab7d8e24",
@@ -332,7 +304,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-e7b810bc",
@@ -346,7 +318,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-523f603d",
@@ -360,13 +332,13 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
-   "id": "f-adde5a0b",
-   "title": "برنامج استكشاف عالم ريادة الأعمال",
+   "id": "f-d5a56ca5",
+   "title": "إدارة الأداء المالي بفعالية - مرحلة الإنطلاقة",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/explore-entrepreneurship/",
+   "url": "https://rwaq.org/course/finance/",
    "category": "إدارة وريادة",
    "audience": [
     "students"
@@ -374,7 +346,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-e8fd86ed",
@@ -388,7 +360,7 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-cfcfdb2a",
@@ -402,7 +374,21 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
+  },
+  {
+   "id": "f-d79b4a16",
+   "title": "الرضاعة الطبيعية",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/course-v1-moh-moh102-2026/",
+   "category": "صحة وسلامة",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
    "id": "f-f44e4bbf",
@@ -416,13 +402,13 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
   },
   {
-   "id": "f-c04d37a5",
-   "title": "اختبار القدرات المحوسب",
+   "id": "f-a3ff3642",
+   "title": "Payment Course R2.0.0 - Rerun",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/qiyas_strategies_takaful/",
+   "url": "https://rwaq.org/course/course-v1-tor2-0-0rerun/",
    "category": "أخرى",
    "audience": [
     "students"
@@ -430,7 +416,21 @@
    "cert": null,
    "lang": "ar",
    "status": "ok",
-   "checkedAt": "2026-12-21T23:53:05Z"
+   "checkedAt": "2026-12-22T03:37:59Z"
+  },
+  {
+   "id": "f-972bdd68",
+   "title": "التدبير الإداري المرتكز على النتائج",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/results_based_management/",
+   "category": "إدارة وريادة",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "ok",
+   "checkedAt": "2026-12-22T03:37:59Z"
   }
  ]
 }
