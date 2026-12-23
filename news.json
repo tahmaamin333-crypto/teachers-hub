@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T20:03:58.718Z",
+ "generatedAt": "2026-12-23T01:49:56.493Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,8 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "empty",
-   "count": 0
+   "status": "ok",
+   "count": 25
   },
   {
    "id": "eltalim",
@@ -58,6 +58,15 @@
   }
  ],
  "items": [
+  {
+   "title": "\"تجارة عين شمس\" تعقد مؤتمرها الدولي الثاني لربط التعليم الجامعي بسوق العمل",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/23/3098017/-%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D8%B9%D9%82%D8%AF-%D9%85%D8%A4%D8%AA%D9%85%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A-%D8%A8%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84#education-latestNews",
+   "date": "2026-12-23T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/9/27/2026_9_27_0_18_6_608.webp",
+   "excerpt": "تنظم كلية التجارة بجامعة عين شمس مؤتمرها الدولي الثاني السبت 26 ديسمبر 2026 تحت عنوان الشراكة مع قطاع الأعمال من أجل التوظيف وثيقة استراتيجية تنفيذية بهدف وضع آليات عملية لربط مخرج | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
   {
    "title": "8 توصيات لتنظيم أبحاث التعديل الجيني في مصر.. تعرف عليها",
    "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/22/3097898/8-%D8%AA%D9%88%D8%B5%D9%8A%D8%A7%D8%AA-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A3%D8%A8%D8%AD%D8%A7%D8%AB-%D8%A7%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A7%D9%84%D8%AC%D9%8A%D9%86%D9%8A-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%8A%D9%87%D8%A7#education-latestNews",
@@ -158,13 +167,22 @@
    "sourceId": "masrawy"
   },
   {
-   "title": "جامعة العاصمة تنظم يومًا توعويًا لدعم مرضى ألزهايمر وكبار السن",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/21/3097045/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%AA%D9%86%D8%B8%D9%85-%D9%8A%D9%88%D9%85-%D8%A7-%D8%AA%D9%88%D8%B9%D9%88%D9%8A-%D8%A7-%D9%84%D8%AF%D8%B9%D9%85-%D9%85%D8%B1%D8%B6%D9%89-%D8%A3%D9%84%D8%B2%D9%87%D8%A7%D9%8A%D9%85%D8%B1-%D9%88%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%86-#education-latestNews",
-   "date": "2026-12-21T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/21/2026_12_21_10_48_26_936.webp",
-   "excerpt": "نظمت كلية التربية الفنية بجامعة العاصمة يوم ا توعوي ا وتفاعلي ا بالتعاون مع جمعية الباقيات الصالحات لتعريف الطلاب باحتياجات مرضى ألزهايمر وكبار السن والتوعية بدور العلاج بالفن في د | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
+   "title": "تحديث جامعة كفر الشيخ تحقق مركزاً متقدماً في التصنيف العربي للجامعات لعام 2026",
+   "url": "https://edu-news.org/ar/news/2026-12-22/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D8%B1%D9%83%D8%B2%D8%A7-%D9%85%D8%AA%D9%82%D8%AF%D9%85%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%84%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/c5466fc2214eb24f6d49f2b6e0d97ec5b5b66ee0-1800x1202.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "أعلنت جامعة كفر الشيخ عن إدراجها ضمن الفئة من 71 إلى 80 في التصنيف العربي للجامعات لعام 2026، محققةً المركز العشرين على مستوى الجامعات المصرية.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث الرئيس عبد الفتاح السيسي يوجه بالعمل نحو إنهاء نظام الفترات المسائية بجميع المدارس الحكومية",
+   "url": "https://edu-news.org/ar/news/2026-12-22/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D9%8A%D9%88%D8%AC%D9%87-%D8%A8%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%86%D8%AD%D9%88-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A7%D8%AA/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/ef28553ea8c03969ee935ee3c0a87effb09c711c-1486x640.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "أعلن وزير التربية والتعليم خطة زمنية لإنهاء الفترات المسائية تدريجياً بالمدارس حتى 2029، وذلك بالتزامن مع توجيهات رئاسية بالتوسع في مدارس المتفوقين.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
   },
   {
    "title": "تحديث الحكومة تستعرض مؤشرات التوسع في التعليم قبل الجامعي والعالي وزيادة المخصصات المالية",
@@ -278,8 +296,8 @@
    "title": "تحديث كلية البنات بجامعة عين شمس تبحث تعزيز التعاون الأكاديمي والبحثي مع جامعة سانتياغو دي كومبوستيلا",
    "url": "https://edu-news.org/ar/news/2026-12-19/%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%AA-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D9%88%D8%A7%D9%84%D8%A8/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/df1c0ef3080a5514b786f15ce6e54a9230c8485d-1800x1200.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
-   "excerpt": "استضافت كلية البنات بجامعة عين شمس أستاذاً من جامعة سانتياغو دي كومبوستيلا الإسبانية لبحث سبل التعاون المشترك واستعراض فرص التمويل الدولية.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -287,8 +305,8 @@
    "title": "تحديث فتح النظام الإلكتروني لتسجيل مواد طلاب الطب البيطري المحولين بجامعة الزقازيق",
    "url": "https://edu-news.org/ar/news/2026-12-19/%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%85%D9%88%D8%A7%D8%AF-%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%B7%D8%A8-%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D9%88%D9%84%D9%8A%D9%86/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "استجابت قيادات جامعة الزقازيق لأزمة الطلاب المحولين لكلية الطب البيطري وأعادت فتح النظام الإلكتروني لتسجيل المواد قبل بدء الامتحانات.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -374,22 +392,13 @@
    "sourceId": "edu-news"
   },
   {
-   "title": "تحديث إطلاق منصة «اتكلم عربي» لتعزيز الهوية الوطنية لأبناء المصريين بالخارج",
-   "url": "https://edu-news.org/ar/news/2026-12-18/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%B5%D8%A9-%C2%AB%D8%A7%D8%AA%D9%83%D9%84%D9%85-%D8%B9%D8%B1%D8%A8%D9%8A%C2%BB-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%A3%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A/",
+   "title": "التعليم اليوم تنشر تفاصيل توجيهات الرئيس لوزير التعليم.. 2029 نهاية الفترات المسائية بالمدارس الحكومية",
+   "url": "https://taleemalyoum.com/?p=60740",
    "date": null,
    "image": null,
    "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث الأزهر يفتح باب تسجيل استمارات الشهادتين الابتدائية والإعدادية حتى 24 ديسمبر",
-   "url": "https://edu-news.org/ar/news/2026-12-17/%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
   }
  ]
 }
