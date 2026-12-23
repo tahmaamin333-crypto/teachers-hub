@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T15:24:29.444Z",
+ "generatedAt": "2026-12-23T20:57:42.404Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,8 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "ok",
-   "count": 25
+   "status": "empty",
+   "count": 0
   },
   {
    "id": "eltalim",
@@ -167,11 +167,65 @@
    "sourceId": "masrawy"
   },
   {
-   "title": "تحديث إعلان جدول الامتحانات العملية لطلاب الصف الثالث الثانوي بمدارس المتفوقين",
-   "url": "https://edu-news.org/ar/news/2026-12-21/%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D8%A8%D9%85%D8%AF%D8%A7/",
+   "title": "تحديث جامعة العاصمة تحصد المركز الأول في الأنشطة الطلابية للعام الثاني على التوالي",
+   "url": "https://edu-news.org/ar/news/2026-12-23/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "أعلنت وزارة التربية والتعليم والتعليم الفني جدول امتحانات الفصل الدراسي الأول للعام 2026/2027 لطلاب الصف الثالث الثانوي بمدارس المتفوقين في العلوم والتكنولوجيا.",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "حققت جامعة العاصمة إنجازات بارزة خلال عام 2026، بتصدرها مسابقة أفضل جامعة في الأنشطة الطلابية، وحصد المركز الأول في أسبوع شباب الجامعات الرابع عشر.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث وفد قطاع المعاهد الأزهرية يتابع تطوير منظومة التوجيه الفني بكفر الشيخ",
+   "url": "https://edu-news.org/ar/news/2026-12-23/%D9%88%D9%81%D8%AF-%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%A7%D9%84%D9%81%D9%86%D9%8A-%D8%A8/",
+   "date": null,
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "استقبلت منطقة كفر الشيخ الأزهرية وفدًا من قطاع المعاهد الأزهرية لمتابعة وتطوير منظومة التوجيه الفني، وسط مناقشة لعدة ملفات تطويرية.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث خطط لإنشاء 27 جامعة تكنولوجية بحلول 2030 لتعزيز تنافسية الخريجين",
+   "url": "https://edu-news.org/ar/news/2026-12-23/%D8%AE%D8%B7%D8%B7-%D9%84%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-27-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D8%A8%D8%AD%D9%84%D9%88%D9%84-2030-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AA%D9%86%D8%A7%D9%81%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%B1/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/83ac792d1c5eb5384aa4d901d4cd74d4e15e3681-1270x829.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "أكد وزير التعليم العالي أهمية الجامعات التكنولوجية في ربط مخرجات التعليم بسوق العمل، وسط خطط لتوسيع شبكتها ضمن استراتيجية الدولة.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث جامعة قناة السويس تكرم 176 طالباً وطالبة من أبناء العاملين وأعضاء هيئة التدريس",
+   "url": "https://edu-news.org/ar/news/2026-12-23/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D8%AA%D9%83%D8%B1%D9%85-176-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7-%D9%88%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D9%85%D9%86-%D8%A3%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A%D9%86-%D9%88%D8%A3/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/ba30c32b273b31baa4fed99550e2d641cc69020a-1600x1066.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "نظمت جامعة قناة السويس حفلها السنوي لتكريم 176 طالباً وطالبة من المتفوقين من أبناء أعضاء هيئة التدريس والعاملين للعام الدراسي 2025/2026.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث التعليم تحسم الجدل وتعفي المعلمين ذوي الهمم من التدريب العسكري",
+   "url": "https://edu-news.org/ar/news/2026-12-23/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D9%88%D8%AA%D8%B9%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D9%87%D9%85%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%B9%D8%B3%D9%83/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/57ee5e59c7651f937c0f56bcb6017567b01eff48-1280x720.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "أعلنت وزارة التربية والتعليم والتعليم الفني إعفاء المعلمين المرشحين للتعيين من فئة ذوي الهمم تماماً من اجتياز التدريب العسكري.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث وزير المالية: حوافز تشجيعية للتوسع في مدارس التعليم الفني المطور",
+   "url": "https://edu-news.org/ar/news/2026-12-23/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AD%D9%88%D8%A7%D9%81%D8%B2-%D8%AA%D8%B4%D8%AC%D9%8A%D8%B9%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D9%81%D9%86%D9%8A-%D8%A7%D9%84%D9%85/",
+   "date": null,
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/57718c12e9a240907ca2a84b04511721b4fa7372-1600x1066.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "أعلن وزير المالية عن خطة لتقديم حوافز لدعم التوسع في التعليم الفني المطور، مع العمل على توفير شهادات دولية للخريجين لتعزيز فرصهم في سوق العمل.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
+   "title": "تحديث وزير التعليم العالي يترأس اجتماع مجلس المراكز البحثية بالعاصمة الإدارية الجديدة",
+   "url": "https://edu-news.org/ar/news/2026-12-23/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%8A%D8%AA%D8%B1%D8%A3%D8%B3-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B9%D8%A7%D8%B5/",
+   "date": null,
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "أكد الدكتور عبدالعزيز قنصوة أهمية مبادرة دولة الابتكار في دعم الاقتصاد الوطني، مشدداً على ضرورة ربط البحث العلمي باحتياجات الصناعة وتطوير منظومة تقييم الأبحاث.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -197,7 +251,7 @@
    "title": "تحديث الخميس المقبل آخر موعد لتسجيل رغبات المعلمين للعمل بالمحافظات الحدودية",
    "url": "https://edu-news.org/ar/news/2026-12-21/%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84-%D8%A2%D8%AE%D8%B1-%D9%85%D9%88%D8%B9%D8%AF-%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%B1%D8%BA%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D9%84%D9%84%D8%B9%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
    "excerpt": "حددت وزارة التربية والتعليم والتعليم الفني يوم الخميس القادم موعداً نهائياً لتلقي طلبات المعلمين الراغبين في العمل بالمحافظات الحدودية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -206,7 +260,7 @@
    "title": "تحديث جامعة بنها الأهلية تحصد المركز الثاني في مسابقة الروبوتات العالمية 2026",
    "url": "https://edu-news.org/ar/news/2026-12-21/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A8%D9%86%D9%87%D8%A7-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D8%A7%D9%84%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D8%A7%D8%AA-%D8%A7%D9%84/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
    "excerpt": "فريق من كلية علوم الحاسب بجامعة بنها الأهلية يحقق المركز الثاني في مسابقة التحدي العالمي للروبوتات 2026 التي أقيمت في عمان، بمشاركة 93 فريقاً من 36 مؤسسة تعليمية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -215,7 +269,7 @@
    "title": "تحديث جامعة بني سويف التكنولوجية تكرم الطلاب الفائزين في البطولات الرياضية",
    "url": "https://edu-news.org/ar/news/2026-12-21/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A8%D9%86%D9%8A-%D8%B3%D9%88%D9%8A%D9%81-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D8%AA%D9%83%D8%B1%D9%85-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A7%D8%AA/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/2664695b3793a4473a87207d73142717f2dc559e-1800x1013.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
    "excerpt": "كرّم رئيس جامعة بني سويف التكنولوجية الطلاب الحاصلين على مراكز متقدمة في بطولات الجمهورية ودوري الصداقة لشمال الصعيد.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -233,7 +287,7 @@
    "title": "تحديث وزارة التعليم تحذر المدارس الخاصة من تحصيل مبالغ إضافية خارج المصروفات المقررة",
    "url": "https://edu-news.org/ar/news/2026-12-20/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D9%85%D9%86-%D8%AA%D8%AD%D8%B5%D9%8A%D9%84-%D9%85%D8%A8%D8%A7%D9%84%D8%BA-%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B1%D8%AC/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
    "excerpt": "أكدت وزارة التربية والتعليم والتعليم الفني إلزام المدارس الخاصة بتنفيذ قرارات الوزير بشأن المصروفات ونسب الزيادة، محذرة من عقوبات صارمة تصل إلى سحب التراخيص.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -242,17 +296,8 @@
    "title": "تحديث رئيس الوزراء يتفقد جامعة المنوفية الأهلية ويؤكد أولوية تطوير التعليم العالي",
    "url": "https://edu-news.org/ar/news/2026-12-20/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%AA%D9%81%D9%82%D8%AF-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D8%A3%D9%88%D9%84%D9%88%D9%8A%D8%A9-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/7414a3c525b53e3b248a73bfc28a8fa362bb9682-1600x1143.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
-   "excerpt": "تفقد رئيس مجلس الوزراء جامعة المنوفية الأهلية للاطلاع على سير العملية التعليمية والمنشآت الحديثة، مؤكدًا التوسع في إنشاء الجامعات الأهلية لتلبية متطلبات سوق العمل.",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث التعليم توضح مواعيد توقف امتحانات الترم الأول وأيام الإجازات الرسمية",
-   "url": "https://edu-news.org/ar/news/2026-12-20/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D9%88%D8%B6%D8%AD-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%88%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA/",
-   "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "أعلنت المديريات التعليمية توقف امتحانات الفصل الدراسي الأول في تواريخ محددة تزامناً مع الأعياد والمناسبات، مع اعتماد الجداول الزمنية بمحافظة القاهرة.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -260,17 +305,8 @@
    "title": "تحديث سقف جديد لمصروفات المدارس الخاصة والدولية ورد رسوم التقديم للغير مقبولين",
    "url": "https://edu-news.org/ar/news/2026-12-20/%D8%B3%D9%82%D9%81-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%85%D8%B5%D8%B1%D9%88%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%88%D8%B1%D8%AF-%D8%B1%D8%B3%D9%88%D9%85-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%84/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "أصدر وزير التربية والتعليم تعديلات تنظم مصروفات المدارس الخاصة والدولية بوضع سقف سنوي بين 7% و10% وإلزام المدارس برد رسوم التقديم كاملة للطلاب غير المقبولين.",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث انطلاق امتحانات البرمجة لطلاب الصف الأول الثانوي في 9 محافظات اليوم",
-   "url": "https://edu-news.org/ar/news/2026-12-20/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D9%81%D9%8A-9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7/",
-   "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "بدأ اليوم الأحد طلاب الصف الأول الثانوي في 9 محافظات أداء امتحان مادة البرمجة والذكاء الاصطناعي عبر منصة كيريو، وذلك بعد تأجيله من الأسبوع الماضي.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -278,8 +314,8 @@
    "title": "تحديث الحكومة تعلن تفاصيل زيادات أجور المعلمين وأعضاء هيئة التدريس لعام 2027",
    "url": "https://edu-news.org/ar/news/2026-12-19/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A3%D8%AC%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D9%88%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%B3/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "تستعد الدولة لتطبيق زيادات مالية جديدة للعاملين في قطاع التعليم والجامعات خلال عام 2027، تتضمن تحسينات لدخول المعلمين وأعضاء هيئة التدريس وفق خطة تدريجية.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -287,8 +323,8 @@
    "title": "تحديث قرية الرزيقات بالأقصر تحتفي باليوم العالمي للغة العربية وتكرم مواهب «صدى القوافي»",
    "url": "https://edu-news.org/ar/news/2026-12-19/%D9%82%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%B2%D9%8A%D9%82%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1-%D8%AA%D8%AD%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%AA%D9%83%D8%B1/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/e1da15bd9d6c889b9c0858d2fa68cdb23d9de7d4-600x338.jpg?w=600&amp;h=314&amp;fit=crop&amp;q=90&amp;fm=jpg",
-   "excerpt": "شهدت قرية الرزيقات قبلي بمحافظة الأقصر احتفالية ثقافية كبرى لتكريم نحو 80 متسابقاً من أصحاب المواهب الشعرية في مسابقة «صدى القوافي»، وذلك تزامناً مع الاحتفال باليوم العالمي للغة العربية.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -354,51 +390,6 @@
    "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث بحث سبل تعزيز التعاون التكنولوجي ودعم الطلاب الفلسطينيين مع وفد ياباني",
-   "url": "https://edu-news.org/ar/news/2026-12-19/%D8%A8%D8%AD%D8%AB-%D8%B3%D8%A8%D9%84-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A-%D9%88%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D9%85%D8%B9/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث جامعة أسيوط تبحث تطوير الأداء المالي وتمويل الانضمام لمنظومة TIER1",
-   "url": "https://edu-news.org/ar/news/2026-12-18/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A3%D8%B3%D9%8A%D9%88%D8%B7-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A-%D9%88%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D9%84%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث التعليم العالي تفتح باب التقديم لبرنامج «بوصلة الابتكار» لطلاب الجامعات",
-   "url": "https://edu-news.org/ar/news/2026-12-18/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%C2%AB%D8%A8%D9%88%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1%C2%BB-%D9%84%D8%B7%D9%84/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث جامعة القاهرة الأهلية تعلن منحًا دراسية بخصم 50% في ست كليات",
-   "url": "https://edu-news.org/ar/news/2026-12-18/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D9%86%D8%AD%D8%A7-%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A8%D8%AE%D8%B5%D9%85-50-%D9%81%D9%8A-%D8%B3%D8%AA-%D9%83%D9%84%D9%8A%D8%A7%D8%AA/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "التعليم تتيح فرصة ثانية لطلاب أولى ثانوي فني لأداء امتحان البرمجة الدولية عبر منصة «كيريو»",
-   "url": "https://taleemalyoum.com/?p=60756",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "التعليم اليوم",
-   "sourceId": "taleem-alyoum"
   }
  ]
 }
