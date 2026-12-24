@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T20:57:42.404Z",
+ "generatedAt": "2026-12-24T02:00:16.418Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,8 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "empty",
-   "count": 0
+   "status": "ok",
+   "count": 25
   },
   {
    "id": "eltalim",
@@ -58,6 +58,15 @@
   }
  ],
  "items": [
+  {
+   "title": "استخراج أجسام غريبة من أمعاء طفل بمستشفيات جامعة الزقازيق دون إصابات",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/23/3098499/%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D8%A3%D8%AC%D8%B3%D8%A7%D9%85-%D8%BA%D8%B1%D9%8A%D8%A8%D8%A9-%D9%85%D9%86-%D8%A3%D9%85%D8%B9%D8%A7%D8%A1-%D8%B7%D9%81%D9%84-%D8%A8%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82-%D8%AF%D9%88%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA#education-latestNews",
+   "date": "2026-12-23T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/23/2026_12_23_23_25_54_266.webp",
+   "excerpt": "أعلنت وزارة التعليم العالي نجاح فريق طبي بجامعة الزقازيق في استخراج 4 قطع مغناطيس وقطعة حديد من أمعاء طفل عمره عامان دون إصابات أو مضاعفات وللتفاصيل من هنا | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
   {
    "title": "جامعة بدر تنظم احتفالية \"يوم الشعوب\" بمشاركة طلاب من 39 جنسية",
    "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/23/3098030/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A8%D8%AF%D8%B1-%D8%AA%D9%86%D8%B8%D9%85-%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D9%8A%D8%A9-%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B4%D8%B9%D9%88%D8%A8-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%B7%D9%84%D8%A7%D8%A8-%D9%85%D9%86-39-%D8%AC%D9%86%D8%B3%D9%8A%D8%A9#education-latestNews",
@@ -154,15 +163,6 @@
    "date": "2026-12-21T00:00:00.000Z",
    "image": "https://media.gemini.media/img/large/2026/10/28/2026_10_28_15_49_4_924.webp",
    "excerpt": "يشارك الدكتور عبد العزيز قنصوة وزير التعليم العالي والثقافة في مراسم تشييع جنازة محمد منير من مسجد الشرطة في الشيخ زايد التفاصيل من هنا | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "رئيس جامعة القاهرة يفتتح وحدة عمليات الطوارئ بمستشفى النساء والتوليد بقصر",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/21/3097241/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%8A%D9%81%D8%AA%D8%AA%D8%AD-%D9%88%D8%AD%D8%AF%D8%A9-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%B1%D8%A6-%D8%A8%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D9%84%D9%8A%D8%AF-%D8%A8%D9%82%D8%B5%D8%B1#education-latestNews",
-   "date": "2026-12-21T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/21/2026_12_21_14_46_3_692.webp",
-   "excerpt": "افتتح الدكتور محمد سامي عبد الصادق رئيس جامعة القاهرة وحدة عمليات الطوارئ بمستشفى أمراض النساء والتوليد بقصر العيني عقب الانتهاء من أعمال تجديدها وتطويرها بتكلفة إجمالية بلغت نحو 3 | مصراوي",
    "source": "مصراوي - التعليم",
    "sourceId": "masrawy"
   },
@@ -390,6 +390,15 @@
    "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
+  },
+  {
+   "title": "رفعت فياض يكتب : وزير شجاع ينتصر لأولياء الأمور بالمدارس الخاصة والدولية",
+   "url": "https://taleemalyoum.com/?p=60759",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
   }
  ]
 }
