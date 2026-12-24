@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-23T18:42:47.275Z",
+ "generatedAt": "2026-12-24T11:58:29.750Z",
  "note": "نماذج PDF جاهزة للطباعة. «رسمي» = موقع حكومي/تعليمي (gov.eg أو edu.eg)، «غير رسمي» = موقع آخر. الموقع بيفتح رابط المصدر ومش بيستضيف نسخة.",
- "total": 30,
- "dead": 0,
+ "total": 25,
+ "dead": 5,
  "cats": [
   {
    "id": "leave",
    "name": "إجازات وأذونات",
-   "count": 6
+   "count": 5
   },
   {
    "id": "form170",
    "name": "استمارات 170 والدرجات",
-   "count": 4
+   "count": 3
   },
   {
    "id": "stores",
    "name": "مخازن وعهدة ومشتريات",
-   "count": 2
+   "count": 1
   },
   {
    "id": "students",
    "name": "طلاب وقيد وتحويلات",
-   "count": 15
+   "count": 14
   },
   {
    "id": "admin",
    "name": "إدارية ومراسلات",
-   "count": 3
+   "count": 2
   }
  ],
  "sources": [
@@ -330,56 +330,6 @@
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
-  },
-  {
-   "title": "إقرار اجتماعي",
-   "url": "https://assiut4tdc.freevar.com/Paper_forms/Social_eqrar.pdf",
-   "cat": "admin",
-   "catName": "إدارية ومراسلات",
-   "trust": "unofficial",
-   "host": "assiut4tdc.freevar.com",
-   "source": "نماذج ورقية - أسيوط",
-   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
-  },
-  {
-   "title": "استمارة متابعة",
-   "url": "https://assiut4tdc.freevar.com/Paper_forms/Follw_form.pdf",
-   "cat": "form170",
-   "catName": "استمارات 170 والدرجات",
-   "trust": "unofficial",
-   "host": "assiut4tdc.freevar.com",
-   "source": "نماذج ورقية - أسيوط",
-   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
-  },
-  {
-   "title": "نموذج طلب إجازة",
-   "url": "https://assiut4tdc.freevar.com/Paper_forms/holiday1.pdf",
-   "cat": "leave",
-   "catName": "إجازات وأذونات",
-   "trust": "unofficial",
-   "host": "assiut4tdc.freevar.com",
-   "source": "نماذج ورقية - أسيوط",
-   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
-  },
-  {
-   "title": "نموذج بدل نقدي",
-   "url": "https://assiut4tdc.freevar.com/Paper_forms/Badal_naqdy.pdf",
-   "cat": "stores",
-   "catName": "مخازن وعهدة ومشتريات",
-   "trust": "unofficial",
-   "host": "assiut4tdc.freevar.com",
-   "source": "نماذج ورقية - أسيوط",
-   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
-  },
-  {
-   "title": "نموذج التحويل من الأزهر",
-   "url": "https://assiut4tdc.freevar.com/Paper_forms/azhar.pdf",
-   "cat": "students",
-   "catName": "طلاب وقيد وتحويلات",
-   "trust": "unofficial",
-   "host": "assiut4tdc.freevar.com",
-   "source": "نماذج ورقية - أسيوط",
-   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
   }
  ]
 }
