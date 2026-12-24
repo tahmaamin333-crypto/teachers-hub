@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-24T12:08:02.687Z",
+ "generatedAt": "2026-12-24T12:27:47.203Z",
  "note": "نماذج PDF جاهزة للطباعة. «رسمي» = موقع حكومي/تعليمي (gov.eg أو edu.eg)، «غير رسمي» = موقع آخر. الموقع بيفتح رابط المصدر ومش بيستضيف نسخة.",
- "total": 30,
+ "total": 55,
  "dead": 0,
  "cats": [
   {
    "id": "leave",
    "name": "إجازات وأذونات",
-   "count": 6
+   "count": 8
   },
   {
    "id": "form170",
    "name": "استمارات 170 والدرجات",
-   "count": 4
+   "count": 6
   },
   {
    "id": "stores",
    "name": "مخازن وعهدة ومشتريات",
-   "count": 2
+   "count": 3
   },
   {
    "id": "students",
    "name": "طلاب وقيد وتحويلات",
-   "count": 15
+   "count": 35
   },
   {
    "id": "admin",
@@ -78,6 +78,18 @@
    "note": "مديرية التربية والتعليم بالفيوم - ملفات ونماذج",
    "status": "empty",
    "found": 0
+  },
+  {
+   "url": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "note": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "status": "ok",
+   "found": 14
+  },
+  {
+   "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
+   "note": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
+   "status": "ok",
+   "found": 11
   }
  ],
  "items": [
@@ -122,6 +134,16 @@
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
   },
   {
+   "title": "طلب التقدم للإمتحانات المنازل",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85%20%D9%84%D9%84%D8%A5%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84.pdf",
+   "cat": "form170",
+   "catName": "استمارات 170 والدرجات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+  },
+  {
    "title": "طلب عقد لجنة خاصة لامتحان طالب مريض.pdf",
    "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%B9%D9%82%D8%AF%20%D9%84%D8%AC%D9%86%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D8%B1%D9%8A%D8%B6.pdf",
    "cat": "form170",
@@ -132,6 +154,16 @@
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
   },
   {
+   "title": "طلب لجنة خاصة.pdf",
+   "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/Attachments/9/%D8%B7%D9%84%D8%A8%20%D9%84%D8%AC%D9%86%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9.pdf",
+   "cat": "form170",
+   "catName": "استمارات 170 والدرجات",
+   "trust": "official",
+   "host": "monofeya.gov.eg",
+   "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+  },
+  {
    "title": "طلب إعادة قيد طالب بالمدرسة فصل بسبب الغياب.pdf",
    "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9%20%D9%82%D9%8A%D8%AF%20%D8%B7%D8%A7%D9%84%D8%A8%20%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D9%81%D8%B5%D9%84%20%D8%A8%D8%B3%D8%A8%D8%A8%20%D8%A7%D9%84%D8%BA%D9%8A%D8%A7%D8%A8.pdf",
    "cat": "leave",
@@ -140,6 +172,16 @@
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب استخراج بيان قيد أو غياب",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC%20%D8%A8%D9%8A%D8%A7%D9%86%20%D9%82%D9%8A%D8%AF%20%D8%A3%D9%88%20%D8%BA%D9%8A%D8%A7%D8%A8.pdf",
+   "cat": "leave",
+   "catName": "إجازات وأذونات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
   },
   {
    "title": "طلب اعادة قيد طالب بالمدرسة فصل بسبب الغياب",
@@ -162,6 +204,16 @@
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
   },
   {
+   "title": "طلب الاعتذار عن اداء الامتحان",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D8%AF%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86.pdf",
+   "cat": "leave",
+   "catName": "إجازات وأذونات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+  },
+  {
    "title": "طلب الاعتذار عن اداء الامتحانات.pdf",
    "url": "http://www.northsinai.gov.eg/moderyat/Lists/List2/Attachments/54/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D8%AF%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA.pdf",
    "cat": "leave",
@@ -180,6 +232,16 @@
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب صرف تأمين الحوادث لطلبة وطالبات المدارس",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%B5%D8%B1%D9%81%20%D8%AA%D8%A3%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%AF%D8%AB%20%D9%84%D8%B7%D9%84%D8%A8%D8%A9%20%D9%88%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3.pdf",
+   "cat": "stores",
+   "catName": "مخازن وعهدة ومشتريات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
   },
   {
    "title": "طلب صرف تأمين الحوادث لطلبة وطالبات المدارس.pdf",
@@ -202,6 +264,26 @@
    "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx"
   },
   {
+   "title": "تصحيح اسم طالب بحكم محكمة.pdf",
+   "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/Attachments/11/%D8%AA%D8%B5%D8%AD%D9%8A%D8%AD%20%D8%A7%D8%B3%D9%85%20%D8%B7%D8%A7%D9%84%D8%A8%20%D8%A8%D8%AD%D9%83%D9%85%20%D9%85%D8%AD%D9%83%D9%85%D8%A9.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "monofeya.gov.eg",
+   "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+  },
+  {
+   "title": "طلب استخراج بيان نجاح أو رسوب",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC%20%D8%A8%D9%8A%D8%A7%D9%86%20%D9%86%D8%AC%D8%A7%D8%AD%20%D8%A3%D9%88%20%D8%B1%D8%B3%D9%88%D8%A8.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+  },
+  {
    "title": "طلب استخراج شهادة محو الأمية.pdf",
    "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC%20%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D9%85%D8%AD%D9%88%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%A9.pdf",
    "cat": "students",
@@ -212,6 +294,26 @@
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
   },
   {
+   "title": "طلب اعادة قيد طالب.pdf",
+   "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/Attachments/2/%D8%B7%D9%84%D8%A8%20%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9%20%D9%82%D9%8A%D8%AF%20%D8%B7%D8%A7%D9%84%D8%A8.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "monofeya.gov.eg",
+   "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+  },
+  {
+   "title": "طلب الالتحاق بالتعليم الثانوى العام للطلبة المرضى المقبولين بالتعليم الفنى",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%89%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D9%84%D9%84%D8%B7%D9%84%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%B6%D9%89%20%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%88%D9%84%D9%8A%D9%86%20%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D9%81%D9%86%D9%89.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+  },
+  {
    "title": "طلب الالتحاق بالتعليم الثانوي العام للطلبة المرضى المقبولين بالتعليم الفني.pdf",
    "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D9%84%D9%84%D8%B7%D9%84%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%B6%D9%89%20%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%88%D9%84%D9%8A%D9%86%20%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D9%81%D9%86%D9%8A.pdf",
    "cat": "students",
@@ -220,6 +322,36 @@
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب الالتحاق بمدرسة تربية خاصة",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%A8%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+  },
+  {
+   "title": "طلب الالتحاق بمرحلة (رياض الأطفال التعليم الأساسى )",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%A8%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20(%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%89%20).pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+  },
+  {
+   "title": "طلب الالتحاق بمرحلة التعليم الثانوى ( العام  الفنى(",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%A8%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%89%20(%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%20%D8%A7%D9%84%D9%81%D9%86%D9%89(.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
   },
   {
    "title": "طلب الالتحاق بمرحلة التعليم الثانوي - فني.pdf",
@@ -262,6 +394,16 @@
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
   },
   {
+   "title": "طلب التحاق طالب مصرى عائد من الخارج بأحد المدارس الرسمية",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D8%B5%D8%B1%D9%89%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%20%D8%A8%D8%A3%D8%AD%D8%AF%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+  },
+  {
    "title": "طلب التحاق طالب مصري عائد من الخارج لإحدى المدارس الرسمية.pdf",
    "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D8%B5%D8%B1%D9%8A%20%D8%B9%D8%A7%D8%A6%D8%AF%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%20%D9%84%D8%A5%D8%AD%D8%AF%D9%89%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9.pdf",
    "cat": "students",
@@ -270,6 +412,36 @@
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب التقدم لإختبار الإلتحاق بفصول ومدرسة المتفوقين بالثانوية العامة",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85%20%D9%84%D8%A5%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A5%D9%84%D8%AA%D8%AD%D8%A7%D9%82%20%D8%A8%D9%81%D8%B5%D9%88%D9%84%20%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D9%81%D9%88%D9%82%D9%8A%D9%86%20%D8%A8%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+  },
+  {
+   "title": "طلب الحاق طالب وافد من الخارج بالمدارس الرسمية.pdf",
+   "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/Attachments/8/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AD%D8%A7%D9%82%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%88%D8%A7%D9%81%D8%AF%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%20%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "monofeya.gov.eg",
+   "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+  },
+  {
+   "title": "طلب الحاق طالب وافد.pdf",
+   "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/Attachments/7/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AD%D8%A7%D9%82%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%88%D8%A7%D9%81%D8%AF.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "monofeya.gov.eg",
+   "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
   },
   {
    "title": "طلب الحصول على إعانة اجتماعية للطلبة من فائض التأمين ضد الحوادث.pdf",
@@ -292,6 +464,16 @@
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
   },
   {
+   "title": "طلب الحصول على بيان نجاح.pdf",
+   "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/Attachments/4/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%A8%D9%8A%D8%A7%D9%86%20%D9%86%D8%AC%D8%A7%D8%AD.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "monofeya.gov.eg",
+   "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+  },
+  {
    "title": "طلب المساهمة في نفقات العلاج وتركيب الأجهزة التعويضية.pdf",
    "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%87%D9%85%D8%A9%20%D9%81%D9%8A%20%D9%86%D9%81%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC%20%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B9%D9%88%D9%8A%D8%B6%D9%8A%D8%A9.pdf",
    "cat": "students",
@@ -312,6 +494,36 @@
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
   },
   {
+   "title": "طلب تحويل طالب من الاعدادى إلى المهني برغبة ولى الأمر.pdf",
+   "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/Attachments/5/%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%89%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%20%D8%A8%D8%B1%D8%BA%D8%A8%D8%A9%20%D9%88%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D9%85%D8%B1.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "monofeya.gov.eg",
+   "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+  },
+  {
+   "title": "طلب تحويل طالب من التعليم الأزهرى الى التعليم العام",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%89%20%D8%A7%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+  },
+  {
+   "title": "طلب تحويل طالب من التعليم الأزهرى للتعليم العام.pdf",
+   "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/Attachments/6/%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%89%20%D9%84%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "monofeya.gov.eg",
+   "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+  },
+  {
    "title": "طلب تحويل طالب من التعليم الأزهري إلى التعليم العام.pdf",
    "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85.pdf",
    "cat": "students",
@@ -330,6 +542,56 @@
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+  },
+  {
+   "title": "طلب تحويل طالب من المدارس الخاصة الى المدارس الرسمية",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%A7%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+  },
+  {
+   "title": "طلب تحويل من التعليم الأزهرى إلى التعليم العام.pdf",
+   "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/Attachments/13/%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%89%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "monofeya.gov.eg",
+   "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+  },
+  {
+   "title": "طلب تحويل من التعليم الاعدادى العام إلى التعليم المهني.pdf",
+   "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/Attachments/14/%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%89%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "monofeya.gov.eg",
+   "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+  },
+  {
+   "title": "طلب تغيير مسار طالب من الثانوى العام إلى الثانوي الفني",
+   "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/Attachments/12/%D8%B7%D9%84%D8%A8%20%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1%20%D9%85%D8%B3%D8%A7%D8%B1%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%89%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%20%D8%A7%D9%84%D9%81%D9%86%D9%8A.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "monofeya.gov.eg",
+   "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+  },
+  {
+   "title": "طلب وقف قيد طالب فى السنة الدراسية المقيد فيها",
+   "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D9%88%D9%82%D9%81%20%D9%82%D9%8A%D8%AF%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%81%D9%89%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D9%8A%D8%AF%20%D9%81%D9%8A%D9%87%D8%A7.pdf",
+   "cat": "students",
+   "catName": "طلاب وقيد وتحويلات",
+   "trust": "official",
+   "host": "benisuef.gov.eg",
+   "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
   },
   {
    "title": "إقرار اجتماعي",
