@@ -20,7 +20,9 @@ const SEEDS = [
   { url: 'https://moe.gov.eg/ar/models2025/', note: 'وزارة التربية والتعليم - النماذج الرسمية' },
   { url: 'https://assiut4tdc.freevar.com/Pages/Paper_forms.htm', note: 'نماذج ورقية - أسيوط' },
   { url: 'https://wiki.ma/2023/03/09/%d8%ac%d9%85%d9%8a%d8%b9-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%a7%d9%84%d8%b7%d9%84%d8%a8%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d8%b1%d8%a7%d8%b3%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1/', note: 'نماذج الطلبات والمراسلات الإدارية' },
-  { url: 'https://fymedu.online/FilesAndForms.php', note: 'مديرية التربية والتعليم بالفيوم - ملفات ونماذج' }
+  { url: 'https://fymedu.online/FilesAndForms.php', note: 'مديرية التربية والتعليم بالفيوم - ملفات ونماذج' },
+  { url: 'http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx', note: 'مديرية التربية والتعليم ببني سويف - نماذج الخدمات' },
+  { url: 'http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx', note: 'مديرية التربية والتعليم بالمنوفية - نماذج الخدمات' }
 ];
 
 const CATS = [
