@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T08:21:40.458Z",
+ "generatedAt": "2026-12-24T16:53:38.426Z",
  "sources": [
   {
    "id": "masrawy",
@@ -20,7 +20,7 @@
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
    "status": "ok",
-   "count": 25
+   "count": 1
   },
   {
    "id": "eltalim",
@@ -58,6 +58,51 @@
   }
  ],
  "items": [
+  {
+   "title": "\"التنظيم والإدارة\" يعلن عن مسابقة لتعيين معيدين بجامعة الأزهر",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/24/3098796/-%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D9%84%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D9%85%D8%B9%D9%8A%D8%AF%D9%8A%D9%86-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1#education-latestNews",
+   "date": "2026-12-24T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/11/23/2026_11_23_14_53_22_289.webp",
+   "excerpt": "الجهاز المركزي للتنظيم والإدارة جامعة الأزهر مسابقة لتعيين معيدين بجامعة الأزهر | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "تكليف الدكتور أحمد مجدي عدلي نائبًا لمدير مستشفيات المعهد القومي للأورام",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/24/3098736/%D8%AA%D9%83%D9%84%D9%8A%D9%81-%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D8%A3%D8%AD%D9%85%D8%AF-%D9%85%D8%AC%D8%AF%D9%8A-%D8%B9%D8%AF%D9%84%D9%8A-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7-%D9%84%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%85#education-latestNews",
+   "date": "2026-12-24T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/24/2026_12_24_14_59_32_863.webp",
+   "excerpt": "إدارة المعهد القومي للأورام تهنئ الدكتور أحمد مجدي بالقرار وتؤكد مواصلة تطوير منظومة الرعاية الصحية والبناء على إنجازات الراحل الدكتور عماد الدين عبد الله شاش | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "جامعة القاهرة الأهلية تبدأ إجراءات اختيار رئيسها وتناقش إنشاء مقر دائم",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/24/3098730/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D8%B1%D8%A6%D9%8A%D8%B3%D9%87%D8%A7-%D9%88%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D9%82%D8%B1-%D8%AF%D8%A7%D8%A6%D9%85#education-latestNews",
+   "date": "2026-12-24T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/24/2026_12_24_14_52_52_433.webp",
+   "excerpt": "عقد مجلس أمناء جامعة القاهرة الأهلية اجتماعه الأول لمناقشة اختيار رئيس الجامعة واستكمال المنشآت والمعامل وخطط التوسع الأكاديمي والاستدامة المالية | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "مصر والهند تبحثان تعزيز التعاون الأكاديمي وتبادل الطلاب خلال زيارة لجامعة",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/24/3098724/%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A-%D9%88%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%AE%D9%84%D8%A7%D9%84-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9#education-latestNews",
+   "date": "2026-12-24T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/24/2026_12_24_14_44_47_148.webp",
+   "excerpt": "رئيس مكتب العلاقات الثقافية والتعليمية بالسفارة المصرية في نيودلهي تزور جامعة أديتيا بولاية أندرا براديش وتبحث فرص التعاون الأكاديمي والشراكات مع الجامعات المصرية | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "وفاة الدكتور مجيد أمين أمين المجلس الأعلى للجامعات الأسبق",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/24/3098703/%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D9%85%D8%AC%D9%8A%D8%AF-%D8%A3%D9%85%D9%8A%D9%86-%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%82#education-latestNews",
+   "date": "2026-12-24T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/10/28/2026_10_28_15_49_4_924.webp",
+   "excerpt": "وفاة الدكتور مجيد أمين والذي شغل منصب أمين المجلس الأعلى للجامعات ورئيس لجنة قطاع طب الأسنان وعميد كلية طب الأسنان بجامعة القاهرة سابق ا | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
   {
    "title": "للمرة الأولى.. مؤتمر علاج الأورام بجامعة عين شمس يحصل على تأييد الجمعية",
    "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/24/3098520/%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%B9%D9%84%D8%A7%D8%AC-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%85-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D9%8A%D8%AD%D8%B5%D9%84-%D8%B9%D9%84%D9%89-%D8%AA%D8%A3%D9%8A%D9%8A%D8%AF-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9#education-latestNews",
@@ -122,51 +167,6 @@
    "sourceId": "masrawy"
   },
   {
-   "title": "موعد انطلاق البرنامج التدريبي للمرشحين لمنصب نائب رئيس جامعة",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/22/3097547/%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A-%D9%84%D9%84%D9%85%D8%B1%D8%B4%D8%AD%D9%8A%D9%86-%D9%84%D9%85%D9%86%D8%B5%D8%A8-%D9%86%D8%A7%D8%A6%D8%A8-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9#education-latestNews",
-   "date": "2026-12-22T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/3/2026_12_3_11_39_55_412.webp",
-   "excerpt": "أطلقت وزارة التعليم العالي برنامج ا تدريبي ا للمرشحين لشغل منصب نائب رئيس جامعة يستمر حتى 24 ديسمبر الجاري ويتضمن محاور القيادة الجامعية والتخطيط الاستراتيجي والتحول الرقمي ومكافحة | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "قنديل لمصراوي: رفع درجة الاستعداد بجامعة العاصمة وتجهيز العيادات الطبية",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/22/3097557/%D9%82%D9%86%D8%AF%D9%8A%D9%84-%D9%84%D9%85%D8%B5%D8%B1%D8%A7%D9%88%D9%8A-%D8%B1%D9%81%D8%B9-%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D9%88%D8%AA%D8%AC%D9%87%D9%8A%D8%B2-%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9#education-latestNews",
-   "date": "2026-12-22T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/7/30/2026_7_30_22_48_4_48.webp",
-   "excerpt": "رئيس جامعة العاصمة يكشف لمصراوي تفاصيل الاستعداد لامتحانات الفصل الدراسي الأول 2026 2027 مؤكد ا جاهزية اللجان والعيادات الطبية وتطبيق إجراءات السلامة والانضباط | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "نائب رئيس جامعة القاهرة لمصراوي: مواعيد محظور فيها عقد امتحانات الترم الأول",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/22/3097556/%D9%86%D8%A7%D8%A6%D8%A8-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D9%85%D8%B5%D8%B1%D8%A7%D9%88%D9%8A-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%AD%D8%B8%D9%88%D8%B1-%D9%81%D9%8A%D9%87%D8%A7-%D8%B9%D9%82%D8%AF-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84#education-latestNews",
-   "date": "2026-12-22T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2023/11/30/2023_11_30_20_9_50_23.webp",
-   "excerpt": "جامعة القاهرة توجه الكليات بتطبيق ضوابط مشددة خلال امتحانات الفصل الدراسي الأول تشمل منع الأجهزة الإلكترونية وزيادة أعداد المراقبين وسرعة إعلان النتائج | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "علاء يوسف: صناعة الوعي الرقمي ضرورة وطنية لمواجهة تحديات الذكاء الاصطناعي",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/21/3097421/%D8%B9%D9%84%D8%A7%D8%A1-%D9%8A%D9%88%D8%B3%D9%81-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%88%D8%B9%D9%8A-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A#education-latestNews",
-   "date": "2026-12-21T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/21/2026_12_21_20_25_32_549.webp",
-   "excerpt": "استضافت مدينة زويل السفير علاء يوسف رئيس الهيئة العامة للاستعلامات في لقاء مفتوح مع الطلاب لمناقشة دور العلم والتكنولوجيا في بناء الوعي وتأثير الذكاء الاصطناعي على مستقبل الشباب | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "جامعة القاهرة تحتفل بمرور 118 عامًا على تأسيسها",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/21/3097322/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D9%85%D8%B1%D9%88%D8%B1-118-%D8%B9%D8%A7%D9%85-%D8%A7-%D8%B9%D9%84%D9%89-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%D9%87%D8%A7#education-latestNews",
-   "date": "2026-12-21T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/13/2026_12_13_2_12_5_96.webp",
-   "excerpt": "تحتفل جامعة القاهرة اليوم الاثنين 21 ديسمبر 2026 بمرور 118 عام ا على تأسيسها باعتبارها واحدة من أعرق المؤسسات التعليمية والبحثية في مصر والمنطقة العربية والتي لعبت دور ا بارز ا في | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
    "title": "تحديث وفد قطاع المعاهد الأزهرية يتابع تطوير منظومة التوجيه الفني بكفر الشيخ",
    "url": "https://edu-news.org/ar/news/2026-12-23/%D9%88%D9%81%D8%AF-%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%A7%D9%84%D9%81%D9%86%D9%8A-%D8%A8/",
    "date": null,
@@ -188,8 +188,8 @@
    "title": "تحديث الرئيس عبد الفتاح السيسي يوجه بالعمل نحو إنهاء نظام الفترات المسائية بجميع المدارس الحكومية",
    "url": "https://edu-news.org/ar/news/2026-12-22/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D9%8A%D9%88%D8%AC%D9%87-%D8%A8%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%86%D8%AD%D9%88-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A7%D8%AA/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/ef28553ea8c03969ee935ee3c0a87effb09c711c-1486x640.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "أعلن وزير التربية والتعليم خطة زمنية لإنهاء الفترات المسائية تدريجياً بالمدارس حتى 2029، وذلك بالتزامن مع توجيهات رئاسية بالتوسع في مدارس المتفوقين.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -206,8 +206,8 @@
    "title": "تحديث تجارة عين شمس تعقد مؤتمرها الدولي الثاني حول الشراكة مع قطاع الأعمال",
    "url": "https://edu-news.org/ar/news/2026-12-22/%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D8%B9%D9%82%D8%AF-%D9%85%D8%A4%D8%AA%D9%85%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D9%82%D8%B7%D8%A7%D8%B9/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "تنظم كلية التجارة بجامعة عين شمس مؤتمرها الدولي الثاني تحت شعار نؤهل اليوم لنقود الغد لبحث آليات الشراكة مع قطاع الأعمال وتطوير التعليم التجاري.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -260,8 +260,8 @@
    "title": "تحديث الخميس المقبل آخر موعد لتسجيل رغبات المعلمين للعمل بالمحافظات الحدودية",
    "url": "https://edu-news.org/ar/news/2026-12-21/%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84-%D8%A2%D8%AE%D8%B1-%D9%85%D9%88%D8%B9%D8%AF-%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%B1%D8%BA%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A%D9%86-%D9%84%D9%84%D8%B9%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "حددت وزارة التربية والتعليم والتعليم الفني يوم الخميس القادم موعداً نهائياً لتلقي طلبات المعلمين الراغبين في العمل بالمحافظات الحدودية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -392,8 +392,8 @@
    "sourceId": "edu-news"
   },
   {
-   "title": "رفعت فياض يكتب : وزير شجاع ينتصر لأولياء الأمور بالمدارس الخاصة والدولية",
-   "url": "https://taleemalyoum.com/?p=60759",
+   "title": "مستشفى «500500» بجامعة القاهرة يحصد التقييم الذهبي للمستشفيات الخضراء واعتماد الهرم الأخضر",
+   "url": "https://taleemalyoum.com/%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-500500-%d8%a8%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d9%8a%d8%ad%d8%b5%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%8a%d9%8a/",
    "date": null,
    "image": null,
    "excerpt": "",
