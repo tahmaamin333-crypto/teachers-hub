@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-25T12:02:31.607Z",
+ "generatedAt": "2026-12-25T18:43:24.347Z",
  "note": "مذكرات وملخصات ومراجعات للطلبة. كل مذكرة بتفتح على صفحتها عند المصدر الأصلي، والموقع مش بيستضيف نسخة منها.",
- "total": 358,
+ "total": 359,
  "byStage": {
   "ابتدائي": {
    "total": 179,
@@ -15,18 +15,18 @@
    }
   },
   "إعدادي": {
-   "total": 102,
+   "total": 104,
    "grades": {
     "1": 30,
-    "2": 32,
+    "2": 34,
     "3": 40
    }
   },
   "ثانوي": {
-   "total": 69,
+   "total": 68,
    "grades": {
     "1": 21,
-    "2": 29,
+    "2": 28,
     "3": 17,
     "?": 2
    }
@@ -65,7 +65,7 @@
    "url": "https://mozkrat.com/grade/secondary-2",
    "note": "مذكرات - صفحة صف",
    "status": "ok",
-   "found": 19
+   "found": 18
   },
   {
    "url": "https://mozakira.com/",
@@ -76,8 +76,8 @@
   {
    "url": "https://www.zakrooly.com/",
    "note": "ذاكرولي",
-   "status": "ok",
-   "found": 6
+   "status": "unreachable",
+   "found": 0
   },
   {
    "url": "https://www.ktateeb.com/",
@@ -623,27 +623,31 @@
   },
   {
    "title": "مراجعة التقييمات النهائية في اللغة العربية بالاجابات للصف الثاني الابتدائى الترم الاول 2027 pdf اعداد الاستاذ/رضا نصار",
-   "url": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%B1%D8%B6%D8%A7-%D9%86%D8%B5%D8%A7%D8%B1",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1104",
+   "kind": "pdf",
    "stage": "ابتدائي",
    "grade": 2,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/primary-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%B1%D8%B6%D8%A7-%D9%86%D8%B5%D8%A7%D8%B1",
+   "direct": true
   },
   {
    "title": "مراجعة بت باى بت Bit by Bit النهائية في اللغة الانجليزية بالاجابات للصف الثاني الابتدائى الترم الاول 2027 pdf",
-   "url": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A8%D8%AA-%D8%A8%D8%A7%D9%89-%D8%A8%D8%AA-bit-by-bit-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1179",
+   "kind": "pdf",
    "stage": "ابتدائي",
    "grade": 2,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/primary-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A8%D8%AA-%D8%A8%D8%A7%D9%89-%D8%A8%D8%AA-bit-by-bit-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
   },
   {
    "title": "مراجعة سندباد النهائية في الرياضيات بالاجابات للصف الثاني الابتدائى الترم الاول 2027 pdf",
@@ -799,27 +803,31 @@
   },
   {
    "title": "نماذج امتحانات قطر الندى في التربية الدينية بالاجابات للصف الثاني الابتدائي الترم الاول 2027 pdf",
-   "url": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%82%D8%B7%D8%B1-%D8%A7%D9%84%D9%86%D8%AF%D9%89-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1162",
+   "kind": "pdf",
    "stage": "ابتدائي",
    "grade": 2,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/primary-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%82%D8%B7%D8%B1-%D8%A7%D9%84%D9%86%D8%AF%D9%89-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
   },
   {
    "title": "نموذج امتحان استرشادي في الرياضيات للصف الثاني الابتدائي الترم الاول 2027 pdf اعداد توجيه دمياط",
-   "url": "https://mozkrat.com/file/%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1176",
+   "kind": "pdf",
    "stage": "ابتدائي",
    "grade": 2,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/primary-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7",
+   "direct": true
   },
   {
    "title": "مراجعة نصف العام عربي ثالثة ابتدائي ترم أول بالإجابات: التنوين والمثنى والجمع وأسماء الإشارة",
@@ -1741,15 +1749,17 @@
   },
   {
    "title": "10 نماذج امتحانات استرشادية لغة عربية بالاجابات للصف الخامس الابتدائى الترم الاول 2027 pdf اعداد الاستاذ/رضا نصار",
-   "url": "https://mozkrat.com/file/10-%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%B1%D8%B6%D8%A7-%D9%86%D8%B5%D8%A7%D8%B1",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1102",
+   "kind": "pdf",
    "stage": "ابتدائي",
    "grade": 5,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/primary-5",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/10-%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%B1%D8%B6%D8%A7-%D9%86%D8%B5%D8%A7%D8%B1",
+   "direct": true
   },
   {
    "title": "إعداد األستاذ جمعة قرني لبيب لغة عربية صف خامس ترم أول",
@@ -1821,15 +1831,17 @@
   },
   {
    "title": "مذكرة البروفيسور مراجعة نهائية فى الدراسات الاجتماعية بالاجابات للصف الخامس الابتدائي الترم الاول 2027 pdf اعداد الاستاذ/احمد فتحي المراكبي",
-   "url": "https://mozkrat.com/file/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%81%D9%8A%D8%B3%D9%88%D8%B1-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7%D8%AD%D9%85%D8%AF-%D9%81%D8%AA%D8%AD%D9%8A-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%83%D8%A8%D9%8A",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1173",
+   "kind": "pdf",
    "stage": "ابتدائي",
    "grade": 5,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/primary-5",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%81%D9%8A%D8%B3%D9%88%D8%B1-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7%D8%AD%D9%85%D8%AF-%D9%81%D8%AA%D8%AD%D9%8A-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%83%D8%A8%D9%8A",
+   "direct": true
   },
   {
    "title": "مذكرة انجليزي خامسة ابتدائي ترم اول 2026 مستر عبد الباري علي | PDF",
@@ -1919,15 +1931,17 @@
   },
   {
    "title": "مراجعة بت باى بت Bit by Bit النهائية في اللغة الانجليزية بالاجابات للصف الخامس الابتدائى الترم الاول 2027 pdf",
-   "url": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A8%D8%AA-%D8%A8%D8%A7%D9%89-%D8%A8%D8%AA-bit-by-bit-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1160",
+   "kind": "pdf",
    "stage": "ابتدائي",
    "grade": 5,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/primary-5",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A8%D8%AA-%D8%A8%D8%A7%D9%89-%D8%A8%D8%AA-bit-by-bit-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
   },
   {
    "title": "مراجعة سندباد النهائية في الرياضيات بالاجابات للصف الخامس الابتدائى الترم الاول 2027 pdf",
@@ -2001,15 +2015,17 @@
   },
   {
    "title": "مراجعة نصف العام في اللغة العربية بالاجابات للصف الخامس الابتدائى الترم الاول 2027 pdf اعداد الاستاذ/سمير الغريب",
-   "url": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%B3%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D8%BA%D8%B1%D9%8A%D8%A8",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1174",
+   "kind": "pdf",
    "stage": "ابتدائي",
    "grade": 5,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/primary-5",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%B3%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D8%BA%D8%B1%D9%8A%D8%A8",
+   "direct": true
   },
   {
    "title": "نماذج امتحانات الاضواء في الماث Math بالاجابات للصف الخامس الابتدائى لغات الترم الاول 2027 pdf",
@@ -2069,39 +2085,45 @@
   },
   {
    "title": "نماذج امتحانات قطر الندى في التربية الدينية بالاجابات للصف الخامس الابتدائي الترم الاول 2027 pdf",
-   "url": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%82%D8%B7%D8%B1-%D8%A7%D9%84%D9%86%D8%AF%D9%89-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1163",
+   "kind": "pdf",
    "stage": "ابتدائي",
    "grade": 5,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/primary-5",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%82%D8%B7%D8%B1-%D8%A7%D9%84%D9%86%D8%AF%D9%89-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
   },
   {
    "title": "نماذج امتحانات قطر الندى في تكنولوجيا المعلومات بالاجابات للصف الخامس الابتدائي الترم الاول 2027 pdf",
-   "url": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%82%D8%B7%D8%B1-%D8%A7%D9%84%D9%86%D8%AF%D9%89-%D9%81%D9%8A-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1169",
+   "kind": "pdf",
    "stage": "ابتدائي",
    "grade": 5,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/primary-5",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%82%D8%B7%D8%B1-%D8%A7%D9%84%D9%86%D8%AF%D9%89-%D9%81%D9%8A-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
   },
   {
    "title": "نماذج امتحانات كتاب الامتحان في اللغة العربية بالاجابات للصف الخامس الابتدائى الترم الاول 2027 pdf",
-   "url": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1148",
+   "kind": "pdf",
    "stage": "ابتدائي",
    "grade": 5,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/primary-5",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
   },
   {
    "title": "مراجعة نهائية إنجليزي خامسة ابتدائي ترم أول 2027: اختبارات نموذجية على الوحدتين بأسئلة إدارات",
@@ -2440,6 +2462,18 @@
    "trust": "verified"
   },
   {
+   "title": "ملحق كتاب الاضواء لغة عربية الصف السادس الابتدائي الترم الاول 2027 PDF - موقع الطالب المعا",
+   "url": "https://www.talepmoaser.com/%D9%85%D9%84%D8%AD%D9%82-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A7%D8%B6%D9%88%D8%A7%D8%A1-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF/",
+   "kind": "page",
+   "stage": "ابتدائي",
+   "grade": 6,
+   "term": 1,
+   "host": "talepmoaser.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "talepmoaser.com",
+   "trust": "verified"
+  },
+  {
    "title": "نماذج امتحانات الاضواء في الماث Math بالاجابات للصف السادس الابتدائى لغات الترم الاول 2027 pdf",
    "url": "https://mozkrat.com/dl.php?id=1048",
    "kind": "pdf",
@@ -2646,6 +2680,20 @@
    "trust": "verified"
   },
   {
+   "title": "تحميل إجابة تقييمات الوحدة الأولى لغة عربية الصف الأول الإعدادي الترم الأول المنهج الجديد PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1IgFvKApfjF73Q1o5BtYesFXydG13_hpu",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 1,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit1-assessments-arabic-prep1-term1.html",
+   "direct": true
+  },
+  {
    "title": "تحميل كتاب التقييمات دراسات اجتماعية الصف الأول الإعدادي الترم الأول 2027 PDF",
    "url": "https://mozkrat.com/dl.php?id=886",
    "kind": "pdf",
@@ -2730,6 +2778,54 @@
    "direct": true
   },
   {
+   "title": "مذكرة انجليزي اولى اعدادي ترم اول 2026 مستر عبد الباري علي | PDF",
+   "url": "https://www.scribd.com/document/1051144584/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D8%A7%D9%88%D9%84%D9%89-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A7%D9%88%D9%84-2026-%D9%85%D8%B3%D8%AA%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A-%D8%B9%D9%84%D9%8A",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 1,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
+   "title": "مذكرة كاملة لغة عربية الأول الإعدادي-2 | PDF",
+   "url": "https://www.scribd.com/document/959225908/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-2",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 1,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
+   "title": "مذكرة لغة عربية أول إعدادي ٢٠٢٧ | PDF",
+   "url": "https://www.scribd.com/document/1077653388/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%94%D9%88%D9%84-%D8%A7%D9%95%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D9%A2%D9%A0%D9%A2%D9%A7",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 1,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
+   "title": "مذكرة مراجعة نهائية رياضيات اولى اعدادي ترم اول شاملة | PDF",
+   "url": "https://www.scribd.com/document/1061536244/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%88%D9%84%D9%89-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A7%D9%88%D9%84-%D8%B4%D8%A7%D9%85%D9%84%D8%A9",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 1,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
    "title": "مراجعة المتميز النهائية في الرياضيات للصف الاول الاعدادى الترم الاول 2027 pdf اعداد الاستاذ/اسلام شاكر",
    "url": "https://mozkrat.com/dl.php?id=1101",
    "kind": "pdf",
@@ -2742,6 +2838,18 @@
    "trust": "unofficial",
    "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%85%D9%8A%D8%B2-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7%D8%B3%D9%84%D8%A7%D9%85-%D8%B4%D8%A7%D9%83%D8%B1",
    "direct": true
+  },
+  {
+   "title": "مراجعة وحدات علوم اولى اعدادي ترم اول 2026 مستر محمد عطية | PDF",
+   "url": "https://www.scribd.com/document/971092615/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%88%D9%84%D9%89-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A7%D9%88%D9%84-2026-%D9%85%D8%B3%D8%AA%D8%B1-%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D8%B7%D9%8A%D8%A9-1",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 1,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
   },
   {
    "title": "نماذج امتحانات الاضواء مراجعة نهائية في الرياضيات بالاجابات للصف الاول الاعدادي الازهري الترم الاول 2027 pdf",
@@ -2868,6 +2976,20 @@
    "direct": true
   },
   {
+   "title": "عرض وتحميل المذكرة",
+   "url": "https://mozkrat.com/dl.php?id=920",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 2,
+   "term": 0,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/prep-2",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7%D8%B3%D9%84%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D8%A9",
+   "direct": true
+  },
+  {
    "title": "مراجعة نهائية إنجليزي تانية إعدادي ترم أول 2027: مفردات الوحدة الأولى عن العالم الرقمي والتواصل",
    "url": "https://mozkrat.com/dl.php?id=933",
    "kind": "pdf",
@@ -2939,15 +3061,17 @@
   },
   {
    "title": "50 قطعة نحو بالاجابات للصف الثاني الاعدادي الترم الاول 2027 pdf اعداد الاستاذ/فرج خشب",
-   "url": "https://mozkrat.com/file/50-%D9%82%D8%B7%D8%B9%D8%A9-%D9%86%D8%AD%D9%88-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%81%D8%B1%D8%AC-%D8%AE%D8%B4%D8%A8",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1042",
+   "kind": "pdf",
    "stage": "إعدادي",
    "grade": 2,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/prep-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/50-%D9%82%D8%B7%D8%B9%D8%A9-%D9%86%D8%AD%D9%88-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%81%D8%B1%D8%AC-%D8%AE%D8%B4%D8%A8",
+   "direct": true
   },
   {
    "title": "اإلعدادي يي عر – ترم أول – لبيب يب الصف الثاب إعداد األستاذ جمعة قرب 01156105040",
@@ -2976,7 +3100,7 @@
    "direct": true
   },
   {
-   "title": "المراجعة النهائية في التربية الدينية بالاجابات للصف الثاني الاعدادي الترم الاول 2027 pdf اعداد الاستاذ/محمد عبدالمنعم",
+   "title": "المراجعة النهائية فى التربية الدينية بالاجابات للصف الثاني الاعدادي الترم الاول 2027 pdf اعداد الاستاذ/احمد فرج",
    "url": "https://mozkrat.com/dl.php?id=1027",
    "kind": "pdf",
    "stage": "إعدادي",
@@ -3032,6 +3156,70 @@
    "direct": true
   },
   {
+   "title": "بلاغة الصف الثاني الإعدادي ترم أول 2026 2027 | PDF",
+   "url": "https://www.scribd.com/document/1058059723/%D8%A8%D9%84%D8%A7%D8%BA%D8%A9-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A3%D9%88%D9%84-2026-2027",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 2,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
+   "title": "بنك أسئلة دراسات تانية إعدادي أكتوبر مستر برين | ملازمي",
+   "url": "https://malazemy.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%85%D8%B3%D8%AA%D8%B1-%D8%A8%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%AA%D8%A7%D9%86%D9%8A%D8%A9-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A3%D9%88%D9%84-212",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 2,
+   "term": 1,
+   "host": "malazemy.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "malazemy.com",
+   "trust": "verified"
+  },
+  {
+   "title": "تحميل أقوي مذكرة عربي للصف الثاني الإعدادي الترم الأول 2026-2027 رابط تحميل مباشر - موقع م",
+   "url": "https://drive.google.com/uc?export=download&id=1BDHooJsINrMOw0BJyyzEw4OOQZX31VuM",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 2,
+   "term": 1,
+   "host": "mozakira.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "mozakira.com",
+   "trust": "verified",
+   "pageUrl": "https://mozakira.com/prep-2-term-1-arabic-note/",
+   "direct": true
+  },
+  {
+   "title": "تحميل بنك أسئلة الوحدة الأولى لغة عربية الصف الثاني الإعدادي الترم الأول PDF بالإجابات",
+   "url": "https://drive.google.com/uc?export=download&id=1ripJSoUG38PJuhMnjXdXz3lEXJ3o4oa4",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 2,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/arabic-unit1-questions-bank-prep2-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تقييمات الصف الثاني الاعدادي ترم أول 2027 | PDF | English Language | Teachers",
+   "url": "https://www.scribd.com/document/1064927111/%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A3%D9%88%D9%84-2027",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 2,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
    "title": "مذكرة المتفوق مراجعة نهائية في اللغة الانجليزية بالاجابات للصف الثاني الاعدادي الترم الاول 2027 pdf اعداد مستر/كريم الحسيني",
    "url": "https://mozkrat.com/dl.php?id=989",
    "kind": "pdf",
@@ -3061,15 +3249,17 @@
   },
   {
    "title": "مراجعة بت باى بت Bit by Bit النهائية في اللغة الانجليزية بالاجابات للصف الثاني الاعدادي الترم الاول 2027 pdf",
-   "url": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A8%D8%AA-%D8%A8%D8%A7%D9%89-%D8%A8%D8%AA-bit-by-bit-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1159",
+   "kind": "pdf",
    "stage": "إعدادي",
    "grade": 2,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/prep-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A8%D8%AA-%D8%A8%D8%A7%D9%89-%D8%A8%D8%AA-bit-by-bit-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
   },
   {
    "title": "مراجعة مستر برين في اللغة العربية بالإجابات اختبار نوفمبر للصف الثاني الاعدادي الترم الاول 2027 pdf",
@@ -3156,6 +3346,20 @@
    "direct": true
   },
   {
+   "title": "نماذج امتحانات قطر الندى في تكنولوجيا المعلومات بالاجابات للصف الثاني الاعدادى الترم الاول 2027 pdf",
+   "url": "https://mozkrat.com/dl.php?id=1182",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 2,
+   "term": 1,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/prep-2",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%82%D8%B7%D8%B1-%D8%A7%D9%84%D9%86%D8%AF%D9%89-%D9%81%D9%8A-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
+  },
+  {
    "title": "نماذج امتحانات كتاب الامتحان في اللغة العربية بالاجابات للصف الثاني الاعدادى الترم الاول 2027 pdf",
    "url": "https://mozkrat.com/dl.php?id=1075",
    "kind": "pdf",
@@ -3171,15 +3375,29 @@
   },
   {
    "title": "نماذج امتحانات نصف العام من كتاب الاضواء في الرياضيات بالاجابات للصف الثاني الاعدادى الترم الاول 2027 pdf",
-   "url": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%85%D9%86-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A7%D8%B6%D9%88%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=1156",
+   "kind": "pdf",
    "stage": "إعدادي",
    "grade": 2,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/prep-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%85%D9%86-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A7%D8%B6%D9%88%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
+  },
+  {
+   "title": "نماذج رياضيات تانية إعدادي شهر أكتوبر محلولة | ملازمي",
+   "url": "https://malazemy.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%83%D9%85%D9%8A%D8%A9-%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D8%A8%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D8%A9-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-251",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 2,
+   "term": 1,
+   "host": "malazemy.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "malazemy.com",
+   "trust": "verified"
   },
   {
    "title": "أهم أسئلة الجرامر إنجليزي تالتة إعدادي بالإجابات: إعادة صياغة من امتحانات المحافظات السابقة",
@@ -3280,6 +3498,42 @@
    "direct": true
   },
   {
+   "title": "Prep 3 First Term 2027 Grammar مذكرة جرامر الترم الأول كاملة مستر حماده حشيشhhh بدون علامة",
+   "url": "https://www.scribd.com/document/1064042652/Prep-3-First-Term-2027-Grammar-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AC%D8%B1%D8%A7%D9%85%D8%B1-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%85%D8%B3%D8%AA%D8%B1-%D8%AD%D9%85%D8%A7%D8%AF%D9%87-%D8%AD%D8%B4%D9%8A%D8%B4hhh-%D8%A8%D8%AF%D9%88%D9%86-%D8%B9%D9%84%D8%A7%D9%85%D8%A9-%D9%85%D8%A7%D8%A6%D9%8A%D8%A9",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
+   "title": "أقوى مذكرة رياضيات للصف الثالث الاعدادي الترم الاول 2026-2027 PDF | المدرس بوك",
+   "url": "https://www.modrsbook.com/preparatory-3/term-1/alryadyat/aqw-mdhkr-at-rydyt-llsf-lthlth-lddy-ltrm-lwl-2026-2027",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "modrsbook.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "modrsbook.com",
+   "trust": "verified"
+  },
+  {
+   "title": "أهم الأسئلة المقالية دراسات تالتة إعدادي الوحدة الأولى | ملازمي",
+   "url": "https://malazemy.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A%D8%A9-288",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "malazemy.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "malazemy.com",
+   "trust": "verified"
+  },
+  {
    "title": "الامتحان الشامل الاول فى اللغة العربية بالاجابات للصف الثالث الاعدادى الترم الاول 2027 pdf اعداد الاستاذ/ابراهيم الجابري",
    "url": "https://mozkrat.com/dl.php?id=1003",
    "kind": "pdf",
@@ -3292,6 +3546,30 @@
    "trust": "unofficial",
    "pageUrl": "https://mozkrat.com/file/%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D9%81%D9%89-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D9%84%D8%AC%D8%A7%D8%A8%D8%B1%D9%8A",
    "direct": true
+  },
+  {
+   "title": "المذكرة الشاملة في اللغة العربية بالاجابات للصف الثالث الاعدادي الترم الاول 2026-2027 pdf",
+   "url": "https://www.modrsbook.com/preparatory-3/term-1/arabic/lmdhkr-at-lshml-at-fy-llg-at-lrby-at-bljbt-llsf-lthlth-lddy-ltrm-lwl-2026-2027-pdf-dd-lmns-at-ltlymy-at",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "modrsbook.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "modrsbook.com",
+   "trust": "verified"
+  },
+  {
+   "title": "المراجعة النهائية في اللغة الانجليزية بالاجابات للصف الثالث الاعدادي الترم الاول 2026-2027",
+   "url": "https://www.modrsbook.com/preparatory-3/term-1/english/lmrj-at-lnhyy-at-fy-llg-at-lnjlyzy-at-bljbt-llsf-lthlth-lddy-ltrm-lwl-2026-2027-pdf-dd-mstrhmd-hfz",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "modrsbook.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "modrsbook.com",
+   "trust": "verified"
   },
   {
    "title": "المراجعة النهائية في اللغة الانجليزية للصف الثالث الاعدادي الترم الاول 2027 pdf اعداد مستر/محرم علي",
@@ -3336,6 +3614,166 @@
    "direct": true
   },
   {
+   "title": "بعد الانتهاء من شرح قناة مدرستنا اليوم.. PDF 2026-2027 - الصف الثالث الإعدادي - الترم الأو",
+   "url": "https://www.modrsbook.com/preparatory-3/term-1/arabic/bd-lnth-mn-shrh-qn-at-mdrstn-lywm-pdf-2026-2027-6",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "modrsbook.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "modrsbook.com",
+   "trust": "verified"
+  },
+  {
+   "title": "تحميل 35 قطعة نحو متوقعة بالإجابات الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1JLip89ZGa2N4ia9XlipQxH51FI3pVK08",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/35-expected-nahw-passages-answers-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تحميل أهم 100 سؤال في المشتقات لغة عربية الصف الثالث الإعدادي الترم الأول نظام جديد PDF بالإجابات",
+   "url": "https://drive.google.com/uc?export=download&id=1WYUwOZJpj-0zuuBc1uhK9XXpWElhxfyH",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/100-questions-moshtaqat-arabic-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تحميل إجابات كل قطع النحو الواردة في كتاب التقييمات الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1H-AZzC7wo96-QDnI2KNEcPBOYn0pk8Tk",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/answers-all-nahw-passages-assessments-book-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تحميل إجابة تقييمات الوحدة الأولى والثانية علوم الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1lDG7C__3hU4CYkMRrRFAxpK240oChOMQ",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit1-unit2-assessments-science-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تحميل إجابة تقييمات الوحدة الأولى والثانية والثالثة دراسات اجتماعية الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1W_9JAMpGa-A03wZG85VJQQwd0Y1s82ie",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit1-unit2-unit3-assessments-social-studies-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تحميل إجابة تقييمات الوحدة الثانية لغة عربية الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1tdAVZ6OfdHNWGZcywXz3mV2pqgMq5BHb",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit2-assessments-arabic-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تحميل إجابة كتاب تقييمات اللغة الإنجليزية الصف الثالث الإعدادي الترم الأول PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1ZZC2P2I_7e5kKvrydHoNGLesY1m1V2MR",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/answers-english-assessments-book-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "حل تقييمات Math تالتة إعدادي لغات ترم أول PDF | ملازمي",
+   "url": "https://malazemy.com/file/%D8%AD%D9%84-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%81%D9%8A%D8%A9-%D9%85%D8%A7%D8%AB-math-%D8%AA%D8%A7%D9%84%D8%AA%D8%A9-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-79",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "malazemy.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "malazemy.com",
+   "trust": "verified"
+  },
+  {
+   "title": "علوم ثالثة اعدادى ٢٠٢٧ ترم اول | PDF",
+   "url": "https://www.scribd.com/document/1066007718/%D8%B9%D9%84%D9%88%D9%85-%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%89-%D9%A2%D9%A0%D9%A2%D9%A7-%D8%AA%D8%B1%D9%85-%D8%A7%D9%88%D9%84",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
+   "title": "كتاب تقييمات علوم تالتة إعدادي ترم أول PDF | ملازمي",
+   "url": "https://malazemy.com/file/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9-%D9%84%D9%85%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-86",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "malazemy.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "malazemy.com",
+   "trust": "verified"
+  },
+  {
+   "title": "مذكرة علوم 3 اعدادي ترم اول مستر حاتم اسامة.pdf - Google Drive",
+   "url": "https://drive.google.com/uc?export=download&id=10ZvhrvhUGQxWF-ES4cLhGzSkWwx1JwW2",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "drive.google.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "drive.google.com",
+   "trust": "verified",
+   "pageUrl": "https://drive.google.com/file/d/10ZvhrvhUGQxWF-ES4cLhGzSkWwx1JwW2/view",
+   "direct": true
+  },
+  {
    "title": "مراجعة كتاب الوزارة في تكنولوجيا المعلومات للصف الثالث الاعدادى الترم الاول 2027 pdf اعداد الاستاذة/اميرة حسن",
    "url": "https://mozkrat.com/dl.php?id=972",
    "kind": "pdf",
@@ -3362,6 +3800,18 @@
    "trust": "unofficial",
    "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%85%D8%B3%D8%AA%D8%B1-%D8%A8%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
    "direct": true
+  },
+  {
+   "title": "مسرح العلوم",
+   "url": "https://aloostaz.com/download/7074",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "aloostaz.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "aloostaz.com",
+   "trust": "verified"
   },
   {
    "title": "نماذج الوزارة الاسترشادية من الاول الى الخامس في التربية الدينية بالاجابات للصف الثالث الاعدادى الترم الاول 2027 pdf اعداد الاستاذ/محمد سيد",
@@ -3638,400 +4088,6 @@
    "trust": "unofficial"
   },
   {
-   "title": "ملحق كتاب الاضواء لغة عربية الصف السادس الابتدائي الترم الاول 2027 PDF - موقع الطالب المعا",
-   "url": "https://www.talepmoaser.com/%D9%85%D9%84%D8%AD%D9%82-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A7%D8%B6%D9%88%D8%A7%D8%A1-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF/",
-   "kind": "page",
-   "stage": "ابتدائي",
-   "grade": 6,
-   "term": 1,
-   "host": "talepmoaser.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "talepmoaser.com",
-   "trust": "verified"
-  },
-  {
-   "title": "تحميل إجابة تقييمات الوحدة الأولى لغة عربية الصف الأول الإعدادي الترم الأول المنهج الجديد PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1IgFvKApfjF73Q1o5BtYesFXydG13_hpu",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 1,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit1-assessments-arabic-prep1-term1.html",
-   "direct": true
-  },
-  {
-   "title": "مذكرة انجليزي اولى اعدادي ترم اول 2026 مستر عبد الباري علي | PDF",
-   "url": "https://www.scribd.com/document/1051144584/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D8%A7%D9%88%D9%84%D9%89-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A7%D9%88%D9%84-2026-%D9%85%D8%B3%D8%AA%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A-%D8%B9%D9%84%D9%8A",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 1,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
-  },
-  {
-   "title": "مذكرة كاملة لغة عربية الأول الإعدادي-2 | PDF",
-   "url": "https://www.scribd.com/document/959225908/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-2",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 1,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
-  },
-  {
-   "title": "مذكرة لغة عربية أول إعدادي ٢٠٢٧ | PDF",
-   "url": "https://www.scribd.com/document/1077653388/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%94%D9%88%D9%84-%D8%A7%D9%95%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D9%A2%D9%A0%D9%A2%D9%A7",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 1,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
-  },
-  {
-   "title": "مذكرة مراجعة نهائية رياضيات اولى اعدادي ترم اول شاملة | PDF",
-   "url": "https://www.scribd.com/document/1061536244/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%88%D9%84%D9%89-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A7%D9%88%D9%84-%D8%B4%D8%A7%D9%85%D9%84%D8%A9",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 1,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
-  },
-  {
-   "title": "مراجعة وحدات علوم اولى اعدادي ترم اول 2026 مستر محمد عطية | PDF",
-   "url": "https://www.scribd.com/document/971092615/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%88%D9%84%D9%89-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A7%D9%88%D9%84-2026-%D9%85%D8%B3%D8%AA%D8%B1-%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D8%B7%D9%8A%D8%A9-1",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 1,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
-  },
-  {
-   "title": "بلاغة الصف الثاني الإعدادي ترم أول 2026 2027 | PDF",
-   "url": "https://www.scribd.com/document/1058059723/%D8%A8%D9%84%D8%A7%D8%BA%D8%A9-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A3%D9%88%D9%84-2026-2027",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 2,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
-  },
-  {
-   "title": "بنك أسئلة دراسات تانية إعدادي أكتوبر مستر برين | ملازمي",
-   "url": "https://malazemy.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%85%D8%B3%D8%AA%D8%B1-%D8%A8%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%AA%D8%A7%D9%86%D9%8A%D8%A9-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A3%D9%88%D9%84-212",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 2,
-   "term": 1,
-   "host": "malazemy.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "malazemy.com",
-   "trust": "verified"
-  },
-  {
-   "title": "تحميل أقوي مذكرة عربي للصف الثاني الإعدادي الترم الأول 2026-2027 رابط تحميل مباشر - موقع م",
-   "url": "https://drive.google.com/uc?export=download&id=1BDHooJsINrMOw0BJyyzEw4OOQZX31VuM",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 2,
-   "term": 1,
-   "host": "mozakira.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "mozakira.com",
-   "trust": "verified",
-   "pageUrl": "https://mozakira.com/prep-2-term-1-arabic-note/",
-   "direct": true
-  },
-  {
-   "title": "تحميل بنك أسئلة الوحدة الأولى لغة عربية الصف الثاني الإعدادي الترم الأول PDF بالإجابات",
-   "url": "https://drive.google.com/uc?export=download&id=1ripJSoUG38PJuhMnjXdXz3lEXJ3o4oa4",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 2,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/arabic-unit1-questions-bank-prep2-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تقييمات الصف الثاني الاعدادي ترم أول 2027 | PDF | English Language | Teachers",
-   "url": "https://www.scribd.com/document/1064927111/%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-%D8%A3%D9%88%D9%84-2027",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 2,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
-  },
-  {
-   "title": "نماذج رياضيات تانية إعدادي شهر أكتوبر محلولة | ملازمي",
-   "url": "https://malazemy.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%83%D9%85%D9%8A%D8%A9-%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D8%A8%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D8%A9-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-251",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 2,
-   "term": 1,
-   "host": "malazemy.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "malazemy.com",
-   "trust": "verified"
-  },
-  {
-   "title": "Prep 3 First Term 2027 Grammar مذكرة جرامر الترم الأول كاملة مستر حماده حشيشhhh بدون علامة",
-   "url": "https://www.scribd.com/document/1064042652/Prep-3-First-Term-2027-Grammar-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AC%D8%B1%D8%A7%D9%85%D8%B1-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%85%D8%B3%D8%AA%D8%B1-%D8%AD%D9%85%D8%A7%D8%AF%D9%87-%D8%AD%D8%B4%D9%8A%D8%B4hhh-%D8%A8%D8%AF%D9%88%D9%86-%D8%B9%D9%84%D8%A7%D9%85%D8%A9-%D9%85%D8%A7%D8%A6%D9%8A%D8%A9",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
-  },
-  {
-   "title": "أقوى مذكرة رياضيات للصف الثالث الاعدادي الترم الاول 2026-2027 PDF | المدرس بوك",
-   "url": "https://www.modrsbook.com/preparatory-3/term-1/alryadyat/aqw-mdhkr-at-rydyt-llsf-lthlth-lddy-ltrm-lwl-2026-2027",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "modrsbook.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "modrsbook.com",
-   "trust": "verified"
-  },
-  {
-   "title": "أهم الأسئلة المقالية دراسات تالتة إعدادي الوحدة الأولى | ملازمي",
-   "url": "https://malazemy.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A%D8%A9-288",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "malazemy.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "malazemy.com",
-   "trust": "verified"
-  },
-  {
-   "title": "المذكرة الشاملة في اللغة العربية بالاجابات للصف الثالث الاعدادي الترم الاول 2026-2027 pdf",
-   "url": "https://www.modrsbook.com/preparatory-3/term-1/arabic/lmdhkr-at-lshml-at-fy-llg-at-lrby-at-bljbt-llsf-lthlth-lddy-ltrm-lwl-2026-2027-pdf-dd-lmns-at-ltlymy-at",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "modrsbook.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "modrsbook.com",
-   "trust": "verified"
-  },
-  {
-   "title": "المراجعة النهائية في اللغة الانجليزية بالاجابات للصف الثالث الاعدادي الترم الاول 2026-2027",
-   "url": "https://www.modrsbook.com/preparatory-3/term-1/english/lmrj-at-lnhyy-at-fy-llg-at-lnjlyzy-at-bljbt-llsf-lthlth-lddy-ltrm-lwl-2026-2027-pdf-dd-mstrhmd-hfz",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "modrsbook.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "modrsbook.com",
-   "trust": "verified"
-  },
-  {
-   "title": "بعد الانتهاء من شرح قناة مدرستنا اليوم.. PDF 2026-2027 - الصف الثالث الإعدادي - الترم الأو",
-   "url": "https://www.modrsbook.com/preparatory-3/term-1/arabic/bd-lnth-mn-shrh-qn-at-mdrstn-lywm-pdf-2026-2027-6",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "modrsbook.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "modrsbook.com",
-   "trust": "verified"
-  },
-  {
-   "title": "تحميل 35 قطعة نحو متوقعة بالإجابات الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1JLip89ZGa2N4ia9XlipQxH51FI3pVK08",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/35-expected-nahw-passages-answers-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تحميل أهم 100 سؤال في المشتقات لغة عربية الصف الثالث الإعدادي الترم الأول نظام جديد PDF بالإجابات",
-   "url": "https://drive.google.com/uc?export=download&id=1WYUwOZJpj-0zuuBc1uhK9XXpWElhxfyH",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/100-questions-moshtaqat-arabic-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تحميل إجابات كل قطع النحو الواردة في كتاب التقييمات الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1H-AZzC7wo96-QDnI2KNEcPBOYn0pk8Tk",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/answers-all-nahw-passages-assessments-book-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تحميل إجابة تقييمات الوحدة الأولى والثانية علوم الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1lDG7C__3hU4CYkMRrRFAxpK240oChOMQ",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit1-unit2-assessments-science-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تحميل إجابة تقييمات الوحدة الأولى والثانية والثالثة دراسات اجتماعية الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1W_9JAMpGa-A03wZG85VJQQwd0Y1s82ie",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit1-unit2-unit3-assessments-social-studies-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تحميل إجابة تقييمات الوحدة الثانية لغة عربية الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1tdAVZ6OfdHNWGZcywXz3mV2pqgMq5BHb",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit2-assessments-arabic-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تحميل إجابة كتاب تقييمات اللغة الإنجليزية الصف الثالث الإعدادي الترم الأول PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1ZZC2P2I_7e5kKvrydHoNGLesY1m1V2MR",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/answers-english-assessments-book-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "حل تقييمات Math تالتة إعدادي لغات ترم أول PDF | ملازمي",
-   "url": "https://malazemy.com/file/%D8%AD%D9%84-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%81%D9%8A%D8%A9-%D9%85%D8%A7%D8%AB-math-%D8%AA%D8%A7%D9%84%D8%AA%D8%A9-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-79",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "malazemy.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "malazemy.com",
-   "trust": "verified"
-  },
-  {
-   "title": "علوم ثالثة اعدادى ٢٠٢٧ ترم اول | PDF",
-   "url": "https://www.scribd.com/document/1066007718/%D8%B9%D9%84%D9%88%D9%85-%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%89-%D9%A2%D9%A0%D9%A2%D9%A7-%D8%AA%D8%B1%D9%85-%D8%A7%D9%88%D9%84",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
-  },
-  {
-   "title": "كتاب تقييمات علوم تالتة إعدادي ترم أول PDF | ملازمي",
-   "url": "https://malazemy.com/file/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9-%D9%84%D9%85%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-86",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "malazemy.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "malazemy.com",
-   "trust": "verified"
-  },
-  {
-   "title": "مذكرة علوم 3 اعدادي ترم اول مستر حاتم اسامة.pdf - Google Drive",
-   "url": "https://drive.google.com/uc?export=download&id=10ZvhrvhUGQxWF-ES4cLhGzSkWwx1JwW2",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "drive.google.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "drive.google.com",
-   "trust": "verified",
-   "pageUrl": "https://drive.google.com/file/d/10ZvhrvhUGQxWF-ES4cLhGzSkWwx1JwW2/view",
-   "direct": true
-  },
-  {
-   "title": "مسرح العلوم",
-   "url": "https://aloostaz.com/download/7074",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "aloostaz.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "aloostaz.com",
-   "trust": "verified"
-  },
-  {
    "title": "تحميل أقوى مذكرة انجليزي اولى ثانوي عام وبكالوريا الترم الأول 2027 PDF - رابط مباشر وسريع ",
    "url": "https://mozkrat.com/dl.php?id=6",
    "kind": "pdf",
@@ -4211,15 +4267,17 @@
   },
   {
    "title": "6 نماذج امتحانات استرشادية في التاريخ الوطني بالاجابات للصف الثاني في البكالوريا المصرية2027 pdf اعداد الاستاذ محمد نبيل",
-   "url": "https://mozkrat.com/preview/6-%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A92027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D9%86%D8%A8%D9%8A%D9%84",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=661",
+   "kind": "pdf",
    "stage": "ثانوي",
    "grade": 2,
    "term": 0,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/secondary-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/preview/6-%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A92027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D9%86%D8%A8%D9%8A%D9%84",
+   "direct": true
   },
   {
    "title": "إجابات 90 سؤال نحو تانية ثانوي ترم أول: الأسماء الخمسة والممنوع من الصرف والنعت السببي والبدل",
@@ -4292,20 +4350,6 @@
    "direct": true
   },
   {
-   "title": "عرض وتحميل المذكرة",
-   "url": "https://mozkrat.com/dl.php?id=920",
-   "kind": "pdf",
-   "stage": "ثانوي",
-   "grade": 2,
-   "term": 0,
-   "host": "mozkrat.com",
-   "source": "مذكرات - صفحة صف",
-   "sourceUrl": "https://mozkrat.com/grade/secondary-2",
-   "trust": "unofficial",
-   "pageUrl": "https://mozkrat.com/file/%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7%D8%B3%D9%84%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D8%A9",
-   "direct": true
-  },
-  {
    "title": "كتاب كيمياء تانية ثانوي ترم أول الجزء الأول: رحلة تعلم الكيمياء وإرشادات المذاكرة الاثنا عشر",
    "url": "https://mozkrat.com/dl.php?id=612",
    "kind": "pdf",
@@ -4363,51 +4407,59 @@
   },
   {
    "title": "مراجعة نوفمبر روائع الأدب تانية ثانوي بكالوريا: المقارنة بين كفاح طيبة والأرض في جداول",
-   "url": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%B4%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D9%81%D9%8A-%D8%B1%D9%88%D8%A7%D8%A6%D8%B9-%D8%A7%D9%84%D8%A7%D8%AF%D8%A8-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=842",
+   "kind": "pdf",
    "stage": "ثانوي",
    "grade": 2,
    "term": 0,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/secondary-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%B4%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D9%81%D9%8A-%D8%B1%D9%88%D8%A7%D8%A6%D8%B9-%D8%A7%D9%84%D8%A7%D8%AF%D8%A8-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD",
+   "direct": true
   },
   {
    "title": "مراجعة نوفمبر نحو تانية ثانوي بكالوريا: الممنوع من الصرف بعلة وعلتين وجداول الأعلام والصفات",
-   "url": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%B4%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%AD%D9%88-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=844",
+   "kind": "pdf",
    "stage": "ثانوي",
    "grade": 2,
    "term": 0,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/secondary-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%B4%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%AD%D9%88-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD",
+   "direct": true
   },
   {
    "title": "مراجعة نوفمبر نصوص تانية ثانوي بكالوريا: التقنية وصناعة الرأي العام بجداول مفردات ومصطلحات",
-   "url": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%B4%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%B5-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=843",
+   "kind": "pdf",
    "stage": "ثانوي",
    "grade": 2,
    "term": 0,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/secondary-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%B4%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%B5-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD",
+   "direct": true
   },
   {
    "title": "نماذج امتحانات الاضواء في اللغة العربية اختبار نوفمبر بالاجابات للصف الثاني في البكالوريا المصرية 2027 pdf",
-   "url": "https://mozkrat.com/preview/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%B6%D9%88%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-2027-pdf",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=697",
+   "kind": "pdf",
    "stage": "ثانوي",
    "grade": 2,
    "term": 0,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/secondary-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/preview/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%B6%D9%88%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-2027-pdf",
+   "direct": true
   },
   {
    "title": "نماذج امتحانات بت باي بت bit by bit في اللغة الانجليزية اختبار نوفمبر بالاجابات للصف الثاني في البكالوريا المصرية 2027 pdf",
@@ -4425,27 +4477,31 @@
   },
   {
    "title": "نموذج أ امتحان نوفمبر تاريخ وطني تانية ثانوي ترم أول: السلطة المركزية والنيل والاستقلال السياسي وأسئلة المقال",
-   "url": "https://mozkrat.com/file/6-%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A92027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D9%86%D8%A8%D9%8A%D9%84",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=661",
+   "kind": "pdf",
    "stage": "ثانوي",
    "grade": 2,
    "term": 0,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/secondary-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/6-%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A92027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D9%86%D8%A8%D9%8A%D9%84",
+   "direct": true
   },
   {
    "title": "90 سؤال نحو بالاجابات للصف الثاني في البكالوريا المصرية الترم الاول 2027 pdf اعداد الاستاذ كريم عاشور",
-   "url": "https://mozkrat.com/preview/90-%D8%B3%D8%A4%D8%A7%D9%84-%D9%86%D8%AD%D9%88-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%83%D8%B1%D9%8A%D9%85-%D8%B9%D8%A7%D8%B4%D9%88%D8%B1",
-   "kind": "page",
+   "url": "https://mozkrat.com/dl.php?id=643",
+   "kind": "pdf",
    "stage": "ثانوي",
    "grade": 2,
    "term": 1,
    "host": "mozkrat.com",
    "source": "مذكرات - صفحة صف",
    "sourceUrl": "https://mozkrat.com/grade/secondary-2",
-   "trust": "unofficial"
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/preview/90-%D8%B3%D8%A4%D8%A7%D9%84-%D9%86%D8%AD%D9%88-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%83%D8%B1%D9%8A%D9%85-%D8%B9%D8%A7%D8%B4%D9%88%D8%B1",
+   "direct": true
   },
   {
    "title": "المراجعة النهائية لأهم الأسئلة المتوقعة وإجاباتها لمادة الأحياء للصف الثاني الثانوي الترم",
