@@ -1,18 +1,13 @@
 {
- "generatedAt": "2026-12-24T18:22:02.200Z",
+ "generatedAt": "2026-12-25T12:03:29.118Z",
  "note": "نماذج PDF جاهزة للطباعة. «رسمي» = موقع حكومي/تعليمي (gov.eg أو edu.eg)، «غير رسمي» = موقع آخر. الموقع بيفتح رابط المصدر ومش بيستضيف نسخة.",
- "total": 66,
+ "total": 55,
  "dead": 0,
  "cats": [
   {
    "id": "leave",
    "name": "إجازات وأذونات",
-   "count": 10
-  },
-  {
-   "id": "mission",
-   "name": "مأموريات وانتقالات",
-   "count": 3
+   "count": 8
   },
   {
    "id": "form170",
@@ -27,7 +22,7 @@
   {
    "id": "students",
    "name": "طلاب وقيد وتحويلات",
-   "count": 41
+   "count": 35
   },
   {
    "id": "admin",
@@ -57,8 +52,8 @@
   {
    "url": "https://www.asu.edu.eg/ar/224/page/forms",
    "note": "جامعة عين شمس - نماذج واستمارات",
-   "status": "ok",
-   "found": 11
+   "status": "unreachable",
+   "found": 0
   },
   {
    "url": "https://moe.gov.eg/ar/models2025/",
@@ -169,26 +164,6 @@
    "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
   },
   {
-   "title": "اجازة مرافقة الزوج",
-   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/49a5aca21393cb7a5e1e41c2c5c4fad5.pdf",
-   "cat": "leave",
-   "catName": "إجازات وأذونات",
-   "trust": "official",
-   "host": "asu.edu.eg",
-   "source": "جامعة عين شمس - نماذج واستمارات",
-   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
-  },
-  {
-   "title": "الاجازات الاعتيادية لعضو هيئة التدريس",
-   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/b047773804fa75c085e5402d26461d76.pdf",
-   "cat": "leave",
-   "catName": "إجازات وأذونات",
-   "trust": "official",
-   "host": "asu.edu.eg",
-   "source": "جامعة عين شمس - نماذج واستمارات",
-   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
-  },
-  {
    "title": "طلب إعادة قيد طالب بالمدرسة فصل بسبب الغياب.pdf",
    "url": "http://giza.gov.eg/Models/DocLib1/%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9%20%D9%82%D9%8A%D8%AF%20%D8%B7%D8%A7%D9%84%D8%A8%20%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D9%81%D8%B5%D9%84%20%D8%A8%D8%B3%D8%A8%D8%A8%20%D8%A7%D9%84%D8%BA%D9%8A%D8%A7%D8%A8.pdf",
    "cat": "leave",
@@ -259,36 +234,6 @@
    "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
   },
   {
-   "title": "النقل والندب والإعارة",
-   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/d7580b23837f5f210ae262755ef285cc.pdf",
-   "cat": "mission",
-   "catName": "مأموريات وانتقالات",
-   "trust": "official",
-   "host": "asu.edu.eg",
-   "source": "جامعة عين شمس - نماذج واستمارات",
-   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
-  },
-  {
-   "title": "قيود النقل على الكليات غير المتماثلة",
-   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/476155fa94c58a1b9c36076472579a2f.pdf",
-   "cat": "mission",
-   "catName": "مأموريات وانتقالات",
-   "trust": "official",
-   "host": "asu.edu.eg",
-   "source": "جامعة عين شمس - نماذج واستمارات",
-   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
-  },
-  {
-   "title": "نقل من مراحل أعلى من المراحل الأولى والإعدادية",
-   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/d01b57efac136bc9df4a418e4640d489.pdf",
-   "cat": "mission",
-   "catName": "مأموريات وانتقالات",
-   "trust": "official",
-   "host": "asu.edu.eg",
-   "source": "جامعة عين شمس - نماذج واستمارات",
-   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
-  },
-  {
    "title": "طلب صرف تأمين الحوادث لطلبة وطالبات المدارس",
    "url": "http://www.benisuef.gov.eg/DocLib9/%D8%B7%D9%84%D8%A8%20%D8%B5%D8%B1%D9%81%20%D8%AA%D8%A3%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%AF%D8%AB%20%D9%84%D8%B7%D9%84%D8%A8%D8%A9%20%D9%88%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3.pdf",
    "cat": "stores",
@@ -319,16 +264,6 @@
    "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx"
   },
   {
-   "title": "الخدمات العلاجية",
-   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/4d0f73c37491e16cd31284f552663598.pdf",
-   "cat": "students",
-   "catName": "طلاب وقيد وتحويلات",
-   "trust": "official",
-   "host": "asu.edu.eg",
-   "source": "جامعة عين شمس - نماذج واستمارات",
-   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
-  },
-  {
    "title": "تصحيح اسم طالب بحكم محكمة.pdf",
    "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/Attachments/11/%D8%AA%D8%B5%D8%AD%D9%8A%D8%AD%20%D8%A7%D8%B3%D9%85%20%D8%B7%D8%A7%D9%84%D8%A8%20%D8%A8%D8%AD%D9%83%D9%85%20%D9%85%D8%AD%D9%83%D9%85%D8%A9.pdf",
    "cat": "students",
@@ -337,26 +272,6 @@
    "host": "monofeya.gov.eg",
    "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
    "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
-  },
-  {
-   "title": "تعديل ترشيح الطلاب الجدد",
-   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/3f8ee7b5fe24774e11f4eca3aa8a70d1.pdf",
-   "cat": "students",
-   "catName": "طلاب وقيد وتحويلات",
-   "trust": "official",
-   "host": "asu.edu.eg",
-   "source": "جامعة عين شمس - نماذج واستمارات",
-   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
-  },
-  {
-   "title": "دليل الطالب",
-   "url": "https://www.asu.edu.eg/pdf/Arabic_Guide_for_International_Students_2025.pdf",
-   "cat": "students",
-   "catName": "طلاب وقيد وتحويلات",
-   "trust": "official",
-   "host": "asu.edu.eg",
-   "source": "جامعة عين شمس - نماذج واستمارات",
-   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
   },
   {
    "title": "طلب استخراج بيان نجاح أو رسوب",
@@ -677,36 +592,6 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
-  },
-  {
-   "title": "قبول الطلاب المعاقين والمكفوفين",
-   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/b609bf20a2bd13347e1dca44a4742087.pdf",
-   "cat": "students",
-   "catName": "طلاب وقيد وتحويلات",
-   "trust": "official",
-   "host": "asu.edu.eg",
-   "source": "جامعة عين شمس - نماذج واستمارات",
-   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
-  },
-  {
-   "title": "قبول الطلاب المفصولين",
-   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/088201ea4a290d11476428ff9ac45c47.pdf",
-   "cat": "students",
-   "catName": "طلاب وقيد وتحويلات",
-   "trust": "official",
-   "host": "asu.edu.eg",
-   "source": "جامعة عين شمس - نماذج واستمارات",
-   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
-  },
-  {
-   "title": "قبول الطلاب المفصولين والمستقيلين من كليات الشرطة",
-   "url": "http://www.asu.edu.eg/141090/_mediacenter/2019/pdf/40d2a9a21f581e4f0ff09a591eb37ab2.pdf",
-   "cat": "students",
-   "catName": "طلاب وقيد وتحويلات",
-   "trust": "official",
-   "host": "asu.edu.eg",
-   "source": "جامعة عين شمس - نماذج واستمارات",
-   "sourceUrl": "https://www.asu.edu.eg/ar/224/page/forms"
   },
   {
    "title": "إقرار اجتماعي",
