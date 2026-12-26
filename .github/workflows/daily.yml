@@ -12,7 +12,7 @@ name: أدوات الأقسام اليومية (فحص فقط)
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '53 * * * *'
   workflow_run:
     workflows: ["أخبار التعليم", ".github/workflows/news.yml"]
     types: [completed]
