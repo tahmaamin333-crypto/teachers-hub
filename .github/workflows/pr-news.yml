@@ -2,7 +2,7 @@ name: منشورات العلاقات العامة
 on:
   schedule:
     # كل ساعتين: يقرأ آخر بوست من صفحة العلاقات العامة بإدارة العياط، ولو فيه جديد يحدّث الموقع.
-    - cron: "5 */2 * * *"
+    - cron: "11 */2 * * *"
   workflow_dispatch:
 permissions:
   contents: write
