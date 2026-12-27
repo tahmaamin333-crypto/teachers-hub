@@ -797,9 +797,25 @@
     var head = d.fields.map(function(f){ return f.l; });
     var body = rows.map(function(r){ return d.fields.map(function(f){ return String(r.data[f.k]==null?"":r.data[f.k]); }); });
     if(d.id === "bulletin" || d.id === "transfers" || d.id === "cancels"){
-      body = body.concat([[], ["التوقيعات"],
-        ["تنسيق الإداريين", "المالي الأول", "شؤون العاملين", "مدير الشؤون القانونية", "مدير المالية والإدارية", "يعتمد: مدير عام الإدارة"],
-        ["", "", "", "", "", ""]]);
+      var ncol = head.length;
+      function lineAt(pos, txt){
+        var r = [];
+        for(var i=0;i<ncol;i++){ r.push(i === pos ? txt : ""); }
+        return r;
+      }
+      var roles = TN_SIG.map(function(x){ return x[0]; });
+      var sigRow = [];
+      for(var i=0;i<ncol;i++){ sigRow.push(i < roles.length ? roles[i] : ""); }
+      var blankRow = [];
+      for(var j=0;j<ncol;j++){ blankRow.push(""); }
+      body = body.concat([
+        blankRow,
+        lineAt(0, TN_SENTENCE),
+        sigRow,
+        blankRow,
+        lineAt(ncol - 1, TN_APPROVE[0] + ": " + TN_APPROVE[1]),
+        lineAt(0, "مكان ختم الشعار")
+      ]);
     }
     var key = {schools:"schools",transfers:"transfers",workers:"workers",classes:"classes",daily:"daily",guards:"guards",bulletin:"bulletin",cancels:"cancels",staff:"staff"}[d.id] || "data";
     var nm = "tansik-" + key + "-" + new Date().toISOString().slice(0,10) + ".xlsx";
