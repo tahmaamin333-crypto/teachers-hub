@@ -449,14 +449,20 @@
     document.getElementById("cadminbull").onclick = function(){
       var m0 = document.getElementById("cadminmsg"); if(m0) m0.textContent = "جاري تجهيز النشرة...";
       secList("bulletin", function(rows){
-        tnOpen_(tnBullPages_(rows), "استخراج النشرة");
-        if(m0) m0.textContent = "النشرة جاهزة للمعاينة والطباعة (" + rows.length + " سجل).";
+        tnOpen_(tnBullPages_(rows), "استخراج النشرة", function(){
+          var blob = docxBlob_(tnDocxBodyBull_(rows));
+          tnSaveDocx_("نشرة-تنسيق-الاداريين-" + new Date().toISOString().slice(0,10) + ".docx", blob);
+        });
+        if(m0) m0.textContent = "النشرة جاهزة للمعاينة والطباعة، وتقدر تنزّل Word قبل الطباعة (" + rows.length + " سجل).";
       });
     };
     document.getElementById("cadminprint").onclick = function(){
       var m0 = document.getElementById("cadminmsg"); if(m0) m0.textContent = "جاري تجهيز الحركات...";
       secList("transfers", function(rows){
-        tnOpen_(tnMovePages_(rows, true), "طباعة الحركات — نسختين في ورقة");
+        tnOpen_(tnMovePages_(rows, true), "طباعة الحركات — نسختين في ورقة", function(){
+          var blob = docxBlob_(tnDocxBody_(rows, true));
+          tnSaveDocx_("حركات-النقل-" + new Date().toISOString().slice(0,10) + ".docx", blob);
+        });
         if(m0) m0.textContent = "الحركات جاهزة: كل حركة في ورقة، والورقة فيها نسختين (" + rows.length + " حركة).";
       });
     };
@@ -480,11 +486,15 @@
   /* ===== استخراج النشرة + التوقيعات + طباعة الحركات + ملف Word ===== */
   var TN_TITLE = ["تنسيق الإداريين", "مدير الشؤون العاملين"];
   var TN_ORG = "إدارة العياط التعليمية";
+  /* التوقيعات: ترتيب من اليمين للشمال زي ما أمين طلبه */
   var TN_SIG = [
-    ["يعتمد|رئيس اللجنة|المدير الأول", "الموجه المالي"],
-    ["مدير شؤون قانونية", "يعتمد|رئيس اللجنة|مدير الشؤون المالية والإدارية"],
-    ["يعتمد|مدير عام الإدارة", "نفذ"]
+    ["تنسيق الإداريين"],
+    ["الموجه المالي الأول"],
+    ["شؤون العاملين"],
+    ["مدير الشؤون القانونية"],
+    ["مدير المالية والإدارية"]
   ];
+  var TN_APPROVE = ["يعتمد", "مدير عام الإدارة"];
   function tnCss_(){
     if(document.getElementById("tncss")) return;
     var s = document.createElement("style");
@@ -495,7 +505,7 @@
       "#tnprint .tnbar button{border:0;border-radius:8px;padding:8px 14px;font-family:inherit;font-weight:700;cursor:pointer;background:#fff;color:#5b2a9e}",
       "#tnprint .tnpages{padding:14px}",
       ".tnpage{background:#fff;width:210mm;min-height:297mm;margin:0 auto 14px;padding:6mm;box-shadow:0 2px 10px rgba(0,0,0,.2);box-sizing:border-box;font-family:'Noto Naskh Arabic','Traditional Arabic',Arial,serif;color:#111;line-height:1.3;page-break-after:always}",
-      ".tncopy{height:140mm;overflow:hidden;display:flex;flex-direction:column}",
+      ".tncopy{height:139mm;overflow:hidden;display:flex;flex-direction:column;padding-bottom:4mm;box-sizing:border-box}",
       ".tncut{border-top:2px dashed #999;text-align:center;color:#777;font-size:11px;margin:2mm 0;padding-top:1mm}",
       ".tnorg{font-size:11pt;color:#444}",
       ".tntitle{font-size:17pt;font-weight:700;margin-top:1mm}",
@@ -508,13 +518,22 @@
       ".tnbull{width:100%;border-collapse:collapse;font-size:11pt;margin-bottom:3mm}",
       ".tnbull th,.tnbull td{border:1px solid #555;padding:1.6mm;text-align:right}",
       ".tnbull th{background:#f2eefb;font-weight:700}",
-      ".tnsig{width:100%;border-collapse:collapse;margin-top:auto;font-size:10pt}",
-      ".tnsig td{padding:1.2mm;text-align:center;vertical-align:top;width:50%;height:10mm;font-size:10pt}",
-      ".tnsig td span{display:block;font-size:10pt;color:#333}",
+      ".tnsentence{text-align:center;font-weight:700;font-size:10pt;padding:2mm 1mm!important;background:#faf8fe}",
+      ".tnsigcell{padding:0!important}",
+      ".sigwrap{width:100%;padding:3mm 2mm 4mm}",
+      ".sigrow{display:flex;justify-content:space-between;gap:4mm}",
+      ".sigitem{flex:1 1 0;text-align:center}",
+      ".signame{font-weight:700;font-size:8.5pt;line-height:1.3;min-height:9mm}",
+      ".tnapprove{display:block;font-weight:700;font-size:8.5pt}",
+      ".sigline{border-bottom:1.2px solid #222;height:13mm;margin:0 1mm}",
+      ".sigbottom{display:flex;justify-content:space-between;align-items:flex-end;gap:6mm;margin-top:2mm}",
+      ".sigleft{flex:0 0 50mm;text-align:center}",
+      ".stamparea{flex:0 0 44mm;height:24mm;border:1px dashed #c9c9d4;color:#a9a9b4;font-size:7.5pt;display:flex;align-items:center;justify-content:center;border-radius:2mm}",
       "@media print{body.tnpr>*{display:none!important}body.tnpr #tnprint{display:block!important;position:static;background:#fff;padding:0}",
       "body.tnpr #tnprint .tnbar{display:none!important}body.tnpr .tnpages{padding:0}",
       "body.tnpr .tnpage{box-shadow:none;margin:0;width:auto;min-height:auto;padding:10mm}",
-      "body.tnpr .tncut{page-break-inside:avoid}}"
+      "body.tnpr .tncut{page-break-inside:avoid}",
+      "body.tnpr .stamparea{border:0!important;color:transparent!important}} "
     ].join("\n");
     document.head.appendChild(s);
   }
@@ -526,13 +545,13 @@
       + (sub ? '<div class="tndate">' + tnEsc_(sub) + "</div>" : "") + "</div>";
   }
   function tnSig_(){
-    var r = TN_SIG.map(function(row){
-      return "<tr>" + row.map(function(c){
-        var lines = String(c).split("|");
-        return "<td>" + tnEsc_(lines[0]) + lines.slice(1).map(function(l){ return "<span>" + tnEsc_(l) + "</span>"; }).join("") + "</td>";
-      }).join("") + "</tr>";
+    var items = TN_SIG.map(function(row){
+      return '<div class="sigitem"><div class="signame">' + tnEsc_(row[0]) + '</div><div class="sigline"></div></div>';
     }).join("");
-    return '<table class="tnsig"><tbody>' + r + "</tbody></table>";
+    var left = '<div class="sigleft"><div class="signame">' + tnEsc_(TN_APPROVE[0])
+      + '<span class="tnapprove">' + tnEsc_(TN_APPROVE[1]) + '</span></div><div class="sigline"></div></div>';
+    return '<div class="sigwrap"><div class="sigrow">' + items + "</div>"
+      + '<div class="sigbottom"><div class="stamparea">مكان ختم الشعار</div>' + left + "</div></div>";
   }
   function tnMoveTable_(d){
     var g = [["الاسم", d.name, "الوظيفة", d.job], ["من مدرسة", d.from, "إلى مدرسة", d.to],
@@ -542,27 +561,33 @@
     }).join("") + '<tr><th>ملاحظات</th><td colspan="3">' + tnEsc_(d.notes) + "</td></tr></tbody></table>";
     return h;
   }
-  function tnBullTable_(rows){
+  var TN_SENTENCE = "ويتم تنفيذ هذه النشرة بعد موافقة اللجنة";
+  function tnBullTable_(rows, noSig){
     var head = ["م", "الاسم", "الوظيفة", "الجهة المنقول منها", "الجهة المنقول إليها", "ملاحظات"];
     var body = rows.map(function(x, i){
       var d = x.data || x;
       return "<tr><td>" + (i + 1) + "</td><td>" + tnEsc_(d.name) + "</td><td>" + tnEsc_(d.job) + "</td><td>"
         + tnEsc_(d.from) + "</td><td>" + tnEsc_(d.to) + "</td><td>" + tnEsc_(d.notes) + "</td></tr>";
     }).join("");
+    var tail = noSig ? "" :
+      '<tr><td colspan="6" class="tnsentence">' + tnEsc_(TN_SENTENCE) + "</td></tr>"
+      + '<tr><td colspan="6" class="tnsigcell">' + tnSig_() + "</td></tr>";
     return '<table class="tnbull"><thead><tr>' + head.map(function(h){ return "<th>" + h + "</th>"; }).join("")
-      + "</tr></thead><tbody>" + (body || '<tr><td colspan="6">لا توجد بيانات في النشرة.</td></tr>') + "</tbody></table>";
+      + "</tr></thead><tbody>" + (body || '<tr><td colspan="6">لا توجد بيانات في النشرة.</td></tr>') + tail + "</tbody></table>";
   }
   function tnToday_(){
     try{ return "تاريخ الاستخراج: " + new Date().toLocaleDateString("ar-EG"); }catch(e){ return ""; }
   }
-  function tnOpen_(html, title){
+  function tnOpen_(html, title, onWord){
     tnCss_();
     var ov = document.getElementById("tnprint");
     if(!ov){ ov = document.createElement("div"); ov.id = "tnprint"; document.body.appendChild(ov); }
     ov.innerHTML = '<div class="tnbar"><b>' + tnEsc_(title) + "</b><span>"
+      + (onWord ? '<button type="button" id="tnword">📄 تحميل Word</button> ' : "")
       + '<button type="button" id="tnpr">🖨️ طباعة</button> <button type="button" id="tncl">✖ إغلاق</button></span></div>'
       + '<div class="tnpages">' + html + "</div>";
     ov.style.display = "block";
+    if(onWord && document.getElementById("tnword")){ document.getElementById("tnword").onclick = function(){ try{ onWord(); }catch(e){} }; }
     document.getElementById("tnpr").onclick = function(){
       document.body.classList.add("tnpr");
       setTimeout(function(){ try{ window.print(); }catch(e){} setTimeout(function(){ document.body.classList.remove("tnpr"); }, 800); }, 60);
@@ -577,12 +602,19 @@
     }).join("");
   }
   function tnBullPages_(rows){
-    var chunk = 12, out = [], i;
-    for(i=0;i<rows.length;i+=chunk){
-      out.push('<div class="tnpage"><div class="tncopy" style="height:auto;display:flex;flex-direction:column;min-height:262mm">' + tnHead_(tnToday_())
-        + tnBullTable_(rows.slice(i, i + chunk)) + tnSig_() + "</div></div>");
+    var chunk = 6, out = [], i;
+    function copy(part){
+      return '<div class="tncopy">' + tnHead_(tnToday_()) + tnBullTable_(part) + "</div>";
     }
-    if(!out.length) out.push('<div class="tnpage"><div class="tncopy" style="height:auto;display:flex;flex-direction:column;min-height:262mm">' + tnHead_(tnToday_()) + tnBullTable_([]) + tnSig_() + "</div></div>");
+    if(!rows.length) rows = [];
+    if(!rows.length){
+      out.push('<div class="tnpage">' + copy([]) + '<div class="tncut">— — — — — — — — قص هنا — — — — — — — —</div>' + copy([]) + "</div>");
+      return out.join("");
+    }
+    for(i=0;i<rows.length;i+=chunk){
+      var part = rows.slice(i, i + chunk);
+      out.push('<div class="tnpage">' + copy(part) + '<div class="tncut">— — — — — — — — قص هنا — — — — — — — —</div>' + copy(part) + "</div>");
+    }
     return out.join("");
   }
   /* --- كاتب ملفات Word (docx) جوه المتصفح --- */
@@ -613,10 +645,34 @@
     }).join("");
     return "<w:tbl>" + b + grid + body + "</w:tbl>";
   }
+  function wParaB_(t, o){
+    o = o || {};
+    return "<w:p><w:pPr>" + (o.align ? '<w:jc w:val="' + o.align + '"/>' : '<w:jc w:val="center"/>') + "<w:bidi/>"
+      + '<w:pBdr><w:bottom w:val="single" w:sz="8" w:space="1" w:color="222222"/></w:pBdr>'
+      + (o.after != null ? '<w:spacing w:after="' + o.after + '"/>' : "") + "</w:pPr></w:p>";
+  }
+  function wNoBorders_(){
+    return '<w:tblPr><w:bidiVisual/><w:tblW w:w="5000" w:type="pct"/>'
+      + '<w:tblBorders><w:top w:val="nil"/><w:left w:val="nil"/><w:bottom w:val="nil"/><w:right w:val="nil"/>'
+      + '<w:insideH w:val="nil"/><w:insideV w:val="nil"/></w:tblBorders>'
+      + '<w:tblCellMar><w:top w:w="0" w:type="dxa"/><w:bottom w:w="0" w:type="dxa"/><w:left w:w="100" w:type="dxa"/><w:right w:w="100" w:type="dxa"/></w:tblCellMar></w:tblPr>';
+  }
   function wSigTable_(){
-    return wTable_(TN_SIG.map(function(r){
-      return r.map(function(c){ return String(c).split("|").join(" — "); });
-    }));
+    var n = TN_SIG.length, cw = Math.floor(9600 / n);
+    var cells = TN_SIG.map(function(r){
+      return '<w:tc><w:tcPr><w:tcW w:w="' + cw + '" w:type="dxa"/></w:tcPr>'
+        + wPara_(r[0], {align:"center", b:true, sz:18}) + wPara_("") + wPara_("") + wParaB_("") + "</w:tc>";
+    }).join("");
+    var top = "<w:tbl>" + wNoBorders_() + "<w:tblGrid>"
+      + TN_SIG.map(function(){ return '<w:gridCol w:w="' + cw + '"/>'; }).join("") + "</w:tblGrid><w:tr>" + cells + "</w:tr></w:tbl>";
+    var bottom = "<w:tbl>" + wNoBorders_()
+      + '<w:tblGrid><w:gridCol w:w="4800"/><w:gridCol w:w="4800"/></w:tblGrid><w:tr>'
+      + '<w:tc><w:tcPr><w:tcW w:w="4800" w:type="dxa"/></w:tcPr>' + wPara_("") + wPara_("") + wPara_("") + wPara_("") + "</w:tc>"
+      + '<w:tc><w:tcPr><w:tcW w:w="4800" w:type="dxa"/></w:tcPr>'
+      + wPara_(TN_APPROVE[0], {align:"center", b:true, sz:18})
+      + wPara_(TN_APPROVE[1], {align:"center", b:true, sz:18})
+      + wPara_("") + wParaB_("") + "</w:tc></w:tr></w:tbl>";
+    return top + wPara_("") + bottom;
   }
   function docxBlob_(bodyXml){
     var ct = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
@@ -642,7 +698,7 @@
       + '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'
       + bodyXml
       + '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/>'
-      + '<w:pgMar w:top="720" w:right="720" w:bottom="720" w:left="720" w:header="0" w:footer="0" w:gutter="0"/>'
+      + '<w:pgMar w:top="340" w:right="340" w:bottom="340" w:left="340" w:header="0" w:footer="0" w:gutter="0"/>'
       + "</w:sectPr></w:body></w:document>";
     return zipStore_([
       {name:"[Content_Types].xml", data:utf8_(ct)},
@@ -671,18 +727,60 @@
     }
     return out.join("");
   }
-  function tnDocxBodyBull_(rows){
-    var out = [wPara_(TN_ORG, {align:"center", sz:20}), wPara_(TN_TITLE[0], {align:"center", b:true, sz:32}),
-      wPara_(TN_TITLE[1], {align:"center", b:true, sz:26}), wPara_(tnToday_(), {align:"center", sz:18}), wPara_("")];
-    var table = [["م", "الاسم", "الوظيفة", "الجهة المنقول منها", "الجهة المنقول إليها", "ملاحظات"]];
-    rows.forEach(function(x, i){
-      var d = x.data || x;
-      table.push([String(i + 1), d.name || "", d.job || "", d.from || "", d.to || "", d.notes || ""]);
+  function wSpacer_(mm){
+    return '<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="' + Math.round(mm * 56.7) + '" w:lineRule="exact"/>'
+      + '<w:rPr><w:sz w:val="4"/></w:rPr></w:pPr></w:p>';
+  }
+  function wBullTable_(rows){
+    var head = rows[0], body = rows.slice(1);
+    var n = head.length, cw = Math.floor(9600 / n);
+    function cell(text, span, o){
+      return '<w:tc><w:tcPr><w:tcW w:w="' + (cw * (span || 1)) + '" w:type="dxa"/>'
+        + (span && span > 1 ? '<w:gridSpan w:val="' + span + '"/>' : "")
+        + (o && o.shade ? '<w:shd w:val="clear" w:fill="F2EEFB"/>' : "") + "</w:tcPr>"
+        + wPara_(text, o || {}) + "</w:tc>";
+    }
+    var tblPr = '<w:tblPr><w:bidiVisual/><w:tblW w:w="5000" w:type="pct"/>'
+      + '<w:tblBorders><w:top w:val="single" w:sz="6"/><w:left w:val="single" w:sz="6"/><w:bottom w:val="single" w:sz="6"/>'
+      + '<w:right w:val="single" w:sz="6"/><w:insideH w:val="single" w:sz="6"/><w:insideV w:val="single" w:sz="6"/></w:tblBorders></w:tblPr>';
+    var grid = "<w:tblGrid>" + head.map(function(){ return '<w:gridCol w:w="' + cw + '"/>'; }).join("") + "</w:tblGrid>";
+    var x = "<w:tbl>" + tblPr + grid;
+    x += "<w:tr>" + head.map(function(h){ return cell(h, 1, {b:true, align:"center", shade:true}); }).join("") + "</w:tr>";
+    body.forEach(function(r){
+      x += "<w:tr>" + r.map(function(c, i){ return cell(c, 1, {align: i === 0 ? "center" : "right"}); }).join("") + "</w:tr>";
     });
-    if(table.length === 1) table.push(["", "", "", "", "", ""]);
-    out.push(wTable_(table));
-    out.push(wPara_(""));
-    out.push(wSigTable_());
+    x += "<w:tr>" + cell(TN_SENTENCE, n, {b:true, align:"center", shade:true}) + "</w:tr>";
+    var sigTc = '<w:tc><w:tcPr><w:tcW w:w="' + (cw * n) + '" w:type="dxa"/><w:gridSpan w:val="' + n + '"/></w:tcPr>'
+      + wPara_("") + wSigTable_() + wPara_("") + "</w:tc>";
+    x += "<w:tr>" + sigTc + "</w:tr></w:tbl>";
+    return x;
+  }
+  function tnDocxBodyBull_(rows){
+    var out = [], chunk = 8, i, k;
+    function copy(part){
+      var t = [["م", "الاسم", "الوظيفة", "الجهة المنقول منها", "الجهة المنقول إليها", "ملاحظات"]];
+      part.forEach(function(x, n){
+        var d = x.data || x;
+        t.push([String(n + 1), d.name || "", d.job || "", d.from || "", d.to || "", d.notes || ""]);
+      });
+      if(t.length === 1) t.push(["", "", "", "", "", ""]);
+      out.push(wPara_(TN_ORG, {align:"center", sz:20}));
+      out.push(wPara_(TN_TITLE[0], {align:"center", b:true, sz:32}));
+      out.push(wPara_(TN_TITLE[1], {align:"center", b:true, sz:26}));
+      out.push(wPara_(tnToday_(), {align:"center", sz:18}));
+      out.push(wPara_(""));
+      out.push(wBullTable_(t));
+      out.push(wPara_(""));
+    }
+    if(!rows.length){ copy([]); out.push(wPara_("— — — — — — — — قص هنا — — — — — — — —", {align:"center", sz:16})); copy([]); return out.join(""); }
+    for(i=0;i<rows.length;i+=chunk){
+      var part = rows.slice(i, i + chunk);
+      copy(part);
+      out.push(wSpacer_(52));
+      out.push(wPara_("— — — — — — — — قص هنا — — — — — — — —", {align:"center", sz:16}));
+      copy(part);
+      if(i + chunk < rows.length) out.push('<w:p><w:r><w:br w:type="page"/></w:r></w:p>');
+    }
     return out.join("");
   }
   function tnSaveDocx_(name, blob){
@@ -700,9 +798,8 @@
     var body = rows.map(function(r){ return d.fields.map(function(f){ return String(r.data[f.k]==null?"":r.data[f.k]); }); });
     if(d.id === "bulletin" || d.id === "transfers" || d.id === "cancels"){
       body = body.concat([[], ["التوقيعات"],
-        ["يعتمد: رئيس اللجنة — المدير الأول", "الموجه المالي"],
-        ["مدير شؤون قانونية", "يعتمد: رئيس اللجنة — مدير الشؤون المالية والإدارية"],
-        ["يعتمد: مدير عام الإدارة", "نفذ"]]);
+        ["تنسيق الإداريين", "المالي الأول", "شؤون العاملين", "مدير الشؤون القانونية", "مدير المالية والإدارية", "يعتمد: مدير عام الإدارة"],
+        ["", "", "", "", "", ""]]);
     }
     var key = {schools:"schools",transfers:"transfers",workers:"workers",classes:"classes",daily:"daily",guards:"guards",bulletin:"bulletin",cancels:"cancels",staff:"staff"}[d.id] || "data";
     var nm = "tansik-" + key + "-" + new Date().toISOString().slice(0,10) + ".xlsx";
