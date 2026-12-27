@@ -11,7 +11,9 @@ on:
       - "*.js"
       - "index.html"
   schedule:
-    - cron: "17 * * * *"
+    # شبكة أمان مرة واحدة في اليوم بس (كانت كل ساعة). التشغيل الحقيقي بيجي من الـpush
+    # لأن الـpushes اللي بتعملها GITHUB_TOKEN مش بتشغّل workflows.
+    - cron: "17 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -49,3 +51,4 @@ jobs:
           done
           echo "could not push after 3 tries"
           exit 1
+
