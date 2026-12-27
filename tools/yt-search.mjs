@@ -7,6 +7,7 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const CURSOR_FILE = 'search-cursor.json';
 const OUT_FILE = 'proposals.json';
 const MAX_QUERIES = Number(process.env.YT_MAX || 12);   // عدد البحوث في المرة الواحدة
+const PER_COMBO = Number(process.env.YT_PER || 20);     // أقل عدد مقترحات لكل مادة (كان 4)
 
 function dec(s){ return String(s||'').replace(/\\u0026/g,'&').replace(/\\"/g,'"').replace(/\s+/g,' ').trim(); }
 
@@ -71,26 +72,56 @@ for(let i=0;i<Math.min(MAX_QUERIES, combos.length);i++) slice.push(combos[(curso
 const next = (cursor + slice.length) % combos.length;
 
 const proposals = [];
+const picked = new Set();
+
+// كل مادة بتتسأل بأكتر من صيغة عشان نوصل للعدد المطلوب من فيديوهات مختلفة
+function variants(c){
+  return [
+    `شرح ${c.subject} ${c.grade} الترم ${c.term} المنهج الجديد`,
+    `مراجعة ${c.subject} ${c.grade} الترم ${c.term}`,
+    `درس ${c.subject} ${c.grade} الترم ${c.term}`,
+    `حل تمارين ${c.subject} ${c.grade} الترم ${c.term}`,
+    `${c.subject} ${c.grade} الترم ${c.term} شرح كامل`
+  ];
+}
+
+// استبعاد الفيديوهات الطويلة جدًا (٤ ساعات أو أكتر) لأنها بثوث مش دروس
+function isTooLong(v){
+  const m = (v.length||'').match(/^(\d+):(\d{2}):(\d{2})$/);
+  return m ? (+m[1]) >= 4 : false;
+}
+
 for(const c of slice){
-  const q = `شرح ${c.subject} ${c.grade} الترم ${c.term} المنهج الجديد`;
-  const r = await search(q);
-  if(!r.ok){ console.log('FAIL ' + q + ' code=' + r.code); continue; }
-  const good = r.videos
-    .filter(v => !isShort(v))
-    .filter(v => { const u = 'https://www.youtube.com/watch?v=' + v.videoId; return !existing.has(u); })
-    .filter(v => /شرح|مراجعة|درس|منهج|حل|تمارين/.test(v.title))
-    .slice(0,4);
-  console.log(`${c.grade} | ${c.subject} | ${c.term}: ${good.length} من ${r.videos.length}`);
-  for(const v of good){
+  const got = [];
+  for(const q of variants(c)){
+    if(got.length >= PER_COMBO) break;
+    const r = await search(q);
+    if(!r.ok){ console.log('FAIL ' + q + ' code=' + r.code); continue; }
+    const good = r.videos
+      .filter(v => !isShort(v))
+      .filter(v => !isTooLong(v))
+      .filter(v => { const u = 'https://www.youtube.com/watch?v=' + v.videoId; return !existing.has(u) && !picked.has(v.videoId); })
+      .filter(v => /شرح|مراجعة|درس|منهج|حل|تمارين/.test(v.title));
+    for(const v of good){
+      if(got.length >= PER_COMBO) break;
+      picked.add(v.videoId);
+      got.push(v);
+    }
+    await new Promise(res=>setTimeout(res, 1200));
+  }
+  console.log(`${c.grade} | ${c.subject} | ${c.term}: ${got.length}`);
+  for(const v of got){
     proposals.push({
       grade:c.grade, subject:c.subject, term:c.term,
       title:v.title, channel:v.channel, url:'https://www.youtube.com/watch?v='+v.videoId,
-      published:v.published, length:v.length, query:q, foundAt:new Date().toISOString()
+      published:v.published, length:v.length,
+      query:`شرح ${c.subject} ${c.grade} الترم ${c.term}`,
+      foundAt:new Date().toISOString()
     });
   }
-  await new Promise(res=>setTimeout(res, 1200));
 }
 
 await writeFile(OUT_FILE, JSON.stringify({ generatedAt:new Date().toISOString(), count:proposals.length, proposals }, null, 1) + '\n', 'utf8');
 await writeFile(CURSOR_FILE, JSON.stringify({ next, total: combos.length, updatedAt:new Date().toISOString() }, null, 1) + '\n', 'utf8');
 console.log(`اقتراحات: ${proposals.length} من ${slice.length} بحث، المؤشر الجاي ${next}/${combos.length}`);
+
