@@ -1,7 +1,8 @@
 name: بحث فيديوهات يوتيوب (مقترحات)
 on:
   schedule:
-    - cron: '15 5 * * *'
+    # كل ساعة على الدقيقة ١٥ بدل كرون واحد 05:15 UTC (جت هب سقط تشغيل 28)
+    - cron: '15 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,14 +17,42 @@ jobs:
       YT_API_KEY: ${{ secrets.YT_API_KEY }}
     steps:
       - uses: actions/checkout@v4
+
+      - name: بوابة اليوم (مرة واحدة بعد 05:15 UTC)
+        id: gate
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          now = datetime.now(timezone.utc)
+          today = now.date().isoformat()
+          try:
+              seen = str(json.load(open('proposals.json', encoding='utf-8')).get('generatedAt', ''))[:10]
+          except Exception:
+              seen = ''
+          after = (now.hour > 5) or (now.hour == 5 and now.minute >= 15)
+          explicit = os.environ.get('GITHUB_EVENT_NAME') != 'schedule'
+          run = explicit or (after and seen != today)
+          line = 'UTC now: %s | last: %s | run: %s' % (now.strftime('%Y-%m-%d %H:%M'), seen or '-', run)
+          print(line)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('run=%s\n' % ('true' if run else 'false'))
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+              f.write('\n### بوابة اليوم\n```\n%s\n```\n' % line)
+          PY
+
       - uses: actions/setup-node@v4
+        if: steps.gate.outputs.run == 'true'
         with:
           node-version: '20'
       - name: بحث يوتيوب
+        if: steps.gate.outputs.run == 'true'
         run: node tools/yt-search.mjs
       - name: مزامنة رقم إصدار الملفات في index.html
+        if: steps.gate.outputs.run == 'true'
         run: node scripts/cache-bust.mjs
       - name: حفظ المقترحات
+        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "yt-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -44,3 +73,4 @@ jobs:
               [ "$ok" = "1" ] || { echo "فشل الرفع بعد 3 محاولات"; exit 1; }
             fi
           fi
+
