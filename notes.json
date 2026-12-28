@@ -1,34 +1,35 @@
 {
- "generatedAt": "2026-12-28T14:01:48.102Z",
+ "generatedAt": "2026-12-28T19:29:32.260Z",
  "note": "مذكرات وملخصات ومراجعات للطلبة. كل مذكرة بتفتح على صفحتها عند المصدر الأصلي، والموقع مش بيستضيف نسخة منها.",
- "total": 409,
+ "total": 413,
  "byStage": {
   "ابتدائي": {
-   "total": 207,
+   "total": 209,
    "grades": {
     "1": 33,
     "2": 28,
     "3": 30,
     "4": 45,
-    "5": 36,
+    "5": 38,
     "6": 35
    }
   },
   "غير محدد": {
-   "total": 8,
+   "total": 9,
    "grades": {
     "1": 1,
     "2": 1,
     "3": 1,
     "4": 3,
-    "5": 2
+    "5": 2,
+    "6": 1
    }
   },
   "إعدادي": {
-   "total": 129,
+   "total": 130,
    "grades": {
     "1": 40,
-    "2": 40,
+    "2": 41,
     "3": 49
    }
   },
@@ -76,8 +77,8 @@
   {
    "url": "https://www.zakrooly.com/",
    "note": "ذاكرولي",
-   "status": "unreachable",
-   "found": 0
+   "status": "ok",
+   "found": 5
   },
   {
    "url": "https://www.ktateeb.com/",
@@ -640,6 +641,18 @@
    "direct": true
   },
   {
+   "title": "بالإجابات .. مراجعات وامتحانات الصف الثاني الابتدائي الترم الأول 2027 PDF لجميع المواد",
+   "url": "https://www.zakrooly.com/2026/12/g2-term1-revisions-exams.html",
+   "kind": "page",
+   "stage": "",
+   "grade": 2,
+   "term": 1,
+   "host": "zakrooly.com",
+   "source": "ذاكرولي",
+   "sourceUrl": "https://www.zakrooly.com/",
+   "trust": "unofficial"
+  },
+  {
    "title": "جميع الحقوق محفوظة لوزارة التربية والتعليم والتعليم الفني تهدي وزارة التربية والتعليم والت",
    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Arabic_language_prim2_t1.pdf",
    "kind": "pdf",
@@ -1080,6 +1093,18 @@
    "trust": "unofficial",
    "pageUrl": "https://mozkrat.com/file/%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7%D9%83%D8%B1%D9%85-%D9%85%D8%A4%D9%85%D9%86",
    "direct": true
+  },
+  {
+   "title": "بالإجابات .. مراجعات وامتحانات الصف الثالث الابتدائي الترم الأول 2027 PDF لجميع المواد",
+   "url": "https://www.zakrooly.com/2026/12/g3-term1-revisions-exams.html",
+   "kind": "page",
+   "stage": "",
+   "grade": 3,
+   "term": 1,
+   "host": "zakrooly.com",
+   "source": "ذاكرولي",
+   "sourceUrl": "https://www.zakrooly.com/",
+   "trust": "unofficial"
   },
   {
    "title": "تحميل مراجعة انجليزي للصف الثالث الابتدائي الترم الأول 2027 PDF",
@@ -1642,6 +1667,18 @@
    "direct": true
   },
   {
+   "title": "مراجعات وامتحانات الصف الرابع الابتدائي الترم الأول 2027 PDF لجميع المواد | بالإجابات",
+   "url": "https://www.zakrooly.com/2026/12/g4-term1-revisions-exams.html",
+   "kind": "page",
+   "stage": "",
+   "grade": 4,
+   "term": 1,
+   "host": "zakrooly.com",
+   "source": "ذاكرولي",
+   "sourceUrl": "https://www.zakrooly.com/",
+   "trust": "unofficial"
+  },
+  {
    "title": "مراجعة | لغة انجليزية | الصف الرابع الابتدائي | الترم الأول 2027 pdf",
    "url": "https://drive.google.com/uc?export=download&id=1pTt1k0G7A25UQJ6z2CDwoXaSt1j8f9oR",
    "kind": "pdf",
@@ -2166,6 +2203,18 @@
    "direct": true
   },
   {
+   "title": "بالإجابات | مراجعات وامتحانات الصف الخامس الابتدائي الترم الأول 2027 PDF لجميع المواد",
+   "url": "https://www.zakrooly.com/2026/12/g5-term1-revisions-exams.html",
+   "kind": "page",
+   "stage": "",
+   "grade": 5,
+   "term": 1,
+   "host": "zakrooly.com",
+   "source": "ذاكرولي",
+   "sourceUrl": "https://www.zakrooly.com/",
+   "trust": "unofficial"
+  },
+  {
    "title": "مذكرة البروفيسور مراجعة نهائية فى الدراسات الاجتماعية بالاجابات للصف الخامس الابتدائي الترم الاول 2027 pdf اعداد الاستاذ/احمد فتحي المراكبي",
    "url": "https://mozkrat.com/dl.php?id=1173",
    "kind": "pdf",
@@ -2403,6 +2452,34 @@
    "sourceUrl": "https://mozkrat.com/grade/primary-5",
    "trust": "unofficial",
    "pageUrl": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%B6%D9%88%D8%A7%D8%A1-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
+  },
+  {
+   "title": "نماذج امتحانات التأسيس السليم في الماث Math بالاجابات للصف الساننس الابتدائى لغات الترم الاول 2027 pdf",
+   "url": "https://mozkrat.com/dl.php?id=1250",
+   "kind": "pdf",
+   "stage": "ابتدائي",
+   "grade": 5,
+   "term": 1,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/primary-5",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%A7%D8%AB-math-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%B3%D8%A7%D9%86%D9%86%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D9%84%D8%BA%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
+  },
+  {
+   "title": "نماذج امتحانات التأسيس السليم في تكنولوجيا المعلومات بالاجابات للصف الخامس الابتدائى الترم الاول 2027 pdf",
+   "url": "https://mozkrat.com/dl.php?id=1256",
+   "kind": "pdf",
+   "stage": "ابتدائي",
+   "grade": 5,
+   "term": 1,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/primary-5",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85-%D9%81%D9%8A-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
    "direct": true
   },
   {
@@ -3864,6 +3941,20 @@
    "direct": true
   },
   {
+   "title": "مراجعة ليلة الامتحان في اللغة الانجليزية بالاجابات للصف الثاني الاعدادي الترم الاول 2027 pdf اعداد مستر/محرم علي",
+   "url": "https://mozkrat.com/dl.php?id=1252",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 2,
+   "term": 1,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/prep-2",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%84%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D9%85%D8%B3%D8%AA%D8%B1-%D9%85%D8%AD%D8%B1%D9%85-%D8%B9%D9%84%D9%8A",
+   "direct": true
+  },
+  {
    "title": "مراجعة مستر برين النهائية فيICT تكنولوجيا المعلومات بالإجابات للصف الثاني الاعدادي لغات الترم الاول 2027 pdf",
    "url": "https://mozkrat.com/dl.php?id=1197",
    "kind": "pdf",
@@ -5244,18 +5335,6 @@
    "trust": "verified"
   },
   {
-   "title": "بالإجابات .. مراجعات وامتحانات الصف الثاني الابتدائي الترم الأول 2027 PDF لجميع المواد",
-   "url": "https://www.zakrooly.com/2026/12/g2-term1-revisions-exams.html",
-   "kind": "page",
-   "stage": "",
-   "grade": 2,
-   "term": 1,
-   "host": "zakrooly.com",
-   "source": "ذاكرولي",
-   "sourceUrl": "https://www.zakrooly.com/",
-   "trust": "unofficial"
-  },
-  {
    "title": "بنك اسئلة احياء تانية ثانوي ترم اول مستر محمد عيد الوكيل.pdf - Google Drive",
    "url": "https://drive.google.com/uc?export=download&id=1jgvglLjluO70JihMHXvC2PKCjpWZZoWA",
    "kind": "pdf",
@@ -5582,18 +5661,6 @@
    "trust": "verified"
   },
   {
-   "title": "بالإجابات .. مراجعات وامتحانات الصف الثالث الابتدائي الترم الأول 2027 PDF لجميع المواد",
-   "url": "https://www.zakrooly.com/2026/12/g3-term1-revisions-exams.html",
-   "kind": "page",
-   "stage": "",
-   "grade": 3,
-   "term": 1,
-   "host": "zakrooly.com",
-   "source": "ذاكرولي",
-   "sourceUrl": "https://www.zakrooly.com/",
-   "trust": "unofficial"
-  },
-  {
    "title": "تحميل تحميل كتاب التفوق في الاحياء جزء الشرح للصف الثالث الثانوي 2027 PDF (الجزء الأول) -",
    "url": "https://mozkrat.com/dl.php?id=28",
    "kind": "pdf",
@@ -5634,18 +5701,6 @@
    "trust": "verified"
   },
   {
-   "title": "مراجعات وامتحانات الصف الرابع الابتدائي الترم الأول 2027 PDF لجميع المواد | بالإجابات",
-   "url": "https://www.zakrooly.com/2026/12/g4-term1-revisions-exams.html",
-   "kind": "page",
-   "stage": "",
-   "grade": 4,
-   "term": 1,
-   "host": "zakrooly.com",
-   "source": "ذاكرولي",
-   "sourceUrl": "https://www.zakrooly.com/",
-   "trust": "unofficial"
-  },
-  {
    "title": "أقوى مراجعة اللغة الإنجليزية الصف الخامس الابتدائي الترم الأول 2026-2027 pdf",
    "url": "https://drive.google.com/uc?export=download&id=1WiEyPXJAj0TGdTCKNG8CWcT3UsY7WGD-",
    "kind": "pdf",
@@ -5660,11 +5715,11 @@
    "direct": true
   },
   {
-   "title": "بالإجابات | مراجعات وامتحانات الصف الخامس الابتدائي الترم الأول 2027 PDF لجميع المواد",
-   "url": "https://www.zakrooly.com/2026/12/g5-term1-revisions-exams.html",
+   "title": "مراجعات وامتحانات الصف السادس الابتدائي الترم الأول 2027 PDF لجميع المواد | مع الحل",
+   "url": "https://www.zakrooly.com/2026/12/g6-term1-revisions-exams.html",
    "kind": "page",
    "stage": "",
-   "grade": 5,
+   "grade": 6,
    "term": 1,
    "host": "zakrooly.com",
    "source": "ذاكرولي",
