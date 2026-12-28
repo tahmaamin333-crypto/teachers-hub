@@ -1,8 +1,9 @@
 name: المذكرات والملخصات
 on:
   schedule:
-    # 12:23 UTC = 2:23 مساءً بتوقيت القاهرة في الشتاء (في الصيف 3:23) — دقيقة غريبة بعيد عن الزحمة
-    - cron: '23 12 * * *'
+    # كل ساعة على الدقيقة ٤٧ بدل كرون واحد 12:23 UTC (جت هب بيأخره ساعات — اتأخر 5 ساعات و٤٥ دقيقة يوم 27).
+    # البوابة بتنفّذ مرة واحدة بس في اليوم بعد 12:23 UTC.
+    - cron: '47 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,33 +16,70 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: بوابة اليوم (مرة واحدة بعد 12:23 UTC)
+        id: gate
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          now = datetime.now(timezone.utc)
+          today = now.date().isoformat()
+          try:
+              last = json.load(open('.notes-gate.json', encoding='utf-8')).get('date', '')
+          except Exception:
+              last = ''
+          after = (now.hour > 12) or (now.hour == 12 and now.minute >= 23)
+          manual = os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch'
+          run = manual or (after and last != today)
+          line = 'UTC now: %s | last run: %s | run: %s' % (now.strftime('%Y-%m-%d %H:%M'), last or '-', run)
+          print(line)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('run=%s\n' % ('true' if run else 'false'))
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+              f.write('\n### بوابة اليوم\n```\n%s\n```\n' % line)
+          PY
+
       - uses: actions/setup-node@v4
+        if: steps.gate.outputs.run == 'true'
         with:
           node-version: '20'
+
       - name: جمع المذكرات
+        if: steps.gate.outputs.run == 'true'
         run: node tools/notes.mjs
         env:
           NOTES_SYNC_URL: ${{ secrets.NOTES_SYNC_URL }}
+
       - name: مزامنة رقم إصدار الملفات في index.html
+        if: steps.gate.outputs.run == 'true'
         run: node scripts/cache-bust.mjs
+
       - name: حفظ المذكرات
+        if: steps.gate.outputs.run == 'true'
         run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          now = datetime.now(timezone.utc)
+          if not ((now.hour > 12) or (now.hour == 12 and now.minute >= 23)):
+              raise SystemExit(0)
+          with open('.notes-gate.json', 'w', encoding='utf-8') as f:
+              json.dump({'date': now.date().isoformat(), 'at': now.strftime('%Y-%m-%dT%H:%M:%SZ')}, f)
+              f.write('\n')
+          PY
           git config user.name "notes-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add notes.json index.html .cache-manifest.json
+          git add notes.json index.html .cache-manifest.json .notes-gate.json
           if git diff --staged --quiet; then
             echo "مفيش مذكرات جديدة"
           else
             git commit -m "تحديث المذكرات والملخصات"
-            if [ "$(git rev-parse --abbrev-ref HEAD)" = "HEAD" ]; then
-              echo "تشغيل تجريبي على برانش: ماتمش الرفع"
-            else
-              ok=0
-              for i in 1 2 3; do
-                git pull --rebase --autostash origin main || { git rebase --abort 2>/dev/null || true; }
-                if git push; then ok=1; break; fi
-                sleep 5
-              done
-              [ "$ok" = "1" ] || { echo "فشل الرفع بعد 3 محاولات"; exit 1; }
-            fi
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin main || { git rebase --abort 2>/dev/null || true; }
+              if git push; then exit 0; fi
+              sleep 5
+            done
+            echo "فشل الرفع بعد 3 محاولات"
+            exit 1
           fi
