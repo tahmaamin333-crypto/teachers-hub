@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-29T14:29:40.626Z",
+ "generatedAt": "2026-12-29T15:28:46.897Z",
  "note": "مذكرات وملخصات ومراجعات للطلبة. كل مذكرة بتفتح على صفحتها عند المصدر الأصلي، والموقع مش بيستضيف نسخة منها.",
- "total": 443,
+ "total": 444,
  "byStage": {
   "ابتدائي": {
-   "total": 223,
+   "total": 224,
    "grades": {
     "1": 33,
     "2": 28,
     "3": 36,
     "4": 45,
     "5": 38,
-    "6": 43
+    "6": 44
    }
   },
   "إعدادي": {
@@ -2659,6 +2659,20 @@
    "source": "قائمة متحققة (Gemini)",
    "sourceUrl": "talepmoaser.com",
    "trust": "verified"
+  },
+  {
+   "title": "مراجعة مستر برين النهائية فى اللغة العربية بالإجابات للصف السادس الابتدائى الترم الاول 2027 pdf",
+   "url": "https://mozkrat.com/dl.php?id=1270",
+   "kind": "pdf",
+   "stage": "ابتدائي",
+   "grade": 6,
+   "term": 1,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/primary-6",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%85%D8%B3%D8%AA%D8%B1-%D8%A8%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
   },
   {
    "title": "مراجعة مستر برين النهائية في التربية الدينية بالإجابات للصف الساس الابتدائى الترم الاول 2027 pdf",
