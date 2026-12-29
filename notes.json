@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-29T07:28:58.022Z",
+ "generatedAt": "2026-12-29T08:28:57.978Z",
  "note": "مذكرات وملخصات ومراجعات للطلبة. كل مذكرة بتفتح على صفحتها عند المصدر الأصلي، والموقع مش بيستضيف نسخة منها.",
- "total": 441,
+ "total": 442,
  "byStage": {
   "ابتدائي": {
-   "total": 221,
+   "total": 222,
    "grades": {
     "1": 33,
     "2": 28,
     "3": 35,
     "4": 45,
     "5": 38,
-    "6": 42
+    "6": 43
    }
   },
   "إعدادي": {
@@ -2836,6 +2836,20 @@
    "sourceUrl": "https://mozkrat.com/grade/primary-6",
    "trust": "unofficial",
    "pageUrl": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%AA%D9%84%D9%85%D9%8A%D8%B0-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
+  },
+  {
+   "title": "نماذج امتحانات سلاح التلميذ مراجعة نهائية فى الرياضيات بالاجابات للصف السادس الابتدائى الترم الاول 2027 pdf",
+   "url": "https://mozkrat.com/dl.php?id=1264",
+   "kind": "pdf",
+   "stage": "ابتدائي",
+   "grade": 6,
+   "term": 1,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/primary-6",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%AA%D9%84%D9%85%D9%8A%D8%B0-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
    "direct": true
   },
   {
