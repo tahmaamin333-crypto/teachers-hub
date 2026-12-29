@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: repo-write
+  group: th-forms-write
   cancel-in-progress: false
 jobs:
   forms:
