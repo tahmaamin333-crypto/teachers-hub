@@ -33,7 +33,7 @@ const CHROME = findChrome();
 const extractExpr = pageId => `(() => {
   const PAGE_ID = ${JSON.stringify(pageId)};
   const tmap = {};
-  const re = /"creation_time":(\\d{9,11})[\\s\\S]{0,1500}?"url":"(https:\\\\\\/\\\\\\/www\\.facebook\\.com\\\\\\/(?:permalink\\.php\\?story_fbid=|[\\w.\\-]+\\/posts\\/)[^"]+)"/g;
+  const re = /"creation_time":(\\d{9,11})[\\s\\S]{0,1500}?"url":"(https:\\\\\\/\\\\\\/www\\.facebook\\.com\\\\\\/(?:permalink\\.php\\?story_fbid=|reel\\/|[\\w.\\-]+\\/posts\\/)[^"]+)"/g;
   for (const s of document.querySelectorAll('script[type="application/json"]')) {
     const txt = s.textContent || '';
     if (txt.indexOf('creation_time') < 0) continue;
@@ -64,7 +64,7 @@ const extractExpr = pageId => `(() => {
       .filter(i => i.src && i.w >= 200)
       .sort((a, b) => b.w * b.h - a.w * a.h);
     out.push({
-      url: mine[0] || reels[0] || '',
+      url: ((vids.length > 0 || reels.length > 0) && reels[0]) ? reels[0] : (mine[0] || reels[0] || ''),
       own: mine.length > 0 || (reels.length > 0 && ownPage),
       isReel: reels.length > 0,
       text: texts[0] || '',
