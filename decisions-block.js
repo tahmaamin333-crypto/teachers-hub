@@ -72,6 +72,23 @@
     return box;
   }
 
+
+  function placeAnchor() {
+    var dpin = document.getElementById('dpin');
+    if (dpin && dpin.parentNode) return dpin;
+    var hb = document.querySelector('#ghome .home-action-buttons');
+    if (hb && hb.parentNode) return hb;
+    var mg = document.getElementById('mgrcards');
+    if (mg && mg.parentNode) return mg;
+    return null;
+  }
+
+  function ensurePlace(box) {
+    var a = placeAnchor();
+    if (!a || !a.parentNode) return;
+    if (box.previousElementSibling !== a) a.parentNode.insertBefore(box, a.nextSibling);
+  }
+
   function mount() {
     var tool = toolFor();
     var h = host();
@@ -91,15 +108,20 @@
     if (!list.length) list = (CACHE.verified || []).slice(0, 4);
     style();
     var box = build(list, tool);
-    var anchor = h.firstElementChild;
-    if (anchor && anchor.nextSibling) h.insertBefore(box, anchor.nextSibling);
-    else h.appendChild(box);
+    var anchor = placeAnchor();
+    if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor.nextSibling);
+    else {
+      var first = h.firstElementChild;
+      if (first && first.nextSibling) h.insertBefore(box, first.nextSibling);
+      else h.appendChild(box);
+    }
   }
 
   var last = '';
   function tick() {
     var key = location.pathname + location.hash;
-    if (key === last && document.getElementById('decb')) return;
+    var box = document.getElementById('decb');
+    if (key === last && box) { ensurePlace(box); return; }
     last = key;
     setTimeout(mount, 400);
   }
