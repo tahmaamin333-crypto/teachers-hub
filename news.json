@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T06:05:17.855Z",
+ "generatedAt": "2026-12-30T14:11:40.992Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,8 +19,9 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "ok",
-   "count": 5
+   "status": "unreachable",
+   "count": 0,
+   "note": "HTTP 0"
   },
   {
    "id": "eltalim",
@@ -58,6 +59,15 @@
   }
  ],
  "items": [
+  {
+   "title": "جامعة القاهرة تعزز شراكاتها البحثية مع 180 مجموعة شركات مصرية ودولية",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/30/3101424/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%B4%D8%B1%D8%A7%D9%83%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%D9%8A%D8%A9-%D9%85%D8%B9-180-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%88%D8%AF%D9%88%D9%84%D9%8A%D8%A9#education-latestNews",
+   "date": "2026-12-30T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/30/2026_12_30_12_33_15_42.webp",
+   "excerpt": "تقرير بريطاني يرصد تعاون جامعة القاهرة مع 180 مجموعة شركات خلال الفترة من 2021 إلى 2025 من خلال 343 عمل ا بحثي ا مشترك ا في قطاعات صناعية وتكنولوجية متنوعة | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
   {
    "title": "نائب رئيس جامعة القاهرة يكشف 3 سيناريوهات لمستقبل مصر المناخي",
    "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/30/3101290/%D9%86%D8%A7%D8%A6%D8%A8-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-3-%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE%D9%8A#education-latestNews",
@@ -158,13 +168,13 @@
    "sourceId": "masrawy"
   },
   {
-   "title": "34 سريرًا وغرفتا عمليات.. كيف يقدم قصر العيني رعاية متكاملة لمرضى الحروق؟",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/28/3100312/34-%D8%B3%D8%B1%D9%8A%D8%B1-%D8%A7-%D9%88%D8%BA%D8%B1%D9%81%D8%AA%D8%A7-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%83%D9%8A%D9%81-%D9%8A%D9%82%D8%AF%D9%85-%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%8A-%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D9%85%D8%B1%D8%B6%D9%89-%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%82-#education-latestNews",
-   "date": "2026-12-28T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/7/22/2026_7_22_1_10_41_651.webp",
-   "excerpt": "مركز علاج الحروق بمستشفى الطوارئ والحروق 185 يضم 34 سرير ا وغرفتي عمليات و3 غرف للغيار المائي ويقدم خدمات علاجية متكاملة تشمل الرعاية الحرجة والتدخلات الجراحية والتأهيل الجسدي والد | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
+   "title": "تحديث وزير التعليم يتفقد مشروعات إنشائية بالمرج لإنهاء نظام الفترات الدراسية المسائية",
+   "url": "https://edu-news.org/ar/news/2026-12-30/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%8A%D8%AA%D9%81%D9%82%D8%AF-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A5%D9%86%D8%B4%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%B1%D8%AC-%D9%84%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A7/",
+   "date": null,
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "أجرى وزير التربية والتعليم جولة ميدانية بمنطقة المرج لمتابعة إنشاء 8 مدارس جديدة، ضمن خطة الوزارة للقضاء على نظام الفترتين بالمرحلة الابتدائية.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
   },
   {
    "title": "تحديث وزارة الداخلية وتعليم الكبار توقعان بروتوكولاً لاستحداث مجال لمحو الأمية الرقمية",
@@ -287,8 +297,8 @@
    "title": "تحديث تفاصيل مواعيد امتحانات منتصف العام لصفوف النقل والشهادة الإعدادية",
    "url": "https://edu-news.org/ar/news/2026-12-26/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D9%86%D8%AA%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D8%B5%D9%81%D9%88%D9%81-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D9%88%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "أعلنت وزارة التربية والتعليم والمديريات التعليمية تفاصيل مواعيد امتحانات الفصل الدراسي الأول لصفوف النقل والشهادة الإعدادية للعام الدراسي 2026 / 2027.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -381,33 +391,6 @@
    "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
-  },
-  {
-   "title": "تحديث وزير التعليم العالي يشهد ختام مؤتمر رابطة العلماء المصريين الأمريكيين بجامعة النيل الأهلية",
-   "url": "https://edu-news.org/ar/news/2026-12-25/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%8A%D8%B4%D9%87%D8%AF-%D8%AE%D8%AA%D8%A7%D9%85-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86-%D8%A7/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
-  },
-  {
-   "title": "حصاد 2026.. جامعة بورسعيد ترسخ حضورها على خريطة التصنيفات الدولية وتحصد مراكز متقدمة في أبرز التصنيفات العالمية والعربية",
-   "url": "https://taleemalyoum.com/%d8%ad%d8%b5%d8%a7%d8%af-2026-%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a8%d9%88%d8%b1%d8%b3%d8%b9%d9%8a%d8%af-%d8%aa%d8%b1%d8%b3%d8%ae-%d8%ad%d8%b6%d9%88%d8%b1%d9%87%d8%a7-%d8%b9%d9%84%d9%89-%d8%ae%d8%b1/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "التعليم اليوم",
-   "sourceId": "taleem-alyoum"
-  },
-  {
-   "title": "مستشفى «500500» بجامعة القاهرة يحصد التقييم الذهبي للمستشفيات الخضراء واعتماد الهرم الأخضر",
-   "url": "https://taleemalyoum.com/%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-500500-%d8%a8%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d9%8a%d8%ad%d8%b5%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%8a%d9%8a/",
-   "date": null,
-   "image": null,
-   "excerpt": "",
-   "source": "التعليم اليوم",
-   "sourceId": "taleem-alyoum"
   }
  ]
 }
