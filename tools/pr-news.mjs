@@ -142,7 +142,14 @@ async function grabPage(b, page) {
       ts, pageId: page.id, source: page.short, sourceName: page.name
     });
   }
-  posts.sort((a, b2) => (b2.ts || 0) - (a.ts || 0));
+  // البوستات اللي تاريخها مش معروف (زي الريلز) بنعتبرها الأحدث، لأن فيد الصفحة بيرجع الأحدث الأول.
+  posts.sort((a, b2) => {
+    const ta = a.ts || 0, tb = b2.ts || 0;
+    if (!ta && !tb) return 0;
+    if (!ta) return -1;
+    if (!tb) return 1;
+    return tb - ta;
+  });
   return posts;
 }
 
@@ -177,7 +184,11 @@ async function main() {
   const norm = t => String(t || '').replace(/\s+/g, ' ').trim().slice(0, 90);
   for (const page of PAGES) {
     const mine = all.filter(p => (p.pageId || PAGES[0].id) === page.id)
-      .sort((x, y) => new Date(y.publishedAt || (y.ts || 0) * 1000) - new Date(x.publishedAt || (x.ts || 0) * 1000));
+      .sort((x, y) => {
+        const tx = x.publishedAt ? new Date(x.publishedAt).getTime() : (x.ts ? x.ts * 1000 : Infinity);
+        const ty = y.publishedAt ? new Date(y.publishedAt).getTime() : (y.ts ? y.ts * 1000 : Infinity);
+        return ty - tx;
+      });
     for (const p of mine) {
       const k = norm(p.text || p.title);
       if (k && seenText.has(k)) continue; // نفس الخبر منشور على الصفحتين — نعرضه مرة واحدة
