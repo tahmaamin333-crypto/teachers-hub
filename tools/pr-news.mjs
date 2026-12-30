@@ -45,16 +45,32 @@ const extractExpr = pageId => `(() => {
   }
   const out = [];
   for (const el of document.querySelectorAll('div[role="article"]')) {
-    const as = [...el.querySelectorAll('a[href*="story_fbid="], a[href*="/posts/"]')]
+    const as = [...el.querySelectorAll('a[href*="story_fbid="], a[href*="/posts/"], a[href*="/reel/"]')]
       .map(a => a.href.split('&__')[0]).filter(Boolean);
     const mine = as.filter(h => h.indexOf(PAGE_ID) >= 0);
+    const reels = as.filter(h => h.indexOf('/reel/') >= 0);
+    const ownPage = (el.innerHTML || '').indexOf(PAGE_ID) >= 0;
+    const vids = [...el.querySelectorAll('video')].map(v => ({
+      src: v.currentSrc || v.src || '',
+      poster: v.poster || '',
+      dur: Number(v.duration) || 0,
+      w: Number(v.videoWidth) || 0,
+      h: Number(v.videoHeight) || 0
+    }));
     const texts = [...el.querySelectorAll('div[dir="auto"]')]
       .map(d => (d.innerText || '').trim()).filter(t => t.length > 20);
     const imgs = [...el.querySelectorAll('img[src*="scontent"], img[src*="fbcdn"]')]
       .map(i => ({ src: i.currentSrc || i.src, w: i.naturalWidth || 0, h: i.naturalHeight || 0 }))
       .filter(i => i.src && i.w >= 200)
       .sort((a, b) => b.w * b.h - a.w * a.h);
-    out.push({ url: mine[0] || '', own: mine.length > 0, text: texts[0] || '', img: imgs[0] || null });
+    out.push({
+      url: mine[0] || reels[0] || '',
+      own: mine.length > 0 || (reels.length > 0 && ownPage),
+      isReel: reels.length > 0,
+      text: texts[0] || '',
+      img: imgs[0] || null,
+      vid: vids[0] || null
+    });
   }
   return { posts: out, times: tmap };
 })()`;
@@ -109,14 +125,22 @@ async function grabPage(b, page) {
   const posts = [];
   const seen = new Set();
   for (const p of own) {
-    const m = p.url.match(/story_fbid=([^&]+)/) || p.url.match(/\/posts\/([^/?]+)/);
+    const m = p.url.match(/story_fbid=([^&]+)/) || p.url.match(/\/posts\/([^/?]+)/) || p.url.match(/\/reel\/(\d+)/);
     const key = m ? m[1] : p.url;
     if (!key || seen.has(key)) continue;
     seen.add(key);
     let ts = null;
     for (const [k, v] of Object.entries(data.times || {})) { if (k.indexOf(p.url) === 0 || p.url.indexOf(k.split('?')[0]) === 0) { ts = v; break; } }
     const text = p.text.replace(/\s+/g, ' ').replace(/[\u2026.]*\s*عرض المزيد\s*$/, '').trim();
-    posts.push({ id: key, url: p.url, text, img: p.img ? p.img.src : null, ts, pageId: page.id, source: page.short, sourceName: page.name });
+    const isVideo = !!(p.vid || p.isReel);
+    posts.push({
+      id: key, url: p.url, text,
+      img: p.img ? p.img.src : null,
+      video: isVideo ? p.url : null,
+      duration: isVideo && p.vid && p.vid.dur > 0 ? Math.round(p.vid.dur) : null,
+      kind: isVideo ? 'فيديو' : 'صورة',
+      ts, pageId: page.id, source: page.short, sourceName: page.name
+    });
   }
   posts.sort((a, b2) => (b2.ts || 0) - (a.ts || 0));
   return posts;
@@ -142,7 +166,10 @@ async function main() {
   for (const old of prev) {
     if (!old || !old.id || !old.url || !old.text) continue;
     const k = (old.pageId || PAGES[0].id) + '|' + old.id;
-    if (!byId.has(k)) { if (old.image && !fs.existsSync(old.image)) old.image = null; byId.set(k, { ...old, prev: true }); }
+    if (!byId.has(k)) {
+      if (old.image && !fs.existsSync(old.image)) old.image = null;
+      byId.set(k, { ...old, prev: true });
+    }
   }
   const all = [...byId.values()];
   const ordered = [];
@@ -182,6 +209,7 @@ async function main() {
     out.push({
       id: p.id, source: p.source || PAGES[0].short, sourceName: p.sourceName || PAGES[0].name, pageId: p.pageId || PAGES[0].id,
       title, text: (p.text || '').slice(0, 600), url: p.url, image,
+      video: p.video || null, duration: p.duration || null, kind: p.kind || 'صورة',
       publishedAt: p.publishedAt || (p.ts ? new Date(p.ts * 1000).toISOString() : null)
     });
   }
