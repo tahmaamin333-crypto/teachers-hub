@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>استفسارات الملتقى والقرارات — بوابة إدارة العياط التعليمية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#5b2a9e;--purple-d:#3f1c72;--purple-l:#f1ecfa;--orange:#f08a24;--ink:#1d1b26;--muted:#6b6880;--bg:#f5f4f9;--card:#fff;--line:#e5e2ef;--ok:#137a4b;--warn:#b45309}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;font-size:17px;line-height:1.9}
+a{color:var(--purple)}
+header{background:linear-gradient(90deg,var(--purple),#7a3fc0);color:#fff;padding:16px 20px}
+header .in{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+header b{font-size:20px}
+header nav a{color:#fff;text-decoration:none;font-size:14px;opacity:.9;margin-inline-start:12px}
+.wrap{max-width:1000px;margin:0 auto;padding:16px}
+.lead{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:14px}
+.lead p{margin:6px 0;color:var(--muted);font-size:15px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tabs button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 16px;font-family:inherit;font-size:15px;cursor:pointer}
+.tabs button.on{background:var(--purple);color:#fff;border-color:var(--purple)}
+.search{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:16px;margin-bottom:14px}
+h2.sec{font-size:19px;color:var(--purple-d);margin:22px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--purple-l)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.q{font-weight:700;color:var(--ink);margin:0 0 8px}
+.a{white-space:pre-wrap;margin:0 0 8px;font-size:16px}
+.by{font-size:13px;color:var(--ok);font-weight:700}
+.badge{display:inline-block;background:var(--purple-l);color:var(--purple-d);border-radius:999px;padding:2px 10px;font-size:12px;margin-inline-start:6px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+th{background:var(--purple-l);color:var(--purple-d)}
+tr:last-child td{border-bottom:0}
+.tag{font-size:12px;border-radius:999px;padding:2px 8px;background:#eef7f0;color:var(--ok)}
+.tag.no{background:#fdf2e6;color:var(--warn)}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 10px}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="in">
+    <b>💬 استفسارات الملتقى والقرارات</b>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="finance.html">التوجيه المالي</a>
+      <a href="references.html">المراجع والإجراءات</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="lead">
+    <p><b>مصدر الإجابات:</b> كلام الأستاذ سليمان صندوق في جروب «ملتقى الموجهين الماليين والإداريين» على واتساب — منقول حرفيًا، ومكتوب جنبه تاريخ كلامه.</p>
+    <p><b>قاعدة:</b> مفيش إجابة من عندنا. السؤال اللي لسه مالهوش رد منه متسجل في تبويب «محتاج رد».</p>
+    <p id="meta"></p>
+  </div>
+
+  <input class="search" id="q" placeholder="ابحث في الأسئلة والإجابات والقرارات…">
+  <div class="tabs">
+    <button data-tab="qa" class="on">الاستفسارات</button>
+    <button data-tab="dec">قاعدة القرارات</button>
+    <button data-tab="need">محتاج رد</button>
+  </div>
+
+  <div id="tab-qa"></div>
+  <div id="tab-dec" class="hide"></div>
+  <div id="tab-need" class="hide"></div>
+</div>
+<footer>بوابة إدارة العياط التعليمية — آخر تحديث: <span id="upd"></span></footer>
+
+<script>
+(function(){
+  var state={qa:null,dec:null,tab:'qa',term:''};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function load(url){return fetch(url,{cache:'no-store'}).then(function(r){return r.json()})}
+
+  function renderQA(){
+    var box=document.getElementById('tab-qa');
+    if(!state.qa){box.innerHTML='<p>جاري التحميل…</p>';return}
+    var term=state.term;
+    var html='';
+    state.qa.topics.forEach(function(t){
+      var items=t.items.filter(function(it){
+        if(!term) return true;
+        var s=(it.q+' '+it.a).toLowerCase();
+        return s.indexOf(term)>=0;
+      });
+      if(!items.length) return;
+      html+='<h2 class="sec">'+esc(t.topic)+'</h2>';
+      items.forEach(function(it){
+        html+='<div class="card"><p class="q">'+esc(it.q)+'</p><p class="a">'+esc(it.a)+'</p>'
+            +'<div class="by">— من كلام '+esc(it.by)+'، '+esc(it.dateAr)+'</div></div>';
+      });
+    });
+    box.innerHTML=html||'<p>مفيش نتايج مطابقة.</p>';
+  }
+
+  function renderDec(){
+    var box=document.getElementById('tab-dec');
+    if(!state.dec){box.innerHTML='<p>جاري التحميل…</p>';return}
+    var term=state.term;
+    var v=state.dec.verified.filter(function(d){
+      if(!term) return true;
+      return (d.num+' '+d.title+' '+(d.year||'')).toLowerCase().indexOf(term)>=0;
+    });
+    var html='<h2 class="sec">قرارات ونشرات اتأكدت من مصدر</h2>';
+    html+='<table><thead><tr><th>القرار</th><th>الموضوع</th><th>التاريخ</th><th>المصدر</th></tr></thead><tbody>';
+    v.forEach(function(d){
+      html+='<tr><td><b>'+esc(d.num)+(d.year?(' / '+esc(d.year)):'')+'</b></td><td>'+esc(d.title)+'</td><td>'+esc(d.date||'—')+'</td>'
+          +'<td><a href="'+esc(d.source)+'" target="_blank" rel="noopener">'+esc(d.sourceName)+'</a></td></tr>';
+    });
+    if(!v.length) html+='<tr><td colspan="4">مفيش نتايج مطابقة.</td></tr>';
+    html+='</tbody></table>';
+
+    var u=state.dec.unverified.filter(function(d){
+      if(!term) return true;
+      return (d.num+' '+d.chatSays).toLowerCase().indexOf(term)>=0;
+    });
+    html+='<h2 class="sec">مصدره مش موجود (متسجلش كأنه مؤكد)</h2>';
+    html+='<table><thead><tr><th>اللي اتقال في الجروب</th><th>الموضوع</th><th>الملاحظة</th></tr></thead><tbody>';
+    u.forEach(function(d){
+      html+='<tr><td>'+esc(d.num)+'</td><td>'+esc(d.chatSays)+'</td><td>'+esc(d.why)+' <span class="tag no">مصدر مش موجود</span></td></tr>';
+    });
+    if(!u.length) html+='<tr><td colspan="3">مفيش.</td></tr>';
+    html+='</tbody></table>';
+    box.innerHTML=html;
+  }
+
+  function renderNeed(){
+    var box=document.getElementById('tab-need');
+    if(!state.qa){box.innerHTML='<p>جاري التحميل…</p>';return}
+    var term=state.term;
+    var list=(state.qa.needsAnswer||[]).filter(function(x){
+      return !term || x.q.toLowerCase().indexOf(term)>=0;
+    });
+    var html='<h2 class="sec">أسئلة اتكررت ومفيش عليها رد من أ. سليمان</h2>';
+    if(!list.length){box.innerHTML=html+'<p>مفيش أسئلة في القايمة.</p>';return}
+    html+='<table><thead><tr><th>السؤال</th><th>اتكرر</th><th>آخر مرة</th></tr></thead><tbody>';
+    list.forEach(function(x){
+      html+='<tr><td>'+esc(x.q)+'</td><td>'+esc(x.times)+' مرة</td><td>'+esc(x.last)+'</td></tr>';
+    });
+    html+='</tbody></table>';
+    box.innerHTML=html;
+  }
+
+  function show(tab){
+    state.tab=tab;
+    ['qa','dec','need'].forEach(function(t){
+      document.getElementById('tab-'+t).classList.toggle('hide',t!==tab);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.tabs button'),function(b){
+      b.classList.toggle('on',b.getAttribute('data-tab')===tab);
+    });
+    if(tab==='qa') renderQA(); else if(tab==='dec') renderDec(); else renderNeed();
+  }
+
+  document.querySelector('.tabs').addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return; show(b.getAttribute('data-tab'));
+  });
+  document.getElementById('q').addEventListener('input',function(e){
+    state.term=(e.target.value||'').trim().toLowerCase();
+    show(state.tab);
+  });
+
+  Promise.all([load('istifsarat.json').catch(function(){return null}),load('decisions.json').catch(function(){return null})])
+    .then(function(res){
+      state.qa=res[0]; state.dec=res[1];
+      if(state.qa){
+        document.getElementById('upd').textContent=state.qa.updated||'';
+        var n=0; state.qa.topics.forEach(function(t){n+=t.items.length});
+        document.getElementById('meta').textContent='عدد الأسئلة الموثقة: '+n+' — عدد الأقسام: '+state.qa.topics.length;
+      }
+      show('qa');
+    });
+})();
+</script>
+</body>
+</html>
