@@ -3,7 +3,7 @@
 (function () {
   var CARDS = [
     { src: "mgr-followup.jpg", cap: "كروت متابعات مدير عام الإدارة" },
-    { src: "deputy-followup.jpg", cap: "كروت متابعات وكيل الإدارة — الأستاذ أحمد قاسم" }
+    { src: "deputy-followup.jpg?v=2", cap: "كروت متابعات وكيل الإدارة — الأستاذ أحمد قاسم" }
   ];
 
   var CSS = ""
