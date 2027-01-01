@@ -1,17 +1,17 @@
 {
- "generatedAt": "2027-01-01T02:29:52.209Z",
+ "generatedAt": "2027-01-01T03:30:12.911Z",
  "note": "مذكرات وملخصات ومراجعات للطلبة. كل مذكرة بتفتح على صفحتها عند المصدر الأصلي، والموقع مش بيستضيف نسخة منها.",
- "total": 483,
+ "total": 484,
  "byStage": {
   "ابتدائي": {
-   "total": 248,
+   "total": 249,
    "grades": {
     "1": 34,
     "2": 30,
     "3": 39,
     "4": 51,
     "5": 45,
-    "6": 49
+    "6": 50
    }
   },
   "غير محدد": {
@@ -3082,6 +3082,20 @@
    "sourceUrl": "https://mozkrat.com/grade/primary-6",
    "trust": "unofficial",
    "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%81%D9%88%D9%82-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7%D8%AD%D9%85%D8%AF-%D9%81%D8%B1%D8%AC",
+   "direct": true
+  },
+  {
+   "title": "مذكرة المتفوق مراجعة نهائية في الرياضيات بالاجابات للصف السادس الابتدائي الترم الاول 2027 pdf اعداد مستر/عمرو الهادي",
+   "url": "https://mozkrat.com/dl.php?id=1305",
+   "kind": "pdf",
+   "stage": "ابتدائي",
+   "grade": 6,
+   "term": 1,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/primary-6",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%81%D9%88%D9%82-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D9%85%D8%B3%D8%AA%D8%B1-%D8%B9%D9%85%D8%B1%D9%88-%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D9%8A",
    "direct": true
   },
   {
