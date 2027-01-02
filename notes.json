@@ -1,15 +1,15 @@
 {
- "generatedAt": "2027-01-02T13:30:36.923Z",
+ "generatedAt": "2027-01-02T14:24:55.909Z",
  "note": "مذكرات وملخصات ومراجعات للطلبة. كل مذكرة بتفتح على صفحتها عند المصدر الأصلي، والموقع مش بيستضيف نسخة منها.",
- "total": 501,
+ "total": 498,
  "byStage": {
   "ابتدائي": {
-   "total": 260,
+   "total": 259,
    "grades": {
     "1": 34,
     "2": 30,
     "3": 39,
-    "4": 61,
+    "4": 60,
     "5": 44,
     "6": 52
    }
@@ -23,9 +23,9 @@
    }
   },
   "ثانوي": {
-   "total": 71,
+   "total": 69,
    "grades": {
-    "1": 29,
+    "1": 27,
     "2": 23,
     "3": 17,
     "?": 2
@@ -47,32 +47,32 @@
   {
    "url": "https://mozkrat.com/grade/primary-1",
    "note": "مذكرات - صفحة صف",
-   "status": "ok",
-   "found": 12
+   "status": "unreachable",
+   "found": 0
   },
   {
    "url": "https://mozkrat.com/grade/primary-4",
    "note": "مذكرات - صفحة صف",
-   "status": "ok",
-   "found": 13
+   "status": "unreachable",
+   "found": 0
   },
   {
    "url": "https://mozkrat.com/grade/prep-1",
    "note": "مذكرات - صفحة صف",
-   "status": "ok",
-   "found": 12
+   "status": "unreachable",
+   "found": 0
   },
   {
    "url": "https://mozkrat.com/grade/secondary-1",
    "note": "مذكرات - صفحة صف",
-   "status": "ok",
-   "found": 14
+   "status": "unreachable",
+   "found": 0
   },
   {
    "url": "https://mozakira.com/",
    "note": "مذكرة",
-   "status": "ok",
-   "found": 2
+   "status": "unreachable",
+   "found": 0
   },
   {
    "url": "https://www.zakrooly.com/",
@@ -1636,20 +1636,6 @@
    "sourceUrl": "https://mozkrat.com/grade/primary-4",
    "trust": "unofficial",
    "pageUrl": "https://mozkrat.com/preview/60-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D9%84%D8%BA%D8%A9-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D9%85%D8%B3%D8%AA%D8%B1-%D9%85%D8%AD%D9%85%D8%AF-%D8%B3%D8%B9%D9%8A%D8%AF",
-   "direct": true
-  },
-  {
-   "title": "60 امتحان لغة انجليزية بالاجابات للصف الرابع الابتدائى الترم الاول 2027 pdf اعداد مستر/محمد سعيد",
-   "url": "https://mozkrat.com/dl.php?id=1269",
-   "kind": "pdf",
-   "stage": "ابتدائي",
-   "grade": 4,
-   "term": 1,
-   "host": "mozkrat.com",
-   "source": "مذكرات - صفحة صف",
-   "sourceUrl": "https://mozkrat.com/grade/primary-4",
-   "trust": "unofficial",
-   "pageUrl": "https://mozkrat.com/file/60-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D9%84%D8%BA%D8%A9-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D9%85%D8%B3%D8%AA%D8%B1-%D9%85%D8%AD%D9%85%D8%AF-%D8%B3%D8%B9%D9%8A%D8%AF",
    "direct": true
   },
   {
@@ -5277,140 +5263,6 @@
    "trust": "verified"
   },
   {
-   "title": "تحميل 35 قطعة نحو متوقعة بالإجابات الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1JLip89ZGa2N4ia9XlipQxH51FI3pVK08",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/35-expected-nahw-passages-answers-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تحميل أهم 100 سؤال في المشتقات لغة عربية الصف الثالث الإعدادي الترم الأول نظام جديد PDF بالإجابات",
-   "url": "https://drive.google.com/uc?export=download&id=1WYUwOZJpj-0zuuBc1uhK9XXpWElhxfyH",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/100-questions-moshtaqat-arabic-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تحميل إجابات كل قطع النحو الواردة في كتاب التقييمات الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1H-AZzC7wo96-QDnI2KNEcPBOYn0pk8Tk",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/answers-all-nahw-passages-assessments-book-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تحميل إجابة تقييمات الوحدة الأولى والثانية علوم الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1lDG7C__3hU4CYkMRrRFAxpK240oChOMQ",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit1-unit2-assessments-science-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تحميل إجابة تقييمات الوحدة الأولى والثانية والثالثة دراسات اجتماعية الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1W_9JAMpGa-A03wZG85VJQQwd0Y1s82ie",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit1-unit2-unit3-assessments-social-studies-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تحميل إجابة تقييمات الوحدة الثانية لغة عربية الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1tdAVZ6OfdHNWGZcywXz3mV2pqgMq5BHb",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit2-assessments-arabic-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "تحميل إجابة كتاب تقييمات اللغة الإنجليزية الصف الثالث الإعدادي الترم الأول PDF",
-   "url": "https://drive.google.com/uc?export=download&id=1ZZC2P2I_7e5kKvrydHoNGLesY1m1V2MR",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "ktateeb.com",
-   "source": "كتاتيب",
-   "sourceUrl": "https://www.ktateeb.com/",
-   "trust": "unofficial",
-   "pageUrl": "https://www.ktateeb.com/2026/11/answers-english-assessments-book-prep3-term1.html",
-   "direct": true
-  },
-  {
-   "title": "حل تقييمات Math تالتة إعدادي لغات ترم أول PDF | ملازمي",
-   "url": "https://malazemy.com/file/%D8%AD%D9%84-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%81%D9%8A%D8%A9-%D9%85%D8%A7%D8%AB-math-%D8%AA%D8%A7%D9%84%D8%AA%D8%A9-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-79",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "malazemy.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "malazemy.com",
-   "trust": "verified"
-  },
-  {
-   "title": "علوم ثالثة اعدادى ٢٠٢٧ ترم اول | PDF",
-   "url": "https://www.scribd.com/document/1066007718/%D8%B9%D9%84%D9%88%D9%85-%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%89-%D9%A2%D9%A0%D9%A2%D9%A7-%D8%AA%D8%B1%D9%85-%D8%A7%D9%88%D9%84",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
-  },
-  {
-   "title": "كتاب تقييمات علوم تالتة إعدادي ترم أول PDF | ملازمي",
-   "url": "https://malazemy.com/file/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9-%D9%84%D9%85%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-86",
-   "kind": "page",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "malazemy.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "malazemy.com",
-   "trust": "verified"
-  },
-  {
    "title": "مذكرة البركان مراجعة نهائية في الدراسات الاجتماعية بالاجابات للصف الثالث الاعدادي الترم الاول 2027 pdf اعداد الاستاذ/ محمد عبدالصبور",
    "url": "https://mozkrat.com/dl.php?id=1249",
    "kind": "pdf",
@@ -6021,20 +5873,6 @@
    "direct": true
   },
   {
-   "title": "المراجعة نهائية في اللغة العربية بالاجابات للصف الاول الثانوي الترم الاول 2027 pdf اعداد الاستاذ محمد صلاح الجزء الثاني",
-   "url": "https://mozkrat.com/dl.php?id=961",
-   "kind": "pdf",
-   "stage": "ثانوي",
-   "grade": 1,
-   "term": 1,
-   "host": "mozkrat.com",
-   "source": "مذكرات - صفحة صف",
-   "sourceUrl": "https://mozkrat.com/grade/secondary-1",
-   "trust": "unofficial",
-   "pageUrl": "https://mozkrat.com/preview/%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A",
-   "direct": true
-  },
-  {
    "title": "بالإجابات .. مراجعات وامتحانات الصف الأول الابتدائي الترم الأول 2027 PDF لجميع المواد",
    "url": "https://www.zakrooly.com/2026/12/g1-term1-revisions-exams.html",
    "kind": "page",
@@ -6141,20 +5979,6 @@
    "source": "قائمة متحققة (Gemini)",
    "sourceUrl": "scribd.com",
    "trust": "verified"
-  },
-  {
-   "title": "مراجعة الاستاذ محمد صلاح النهائية في اللغة العربية بالاجابات للصف الاول الثانوي الترم الاول 2027 pdf الجزء الاول",
-   "url": "https://mozkrat.com/dl.php?id=960",
-   "kind": "pdf",
-   "stage": "ثانوي",
-   "grade": 1,
-   "term": 1,
-   "host": "mozkrat.com",
-   "source": "مذكرات - صفحة صف",
-   "sourceUrl": "https://mozkrat.com/grade/secondary-1",
-   "trust": "unofficial",
-   "pageUrl": "https://mozkrat.com/preview/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-%D8%A7%D9%84%D8%A7%D9%88%D9%84",
-   "direct": true
   },
   {
    "title": "مراجعة الجهبذ في التربية الدينية بالاجابات للصف الاول الثانوي الترم الاول 2027 pdf اعداد الاستاذ/مصطفى صيام",
@@ -6463,18 +6287,6 @@
    "direct": true
   },
   {
-   "title": "المراجعة النهائية لأهم الأسئلة المتوقعة وإجاباتها لمادة الأحياء للصف الثاني الثانوي الترم",
-   "url": "https://www.scribd.com/document/905505637/%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D8%A3%D9%87%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D9%88%D8%A5%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA%D9%87%D8%A7-%D9%84%D9%85%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D9%8A%D8%A7%D8%A1-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-Mozkrty-com",
-   "kind": "page",
-   "stage": "ثانوي",
-   "grade": 2,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
-  },
-  {
    "title": "بالإجابات .. مراجعات وامتحانات الصف الثاني الابتدائي الترم الأول 2027 PDF لجميع المواد",
    "url": "https://www.zakrooly.com/2026/12/g2-term1-revisions-exams.html",
    "kind": "page",
@@ -6569,30 +6381,6 @@
    "trust": "verified",
    "pageUrl": "https://drive.google.com/file/d/15QFVrVtiMFwQjCsGcheUCDyUD-DZpmai/preview",
    "direct": true
-  },
-  {
-   "title": "مذكرة إنجليزي للصف الثاني الثانوي الترم الأول - موقع ملزمتي | PDF",
-   "url": "https://www.scribd.com/document/666410047/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%85%D9%88%D9%82%D8%B9-%D9%85%D9%84%D8%B2%D9%85%D8%AA%D9%8A",
-   "kind": "page",
-   "stage": "ثانوي",
-   "grade": 2,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
-  },
-  {
-   "title": "مراجعة جبر وتفاضل وحساب مثلثات للصف الثاني الثانوي الترم الاول مستر علاء الطاهر | PDF",
-   "url": "https://www.scribd.com/document/748238564/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%AC%D8%A8%D8%B1-%D9%88%D8%AA%D9%81%D8%A7%D8%B6%D9%84-%D9%88%D8%AD%D8%B3%D8%A7%D8%A8-%D9%85%D8%AB%D9%84%D8%AB%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D9%85%D8%B3%D8%AA%D8%B1-%D8%B9%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%B7%D8%A7%D9%87%D8%B1",
-   "kind": "page",
-   "stage": "ثانوي",
-   "grade": 2,
-   "term": 1,
-   "host": "scribd.com",
-   "source": "قائمة متحققة (Gemini)",
-   "sourceUrl": "scribd.com",
-   "trust": "verified"
   },
   {
    "title": "ملخص الرياضة البحته Math United في الرياضيات الثاني الثانوي الترم الأول 2026-2027 - الصف ا",
@@ -6803,6 +6591,188 @@
    "direct": true
   },
   {
+   "title": "بالإجابات .. مراجعات وامتحانات الصف الثالث الابتدائي الترم الأول 2027 PDF لجميع المواد",
+   "url": "https://www.zakrooly.com/2026/12/g3-term1-revisions-exams.html",
+   "kind": "page",
+   "stage": "",
+   "grade": 3,
+   "term": 1,
+   "host": "zakrooly.com",
+   "source": "ذاكرولي",
+   "sourceUrl": "https://www.zakrooly.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "تحميل 35 قطعة نحو متوقعة بالإجابات الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1JLip89ZGa2N4ia9XlipQxH51FI3pVK08",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/35-expected-nahw-passages-answers-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تحميل أهم 100 سؤال في المشتقات لغة عربية الصف الثالث الإعدادي الترم الأول نظام جديد PDF بالإجابات",
+   "url": "https://drive.google.com/uc?export=download&id=1WYUwOZJpj-0zuuBc1uhK9XXpWElhxfyH",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/100-questions-moshtaqat-arabic-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تحميل إجابات كل قطع النحو الواردة في كتاب التقييمات الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1H-AZzC7wo96-QDnI2KNEcPBOYn0pk8Tk",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/answers-all-nahw-passages-assessments-book-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تحميل إجابة تقييمات الوحدة الأولى والثانية علوم الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1lDG7C__3hU4CYkMRrRFAxpK240oChOMQ",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit1-unit2-assessments-science-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تحميل إجابة تقييمات الوحدة الأولى والثانية والثالثة دراسات اجتماعية الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1W_9JAMpGa-A03wZG85VJQQwd0Y1s82ie",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit1-unit2-unit3-assessments-social-studies-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تحميل إجابة تقييمات الوحدة الثانية لغة عربية الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1tdAVZ6OfdHNWGZcywXz3mV2pqgMq5BHb",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/answers-unit2-assessments-arabic-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "تحميل إجابة كتاب تقييمات اللغة الإنجليزية الصف الثالث الإعدادي الترم الأول PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1ZZC2P2I_7e5kKvrydHoNGLesY1m1V2MR",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial",
+   "pageUrl": "https://www.ktateeb.com/2026/11/answers-english-assessments-book-prep3-term1.html",
+   "direct": true
+  },
+  {
+   "title": "حل تقييمات Math تالتة إعدادي لغات ترم أول PDF | ملازمي",
+   "url": "https://malazemy.com/file/%D8%AD%D9%84-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%81%D9%8A%D8%A9-%D9%85%D8%A7%D8%AB-math-%D8%AA%D8%A7%D9%84%D8%AA%D8%A9-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-79",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "malazemy.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "malazemy.com",
+   "trust": "verified"
+  },
+  {
+   "title": "علوم ثالثة اعدادى ٢٠٢٧ ترم اول | PDF",
+   "url": "https://www.scribd.com/document/1066007718/%D8%B9%D9%84%D9%88%D9%85-%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%89-%D9%A2%D9%A0%D9%A2%D9%A7-%D8%AA%D8%B1%D9%85-%D8%A7%D9%88%D9%84",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
+   "title": "كتاب تقييمات علوم تالتة إعدادي ترم أول PDF | ملازمي",
+   "url": "https://malazemy.com/file/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9-%D9%84%D9%85%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%AA%D8%B1%D9%85-86",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "malazemy.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "malazemy.com",
+   "trust": "verified"
+  },
+  {
+   "title": "المراجعة النهائية لأهم الأسئلة المتوقعة وإجاباتها لمادة الأحياء للصف الثاني الثانوي الترم",
+   "url": "https://www.scribd.com/document/905505637/%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D8%A3%D9%87%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D9%88%D8%A5%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA%D9%87%D8%A7-%D9%84%D9%85%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D9%8A%D8%A7%D8%A1-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-Mozkrty-com",
+   "kind": "page",
+   "stage": "ثانوي",
+   "grade": 2,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
+   "title": "مذكرة إنجليزي للصف الثاني الثانوي الترم الأول - موقع ملزمتي | PDF",
+   "url": "https://www.scribd.com/document/666410047/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%85%D9%88%D9%82%D8%B9-%D9%85%D9%84%D8%B2%D9%85%D8%AA%D9%8A",
+   "kind": "page",
+   "stage": "ثانوي",
+   "grade": 2,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
+   "title": "مراجعة جبر وتفاضل وحساب مثلثات للصف الثاني الثانوي الترم الاول مستر علاء الطاهر | PDF",
+   "url": "https://www.scribd.com/document/748238564/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%AC%D8%A8%D8%B1-%D9%88%D8%AA%D9%81%D8%A7%D8%B6%D9%84-%D9%88%D8%AD%D8%B3%D8%A7%D8%A8-%D9%85%D8%AB%D9%84%D8%AB%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D9%85%D8%B3%D8%AA%D8%B1-%D8%B9%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%B7%D8%A7%D9%87%D8%B1",
+   "kind": "page",
+   "stage": "ثانوي",
+   "grade": 2,
+   "term": 1,
+   "host": "scribd.com",
+   "source": "قائمة متحققة (Gemini)",
+   "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
    "title": "111ملزمة_الجغرافيا_السياسية_عبد_الحافظ_النسخة_المميزة_2027_النهائية_بنفس_التصميم | PDF",
    "url": "https://www.scribd.com/document/1074770372/111-%D9%85%D9%84%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2%D8%A9-2027-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D9%94%D9%8A%D8%A9-%D8%A8%D9%86%D9%81%D8%B3-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85",
    "kind": "page",
@@ -6825,18 +6795,6 @@
    "source": "قائمة متحققة (Gemini)",
    "sourceUrl": "fr.scribd.com",
    "trust": "verified"
-  },
-  {
-   "title": "بالإجابات .. مراجعات وامتحانات الصف الثالث الابتدائي الترم الأول 2027 PDF لجميع المواد",
-   "url": "https://www.zakrooly.com/2026/12/g3-term1-revisions-exams.html",
-   "kind": "page",
-   "stage": "",
-   "grade": 3,
-   "term": 1,
-   "host": "zakrooly.com",
-   "source": "ذاكرولي",
-   "sourceUrl": "https://www.zakrooly.com/",
-   "trust": "unofficial"
   },
   {
    "title": "تحميل تحميل كتاب التفوق في الاحياء جزء الشرح للصف الثالث الثانوي 2027 PDF (الجزء الأول) -",
