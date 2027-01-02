@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T02:30:54.619Z",
+ "generatedAt": "2027-01-02T03:31:00.449Z",
  "note": "مذكرات وملخصات ومراجعات للطلبة. كل مذكرة بتفتح على صفحتها عند المصدر الأصلي، والموقع مش بيستضيف نسخة منها.",
  "total": 496,
  "byStage": {
@@ -77,8 +77,8 @@
   {
    "url": "https://www.zakrooly.com/",
    "note": "ذاكرولي",
-   "status": "ok",
-   "found": 5
+   "status": "unreachable",
+   "found": 0
   },
   {
    "url": "https://www.ktateeb.com/",
