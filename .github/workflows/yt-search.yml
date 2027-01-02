@@ -51,12 +51,15 @@ jobs:
       - name: مزامنة رقم إصدار الملفات في index.html
         if: steps.gate.outputs.run == 'true'
         run: node scripts/cache-bust.mjs
+      - name: تجميع روابط الموقع الجديدة (links-extra.json)
+        if: steps.gate.outputs.run == 'true'
+        run: python3 tools/links-extra.py
       - name: حفظ المقترحات
         if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "yt-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add proposals.json search-cursor.json index.html .cache-manifest.json
+          git add proposals.json search-cursor.json index.html .cache-manifest.json links-extra.json
           if git diff --staged --quiet; then
             echo "مفيش مقترحات جديدة"
           else
@@ -73,4 +76,3 @@ jobs:
               [ "$ok" = "1" ] || { echo "فشل الرفع بعد 3 محاولات"; exit 1; }
             fi
           fi
-
