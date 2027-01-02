@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T06:30:02.439Z",
+ "generatedAt": "2027-01-02T07:25:05.016Z",
  "note": "مذكرات وملخصات ومراجعات للطلبة. كل مذكرة بتفتح على صفحتها عند المصدر الأصلي، والموقع مش بيستضيف نسخة منها.",
  "total": 498,
  "byStage": {
@@ -77,8 +77,8 @@
   {
    "url": "https://www.zakrooly.com/",
    "note": "ذاكرولي",
-   "status": "unreachable",
-   "found": 0
+   "status": "ok",
+   "found": 5
   },
   {
    "url": "https://www.ktateeb.com/",
@@ -2117,6 +2117,30 @@
    "direct": true
   },
   {
+   "title": "مراجعه العلوم للصف الرابع الابتدائي الترم الاول 2026-2027 PDF | المدرس بوك",
+   "url": "https://www.modrsbook.com/pdf/20662/download",
+   "kind": "page",
+   "stage": "ابتدائي",
+   "grade": 4,
+   "term": 1,
+   "host": "modrsbook.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "modrsbook.com",
+   "trust": "verified"
+  },
+  {
+   "title": "ملخص مراجعة الوزارة في الإنجليزي لرابعة ابتدائي ترم أول 2026-2027 - الصف الرابع الابتدائي ",
+   "url": "https://www.modrsbook.com/primary-4/term-1/english/mlkhs-mragaa-alozar-fy-alanglyzy-lrabaa-abtdayy-trm-aol-2025-4047",
+   "kind": "page",
+   "stage": "ابتدائي",
+   "grade": 4,
+   "term": 1,
+   "host": "modrsbook.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "modrsbook.com",
+   "trust": "verified"
+  },
+  {
    "title": "نماذج امتحانات الاضواء في الماث Math بالاجابات للصف الرابع الابتدائى لغات الترم الاول 2027 pdf",
    "url": "https://mozkrat.com/dl.php?id=1047",
    "kind": "pdf",
@@ -2411,6 +2435,18 @@
    "direct": true
   },
   {
+   "title": "إعداد األستاذ جمعة قرني لبيب لغة عربية صف خامس ترم أول",
+   "url": "https://aloostaz.com/download/7014",
+   "kind": "page",
+   "stage": "ابتدائي",
+   "grade": 5,
+   "term": 1,
+   "host": "aloostaz.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "aloostaz.com",
+   "trust": "verified"
+  },
+  {
    "title": "المراجعة الشاملة فى قواعد النحو والاملاء للصف الخامس الابتدائى الترم الاول 2027 pdf اعداد الاستاذ/ بيومي سمير",
    "url": "https://mozkrat.com/dl.php?id=1284",
    "kind": "pdf",
@@ -2558,6 +2594,32 @@
    "host": "scribd.com",
    "source": "قائمة متحققة (Gemini)",
    "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
+   "title": "مذكرة رياضيات خامسة ابتدائي ترم اول مستر سمير الغريب.pdf - Google Drive",
+   "url": "https://drive.google.com/uc?export=download&id=1_KphotKBkexJfiVsH8F-gf8Ykq2F9yoV",
+   "kind": "pdf",
+   "stage": "ابتدائي",
+   "grade": 5,
+   "term": 1,
+   "host": "drive.google.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "drive.google.com",
+   "trust": "verified",
+   "pageUrl": "https://drive.google.com/file/d/1_KphotKBkexJfiVsH8F-gf8Ykq2F9yoV/view?usp=drive_link",
+   "direct": true
+  },
+  {
+   "title": "مذكرة شرح قواعد النحو والإملاء لغة عربية الصف الخامس الابتدائي…",
+   "url": "https://aloostaz.com/eg/manahej/ibtidai/saf-5/term-1/%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%B4%D8%B1%D8%AD-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%86%D8%AD%D9%88-%D9%88%D8%A7%D9%84%D8%A5%D9%85%D9%84%D8%A7%D8%A1-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-2027-%D9%85%D8%B3%D8%AA%D8%B1-%D8%A3%D9%83%D8%B1%D9%85-%D9%85%D8%A4%D9%85%D9%86",
+   "kind": "page",
+   "stage": "ابتدائي",
+   "grade": 5,
+   "term": 1,
+   "host": "aloostaz.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "aloostaz.com",
    "trust": "verified"
   },
   {
@@ -2989,6 +3051,18 @@
    "direct": true
   },
   {
+   "title": "الصف الساادس الإبتدائي فارر هسززبب الفصل الدداسي الأول",
+   "url": "https://aloostaz.com/download/7007",
+   "kind": "page",
+   "stage": "ابتدائي",
+   "grade": 6,
+   "term": 1,
+   "host": "aloostaz.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "aloostaz.com",
+   "trust": "verified"
+  },
+  {
    "title": "المراجعة الشاملة فى قواعد النحو والاملاء للصف السادس الابتدائى الترم الاول 2027 pdf اعداد الاستاذ/ بيومي سمير",
    "url": "https://mozkrat.com/dl.php?id=1287",
    "kind": "pdf",
@@ -3164,6 +3238,30 @@
    "host": "scribd.com",
    "source": "قائمة متحققة (Gemini)",
    "sourceUrl": "scribd.com",
+   "trust": "verified"
+  },
+  {
+   "title": "مراجعة السندباد لشهر نوفمبر دراسات اجتماعية الصف السادس الابتدائي",
+   "url": "https://aloostaz.com/download/6689",
+   "kind": "page",
+   "stage": "ابتدائي",
+   "grade": 6,
+   "term": 1,
+   "host": "aloostaz.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "aloostaz.com",
+   "trust": "verified"
+  },
+  {
+   "title": "مراجعة السندباد لشهر نوفمبر علوم الصف السادس الابتدائي",
+   "url": "https://aloostaz.com/download/6690",
+   "kind": "page",
+   "stage": "ابتدائي",
+   "grade": 6,
+   "term": 1,
+   "host": "aloostaz.com",
+   "source": "قائمة متحققة (ChatGPT)",
+   "sourceUrl": "aloostaz.com",
    "trust": "verified"
   },
   {
@@ -6781,30 +6879,6 @@
    "direct": true
   },
   {
-   "title": "مراجعه العلوم للصف الرابع الابتدائي الترم الاول 2026-2027 PDF | المدرس بوك",
-   "url": "https://www.modrsbook.com/pdf/20662/download",
-   "kind": "page",
-   "stage": "ابتدائي",
-   "grade": 4,
-   "term": 1,
-   "host": "modrsbook.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "modrsbook.com",
-   "trust": "verified"
-  },
-  {
-   "title": "ملخص مراجعة الوزارة في الإنجليزي لرابعة ابتدائي ترم أول 2026-2027 - الصف الرابع الابتدائي ",
-   "url": "https://www.modrsbook.com/primary-4/term-1/english/mlkhs-mragaa-alozar-fy-alanglyzy-lrabaa-abtdayy-trm-aol-2025-4047",
-   "kind": "page",
-   "stage": "ابتدائي",
-   "grade": 4,
-   "term": 1,
-   "host": "modrsbook.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "modrsbook.com",
-   "trust": "verified"
-  },
-  {
    "title": "أقوى مراجعة اللغة الإنجليزية الصف الخامس الابتدائي الترم الأول 2026-2027 pdf",
    "url": "https://drive.google.com/uc?export=download&id=1WiEyPXJAj0TGdTCKNG8CWcT3UsY7WGD-",
    "kind": "pdf",
@@ -6819,18 +6893,6 @@
    "direct": true
   },
   {
-   "title": "إعداد األستاذ جمعة قرني لبيب لغة عربية صف خامس ترم أول",
-   "url": "https://aloostaz.com/download/7014",
-   "kind": "page",
-   "stage": "ابتدائي",
-   "grade": 5,
-   "term": 1,
-   "host": "aloostaz.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "aloostaz.com",
-   "trust": "verified"
-  },
-  {
    "title": "بالإجابات | مراجعات وامتحانات الصف الخامس الابتدائي الترم الأول 2027 PDF لجميع المواد",
    "url": "https://www.zakrooly.com/2026/12/g5-term1-revisions-exams.html",
    "kind": "page",
@@ -6843,44 +6905,6 @@
    "trust": "unofficial"
   },
   {
-   "title": "مذكرة رياضيات خامسة ابتدائي ترم اول مستر سمير الغريب.pdf - Google Drive",
-   "url": "https://drive.google.com/uc?export=download&id=1_KphotKBkexJfiVsH8F-gf8Ykq2F9yoV",
-   "kind": "pdf",
-   "stage": "ابتدائي",
-   "grade": 5,
-   "term": 1,
-   "host": "drive.google.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "drive.google.com",
-   "trust": "verified",
-   "pageUrl": "https://drive.google.com/file/d/1_KphotKBkexJfiVsH8F-gf8Ykq2F9yoV/view?usp=drive_link",
-   "direct": true
-  },
-  {
-   "title": "مذكرة شرح قواعد النحو والإملاء لغة عربية الصف الخامس الابتدائي…",
-   "url": "https://aloostaz.com/eg/manahej/ibtidai/saf-5/term-1/%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%B4%D8%B1%D8%AD-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%86%D8%AD%D9%88-%D9%88%D8%A7%D9%84%D8%A5%D9%85%D9%84%D8%A7%D8%A1-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-2027-%D9%85%D8%B3%D8%AA%D8%B1-%D8%A3%D9%83%D8%B1%D9%85-%D9%85%D8%A4%D9%85%D9%86",
-   "kind": "page",
-   "stage": "ابتدائي",
-   "grade": 5,
-   "term": 1,
-   "host": "aloostaz.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "aloostaz.com",
-   "trust": "verified"
-  },
-  {
-   "title": "الصف الساادس الإبتدائي فارر هسززبب الفصل الدداسي الأول",
-   "url": "https://aloostaz.com/download/7007",
-   "kind": "page",
-   "stage": "ابتدائي",
-   "grade": 6,
-   "term": 1,
-   "host": "aloostaz.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "aloostaz.com",
-   "trust": "verified"
-  },
-  {
    "title": "مراجعات وامتحانات الصف السادس الابتدائي الترم الأول 2027 PDF لجميع المواد | مع الحل",
    "url": "https://www.zakrooly.com/2026/12/g6-term1-revisions-exams.html",
    "kind": "page",
@@ -6891,30 +6915,6 @@
    "source": "ذاكرولي",
    "sourceUrl": "https://www.zakrooly.com/",
    "trust": "unofficial"
-  },
-  {
-   "title": "مراجعة السندباد لشهر نوفمبر دراسات اجتماعية الصف السادس الابتدائي",
-   "url": "https://aloostaz.com/download/6689",
-   "kind": "page",
-   "stage": "ابتدائي",
-   "grade": 6,
-   "term": 1,
-   "host": "aloostaz.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "aloostaz.com",
-   "trust": "verified"
-  },
-  {
-   "title": "مراجعة السندباد لشهر نوفمبر علوم الصف السادس الابتدائي",
-   "url": "https://aloostaz.com/download/6690",
-   "kind": "page",
-   "stage": "ابتدائي",
-   "grade": 6,
-   "term": 1,
-   "host": "aloostaz.com",
-   "source": "قائمة متحققة (ChatGPT)",
-   "sourceUrl": "aloostaz.com",
-   "trust": "verified"
   }
  ]
 }
