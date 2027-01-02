@@ -83,6 +83,17 @@ async function loadLinks() {
 
 const rows = await loadLinks();
 const urls = [...new Set(rows.map(r => String(r.url || '').trim()).filter(u => /^https?:\/\//i.test(u)))];
+
+// كمان روابط links-extra.json: الموقع بقى بيقراها من الريبو، فلازم تتفحص زي روابط الشيت
+try {
+  const extra = JSON.parse(await readFile('links-extra.json', 'utf8'));
+  let added = 0;
+  for (const x of (extra.items || [])) {
+    const u = String(x.url || '').trim();
+    if (/^https?:\/\//i.test(u) && !urls.includes(u)) { urls.push(u); added++; }
+  }
+  console.log('روابط links-extra.json: ' + added + ' رابط زيادة');
+} catch { console.log('مفيش links-extra.json لسه'); }
 if (!urls.length) { console.log('مفيش روابط في الشيت دلوقتي. مش هكتب ملف حالة.'); process.exit(0); }
 
 const links = [];
@@ -141,3 +152,8 @@ const out = {
 };
 await writeFile(OUT, JSON.stringify(out, null, 1) + '\n', 'utf8');
 console.log('اتفحص ' + links.length + ' رابط: فيديو/قائمة شغالة ' + videos.length + '، مكسور ' + broken.length + '، محتاج بديل ' + out.needsAlternativeCount);
+
+// سجل اللي اتشال من الموقع وسببه
+for (const l of broken) {
+  console.log('مستبعد من الموقع: ' + l.url + ' | ' + l.status + ' | كود ' + l.code + ' | ' + (l.note || 'بدون سبب') + ' | فشل ' + l.failStreak + ' مرة ورا بعض');
+}
